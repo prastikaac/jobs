@@ -560836,5 +560836,61 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/7.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-28 23:32:39",
+    "jobs": [
+      {
+        "id": "fc985c3b",
+        "job_id": "project-manager-lahti-fc985c3b",
+        "processed": true,
+        "title": "Project Manager",
+        "company": "Lahden kaupunki",
+        "job_category": "business-and-administration",
+        "jobLocation": [
+          "Lahti"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/LAHTI-06-154-26/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/af3a98f7-8b6c-403d-b697-f0a7a5fcc8a4/en",
+        "job_employer_email": "Eero.Yrjoe-Koskinen@lahti.fi",
+        "job_employer_name": "Eero Yrjö-Koskinen",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/business-and-administration/project-manager-lahti-fc985c3b",
+        "date_posted": "2026-11-27",
+        "date_expires": "2026-12-11",
+        "scraped_at": "2026-11-28 23:32:39",
+        "open_positions": 1,
+        "salary_range": "Palkka 4297,90 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Project Manager role at Lahden kaupunki. Join the team and build your career in Lahti.",
+        "description": "As a Project Manager at Lahden kaupunki in Lahti, you will coordinate circular economy measures and pilots across different city units, organize cooperation between units, develop operating models and document templates, and support staff training. You will also monitor and report on the project and collaborate with the CircLIFE consortium. Suitable higher education in environmental, engineering, commercial, or social sciences, experience in project management, and knowledge of the circular economy and built environment are required. This permanent, full-time position offers the opportunity to significantly influence the circular economy in Lahti's built environment.",
+        "what_we_expect": [
+          "Suitable higher education degree in environmental, engineering, commercial or social sciences.",
+          "Experience in managing and coordinating projects and development projects.",
+          "Knowledge of the circular economy and the built environment.",
+          "Good cooperation and interaction skills.",
+          "Ability for independent and practical development work."
+        ],
+        "job_responsibilities": [
+          "Coordinate circular economy measures and pilots implemented in different units of the city.",
+          "Organize cooperation between different units and gather actors for joint development.",
+          "Coordinate the development of operating models, instructions, and document templates for the circular economy.",
+          "Organize staff training and support the introduction of new operating methods.",
+          "Responsible for project monitoring and reporting and cooperation with the CircLIFE consortium."
+        ],
+        "what_we_offer": [
+          "Long-term project task where you can concretely influence the development of the circular economy of the built environment in Lahti."
+        ],
+        "search_keywords": "project manager circular economy built environment coordination development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/27.png"
+      }
+    ]
   }
 ]
