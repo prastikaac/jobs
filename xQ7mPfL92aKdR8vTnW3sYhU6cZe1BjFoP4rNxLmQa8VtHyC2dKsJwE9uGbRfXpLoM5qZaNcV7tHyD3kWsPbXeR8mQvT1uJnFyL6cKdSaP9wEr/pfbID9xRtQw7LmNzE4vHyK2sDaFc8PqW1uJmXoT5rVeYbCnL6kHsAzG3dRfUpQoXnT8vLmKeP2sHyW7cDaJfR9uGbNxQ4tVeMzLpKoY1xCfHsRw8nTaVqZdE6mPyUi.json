@@ -560892,5 +560892,178 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/27.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-28 23:35:27",
+    "jobs": [
+      {
+        "id": "bec8c701",
+        "job_id": "demand-planner-helsinki-ja-1-muu-bec8c701",
+        "processed": true,
+        "title": "Demand Planner",
+        "company": "Valio",
+        "job_category": "business-and-administration",
+        "jobLocation": [
+          "Helsinki ja 1 muu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/demand-planner-myynninsuunnittelija-helsinki-tai-jyvaskyla-maaraaikainen-svsal-20756976",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/demand-planner-myynninsuunnittelija-helsinki-tai-jyvaskyla-maaraaikainen-svsal-20756976",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/business-and-administration/demand-planner-helsinki-ja-1-muu-bec8c701",
+        "date_posted": "2026-11-28",
+        "date_expires": "2026-12-28",
+        "scraped_at": "2026-11-28 23:35:27",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "A new job opportunity is available at Valio as a Demand Planner in Helsinki ja 1 muu. Learn more about the role and apply now.",
+        "description": "Valio is seeking a Demand Planner (Sales Planner) for its domestic sales planning team based in Helsinki or Jyväskylä. This permanent, full-time role involves planning demand within Valion's Sales and Operations Planning (S&OP) process, combining insights from sales, customers, and business operations into statistical forecasts. You will prepare and analyze demand forecasts, use data from various sources to understand market trends, and promote forecast cooperation with sales, business, production, and supply chain teams. Experience in demand planning, self-initiative, good cooperation skills, and proficiency in Excel and SAP IBP Demand system are required. Fluency in Finnish and English is essential.",
+        "what_we_expect": [
+          "Experience in demand planning or other tasks where data is used to support planning and decision-making.",
+          "Self-initiative and a careful approach to work.",
+          "Good cooperation and interaction skills.",
+          "Fluent use of Excel and other Microsoft 365 tools.",
+          "The ability to learn new systems and ways of working.",
+          "Fluent Finnish and English language skills."
+        ],
+        "job_responsibilities": [
+          "Plan the demand for your product and customer area as part of Valion's Sales and Operations Planning (S&OP) process.",
+          "Combine information and insights from sales, customers, and business operations into a statistical forecast about future measures and other changes affecting demand.",
+          "Prepare and analyze demand forecasts, including basic demand and the effects of campaigns, commercial measures, seasons, novelties, and assortment changes on demand.",
+          "Use data from different sources to understand the market situation and demand fluctuations.",
+          "Promote forecast cooperation with sales, business, production, and supply chain.",
+          "Coordinate the creation of a common forecast view."
+        ],
+        "what_we_offer": [
+          "Your own area of responsibility, where you can see a trace of your work."
+        ],
+        "search_keywords": "Demand Planner sales planner forecasting planning S&OP SAP IBP Excel",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/29.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-28 23:35:30",
+    "jobs": [
+      {
+        "id": "8ac3176a",
+        "job_id": "project-manager-kaarina-8ac3176a",
+        "processed": true,
+        "title": "Project Manager",
+        "company": "Okartek Oy",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Kaarina"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/okartek-okartek-projektipaallikko-sdsuu-20769476",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/okartek-okartek-projektipaallikko-sdsuu-20769476",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/project-manager-kaarina-8ac3176a",
+        "date_posted": "2026-11-28",
+        "date_expires": "2026-12-28",
+        "scraped_at": "2026-11-28 23:35:30",
+        "open_positions": 1,
+        "salary_range": "4 000–4 500 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "Discover a new job opportunity as a Project Manager at Okartek Oy in Kaarina. Apply now and take the next step in your career.",
+        "description": "Okartek Oy in Kaarina is seeking a Project Manager to take responsibility for customer projects, from product definition to the start of production. As a key member of the project team, you will manage projects holistically, ensuring schedules, progress, and effective communication between customers, suppliers, and the organization. This role combines project management, international cooperation, and technical contract manufacturing. Successful candidates should have evidence of successful project management, a systematic and planned approach, the ability to handle multiple projects simultaneously, pressure tolerance, strong English language skills, and the ability to manage technical material. The position is full-time and permanent, offering a salary of 4,000–4,500 €/kk.",
+        "what_we_expect": [
+          "Evidence of successful project management.",
+          "Systematic and planned approach.",
+          "Ability to manage several simultaneous entities.",
+          "Pressure tolerance.",
+          "Strong English language skills for international customer and supplier cooperation.",
+          "Ability to handle technical material."
+        ],
+        "job_responsibilities": [
+          "Manage projects holistically, from definition through tool manufacturing and approval, all the way to the start of production.",
+          "Take care of project schedules, progress and ensure information flows between customers, suppliers and Okartek's own organization."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "project manager manufacturing technical plastic products injection molding thermoforming",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/1.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-28 23:35:33",
+    "jobs": [
+      {
+        "id": "a13238e5",
+        "job_id": "foreman-naantali-ja-1-muu-a13238e5",
+        "processed": true,
+        "title": "Foreman",
+        "company": "Turku Energia",
+        "job_category": "energy-and-utilities",
+        "jobLocation": [
+          "Naantali ja 1 muu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/oy-turku-energia-abo-energi-ab-tyonjohtaja-naantali-sdsuu-20766693",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/oy-turku-energia-abo-energi-ab-tyonjohtaja-naantali-sdsuu-20766693",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/energy-and-utilities/foreman-naantali-ja-1-muu-a13238e5",
+        "date_posted": "2026-11-27",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-11-28 23:35:33",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Turku Energia as a Foreman and grow your career in Naantali ja 1 muu. Check the job details and apply now.",
+        "description": "Are you ready to lead a competent maintenance team and ensure the operational reliability of energy production? As a Foreman at Turku Energia, you will manage the day-to-day operations and resource allocation for electrical and automation work in district heating, cooling, and steam plants, leading a team of eight professionals. You will develop personnel skills, maintain high occupational safety standards, and handle disruption situations effectively. This permanent, full-time role offers comprehensive training, a motivated work community, and benefits including leisure accident insurance, occupational health services, and lunch allowance. Apply by 13 December 2026 to join our team in Naantali and the surrounding areas.",
+        "what_we_expect": [
+          "Suitable technical training, for example in the field of electrical or automation technology.",
+          "Experience in industrial electrical and automation installations.",
+          "S1/S2 electrical qualifications or readiness to complete them.",
+          "Good cooperation and interaction skills.",
+          "Self-initiative and solution-oriented.",
+          "Fluent Finnish language skills."
+        ],
+        "job_responsibilities": [
+          "Responsible for the day-to-day management and resourcing of the electrical and automation work of district heating, district cooling and process steam plants and their distribution networks.",
+          "Lead a team of eight electrical automation maintenance professionals.",
+          "Develop the skills of the personnel.",
+          "Ensure a high level of occupational safety.",
+          "Responsible for work arrangements.",
+          "Handle disruption situations smoothly."
+        ],
+        "what_we_offer": [
+          "A comprehensive introduction to the tasks.",
+          "The support of a competent and motivated work community.",
+          "Leisure accident insurance.",
+          "Extensive occupational health services.",
+          "Exercise, cultural and wellness benefits.",
+          "Lunch allowance."
+        ],
+        "search_keywords": "foreman, maintenance, automation, Turku, energy, utilities",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/10.png"
+      }
+    ]
   }
 ]
