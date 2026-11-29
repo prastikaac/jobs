@@ -561126,5 +561126,61 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/8.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-28 23:37:10",
+    "jobs": [
+      {
+        "id": "33e81877",
+        "job_id": "kotipizza-entrepreneur-helsinki-ja-9-muuta-33e81877",
+        "processed": true,
+        "title": "Kotipizza Entrepreneur",
+        "company": "Kotipizza Oyj",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Helsinki ja 9 muuta"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/kotipizza-oyj-avoin-hakemus-kotipizza-yrittajaksi-sdsuu-20762311",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/kotipizza-oyj-avoin-hakemus-kotipizza-yrittajaksi-sdsuu-20762311",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/kotipizza-entrepreneur-helsinki-ja-9-muuta-33e81877",
+        "date_posted": "2026-11-27",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-11-28 23:37:10",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Kotipizza Oyj is hiring a Kotipizza Entrepreneur in Helsinki ja 9 muuta. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Become a Kotipizza entrepreneur and join a franchise network with over 40 years of experience. With a business idea that has been honed and tested, products crafted with love and professionalism, and full support from our chain organization, you can focus on business development. Enjoy comprehensive initial training and continuous opportunities to learn and grow. As a Kotipizza entrepreneur, you will be part of a mission-driven organization that cares for customers, the environment, employees, and the future. You need a sense of responsibility, courage, enthusiasm, a stable financial situation, and sufficient Finnish language skills. Apply now to bring the taste of Kotipizza to Finland and contribute to our success story.",
+        "what_we_expect": [
+          "A sense of responsibility.",
+          "Courage.",
+          "Enthusiasm.",
+          "Stable financial situation.",
+          "Ability to monitor financial effects.",
+          "Sufficient oral and written Finnish language skills."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Business idea honed and tested with almost 40 years of experience.",
+          "Products designed with love and professionalism.",
+          "Full support and expertise of our chain organization's professionals.",
+          "Comprehensive initial training.",
+          "Continuous opportunities to learn and develop.",
+          "Care for customers, the environment, employees and our common future."
+        ],
+        "search_keywords": "pizza entrepreneur franchise business opportunity Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/21.png"
+      }
+    ]
   }
 ]
