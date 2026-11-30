@@ -506286,5 +506286,65 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/1.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-30 01:26:21",
+    "jobs": [
+      {
+        "id": "95edaff1",
+        "job_id": "cafe-seller-vantaa-95edaff1",
+        "processed": true,
+        "title": "Cafe Seller",
+        "company": "Cafe Home Oy, Vantaa (Vantaanportinkatu 3, 01510 VANTAA)",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:arjun.sarin@arnolds.fi?subject=Application%20for%20the%20Job%20-%20Cafe%20Seller&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Cafe%20Seller.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3312e53f-3448-459d-b69f-d5d205765f4f/en",
+        "job_employer_email": "arjun.sarin@arnolds.fi",
+        "job_employer_name": "Arjun Sarin",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/cafe-seller-vantaa-95edaff1",
+        "date_posted": "2026-11-28",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-11-30 01:26:21",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Discover a new job opportunity as a Cafe Seller at Cafe Home Oy, Vantaa (Vantaanportinkatu 3, 01510 VANTAA) in Vantaa.",
+        "description": "Cafe Home Oy, Vantaa, is seeking a passionate and customer-focused Cafe Seller to join Arnolds Jumbo, Finland's leading bakery-café chain. Located in the heart of Vantaa, this role offers the opportunity to work in a dynamic environment where you will handle customer service, operate the cash register, prepare specialty coffees, and contribute to the overall cleanliness and efficiency of the cafe. With a commitment to excellence, you will be part of a team that values professionalism, reliability, and teamwork. Previous experience is not required, but a positive attitude and willingness to learn are essential. Comprehensive training will be provided. The position is full-time and permanent, offering a hygiene pass as part of the benefits.",
+        "what_we_expect": [
+          "Good attitude.",
+          "Reliability.",
+          "Professionalism.",
+          "Teamwork.",
+          "Willingness to learn.",
+          "Positive and enthusiastic about customer service."
+        ],
+        "job_responsibilities": [
+          "Customer service & cash register operation.",
+          "Prefabrication and manufacturing of products.",
+          "Making specialty coffees.",
+          "Cleaning and sanitation tasks.",
+          "Unloading.",
+          "Other cafe activities."
+        ],
+        "what_we_offer": [
+          "Hygiene pass.",
+          "Comprehensive training for tasks."
+        ],
+        "search_keywords": "cafeseller bakery-cafe customer-service training",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/3.png"
+      }
+    ]
   }
 ]
