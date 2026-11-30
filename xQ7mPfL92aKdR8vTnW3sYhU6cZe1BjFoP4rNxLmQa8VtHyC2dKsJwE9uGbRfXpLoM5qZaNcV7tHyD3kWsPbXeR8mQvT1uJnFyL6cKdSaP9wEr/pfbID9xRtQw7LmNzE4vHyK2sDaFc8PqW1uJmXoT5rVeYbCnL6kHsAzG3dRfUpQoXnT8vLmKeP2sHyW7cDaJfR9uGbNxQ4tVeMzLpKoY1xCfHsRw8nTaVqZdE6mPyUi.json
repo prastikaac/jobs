@@ -506346,5 +506346,233 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/3.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-30 01:40:24",
+    "jobs": [
+      {
+        "id": "de4fd0c0",
+        "job_id": "architect-trainee-helsinki-de4fd0c0",
+        "processed": true,
+        "title": "Architect Trainee",
+        "company": "Helsingin kaupungin asunnot Oy",
+        "job_category": "general-labor-and-manual-work",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/arkkitehtiharjoittelija-2-paikkaa-stsyo-20758079",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/arkkitehtiharjoittelija-2-paikkaa-stsyo-20758079",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/general-labor-and-manual-work/architect-trainee-helsinki-de4fd0c0",
+        "date_posted": "2026-11-28",
+        "date_expires": "2026-12-28",
+        "scraped_at": "2026-11-30 01:40:24",
+        "open_positions": 1,
+        "salary_range": "The salary is determined by the completed credits",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Helsingin kaupungin asunnot Oy as a Architect Trainee in Helsinki. Learn more about the role and apply now.",
+        "description": "Helsingin kaupungin asunnot Oy is seeking two Architect Trainees for a three-month fixed-term internship starting in January 2027. The role involves preparing marketing floor plans for renting Heka apartments based on existing building floor plans. Responsibilities include reading and interpreting building floor plans, developing solutions, and using basic drawing or image processing software. The ideal candidate will have current university studies in architecture or construction architecture, a meticulous and independent working style, and a willingness to learn and develop skills.",
+        "what_we_expect": [
+          "Current university studies in architecture or construction architecture.",
+          "Ability to read and interpret building floor plans and to develop solutions based on them.",
+          "Basic skills of applicable drawing or image processing software.",
+          "Careful and systematic approach to work and willingness to work independently.",
+          "Previous experience in preparing or editing floor plans is appreciated.",
+          "Initiative, teamwork skills, and desire to develop one's own skills."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Opportunity to develop skills related to handling drawings.",
+          "Gain practical work experience.",
+          "Comprehensive occupational health care.",
+          "Personnel benefits for everyday life and free time.",
+          "Epassi Flex benefit for exercise, culture, well-being, and business trips.",
+          "Epassi lunch benefit."
+        ],
+        "search_keywords": "architect trainee, internship, building architecture, floor plans, real estate",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/17.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-30 01:40:27",
+    "jobs": [
+      {
+        "id": "717ad99b",
+        "job_id": "senior-system-engineer-paimio-ja-2-muuta-717ad99b",
+        "processed": true,
+        "title": "Senior System Engineer",
+        "company": "Veo",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Paimio ja 2 muuta"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/veo-sahkosuunnittelija-senior-system-engineer-vesivoima-paimio-sdsuu-20765943",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/veo-sahkosuunnittelija-senior-system-engineer-vesivoima-paimio-sdsuu-20765943",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/senior-system-engineer-paimio-ja-2-muuta-717ad99b",
+        "date_posted": "2026-11-27",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-11-30 01:40:27",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English",
+          "Swedish"
+        ],
+        "meta_description": "Get started in a new job as a Senior System Engineer at VEO in Paimio ja 2 muuta. Check the requirements and apply today.",
+        "description": "VEO is seeking a Senior System Engineer to join our engineering unit in Paimio and other locations. As a key member of our team, you will ensure that our hydropower projects meet contract requirements and design standards, working closely with the Lead Engineer to design cost-effective and high-quality solutions. Your responsibilities include project tasks such as design documentation, testing, and commissioning, as well as tracking design progress and managing changes. You will collaborate with the Principal Designer and Project Manager to resolve technical and schedule challenges, ensuring customer satisfaction and smooth project implementation. This permanent, full-time position offers a flexible hybrid work model and occasional travel within Finland, Sweden, and Norway.",
+        "what_we_expect": [
+          "An electrical engineer or a master's degree in electrical engineering.",
+          "Strong knowledge of electrical design, preferably from hydropower plants.",
+          "Experience with turbine and generator control systems and instrumentation.",
+          "Experience with magnetization and synchronizing systems and protection relays.",
+          "Experience with dam hatch control systems and vibration monitoring systems.",
+          "Experience with layout of control boards, circuit diagrams and component selections."
+        ],
+        "job_responsibilities": [
+          "Ensure that the technical solutions of our hydropower projects meet the contract requirements and design standards.",
+          "Work closely with the Lead Engineer to understand the customer's needs and project requirements and to design cost-effective and high-quality solutions.",
+          "Perform project tasks such as design documentation, testing and commissioning.",
+          "Track design progress, manage design changes, and collaborate with the Principal Designer and Project Manager to resolve technical and schedule challenges.",
+          "Ensure customer satisfaction and smooth project implementation in cooperation with customers, contractors and VEO's internal departments."
+        ],
+        "what_we_offer": [
+          "We offer you."
+        ],
+        "search_keywords": "Senior System Engineer electrical engineering hydropower design",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/4.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-30 01:40:30",
+    "jobs": [
+      {
+        "id": "dc6c3b01",
+        "job_id": "local-director-helsinki-dc6c3b01",
+        "processed": true,
+        "title": "Local Director",
+        "company": "Huoneistokeskus Oy",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/huoneistokeskus-paikallisjohtaja-helsinki-sdsuu-20765957",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/huoneistokeskus-paikallisjohtaja-helsinki-sdsuu-20765957",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/local-director-helsinki-dc6c3b01",
+        "date_posted": "2026-11-27",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-11-30 01:40:30",
+        "open_positions": 1,
+        "salary_range": "salary and an annual bonus tied to results",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Huoneistokeskus Oy as a Local Director and grow your career in Helsinki. Check the job details and apply now.",
+        "description": "Huoneistokeskesu Oy is seeking a Local Director to lead our sales efforts in Helsinki, supporting 23 real estate professionals. As the front person for sales, you will manage the sales pipeline from customer acquisition to sale, set broker-specific goals, and direct assignments through your personal networks. You will train and support brokers in customer situations, hold monthly meetings to review results and market trends, and participate in recruitments. Develop common practices and ensure smooth processes, and build local cooperation with bank partners. You should have experience in coaching sales, strong networking skills, and local market knowledge to identify opportunities. Join us to inspire and coach a dynamic team towards sales success.",
+        "what_we_expect": [
+          "Experience or strong skills in coaching sales front-line work and evidence of how you have helped others improve their results.",
+          "Ability to give feedback, discuss even difficult issues, and give the experienced author space.",
+          "Build trust even when accustomed operating methods are changed.",
+          "Networking skills and stakeholder management skills - build and maintain long-term relationships with customers and partners, and strengthen the employment."
+        ],
+        "job_responsibilities": [
+          "Manage the sales pipeline from customer acquisition to the sale and set broker-specific goals.",
+          "Direct assignments to the team that arise through personal networks.",
+          "Train brokers individually and support them in everyday customer situations.",
+          "Hold the team's monthly meetings to review results and the local market situation, highlight successes, and agree on priorities for the coming month.",
+          "Participate in recruitments with the support of management and familiarize new agents.",
+          "Develop common practices of the offices and ensure the smoothness of processes."
+        ],
+        "what_we_offer": [
+          "Why us? We offer you.",
+          "Assistance with finding accommodation is provided."
+        ],
+        "search_keywords": "local director sales marketing real estate Helsinki",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/29.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-30 01:40:32",
+    "jobs": [
+      {
+        "id": "99aa2895",
+        "job_id": "head-of-digital-commerce-kauhajoki-ja-1-muu-99aa2895",
+        "processed": true,
+        "title": "Head of Digital Commerce",
+        "company": "IKH Group",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Kauhajoki ja 1 muu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/ikh-head-of-digital-commerce-digitaalisen-liiketoiminnan-paallikko-finland-sdsuu-20766023",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/ikh-head-of-digital-commerce-digitaalisen-liiketoiminnan-paallikko-finland-sdsuu-20766023",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/head-of-digital-commerce-kauhajoki-ja-1-muu-99aa2895",
+        "date_posted": "2026-11-27",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-11-30 01:40:32",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English",
+          "Swedish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Head of Digital Commerce at IKH Group in Kauhajoki ja 1 muu. Apply now and take the next step in your career.",
+        "description": "Head of Digital Commerce at IKH Group, you will drive the digital transformation of a wholesale and retail company, focusing on developing a new wholesale portal, B2B and B2C online stores. You will ensure these services meet customer needs and support commercial goals, leading a multidisciplinary team to achieve high utilization rates and successful project outcomes. With a strong background in digital business and e-commerce, you will set and monitor commercial performance metrics, manage budgets, and collaborate with suppliers to deliver innovative solutions. Fluent in English and Swedish, you will lead the digital customer journey and contribute to IKH's growth strategy.",
+        "what_we_expect": [
+          "Strong experience in developing digital business, e-commerce or digital services.",
+          "Evidence of the successful implementation of development projects and projects.",
+          "Understanding of online shopping system components, technologies, utilization of artificial intelligence and integrations.",
+          "Experience in supplier cooperation and the ability to evaluate technical solutions from a business perspective.",
+          "The ability to lead multidisciplinary cooperation and get different actors to move in a common direction.",
+          "Fluent Finnish and English language skills."
+        ],
+        "job_responsibilities": [
+          "Develop digital business based on commercial goals.",
+          "Lead the development of a new wholesale portal, B2B online store and B2C online store as product owner.",
+          "Ensure that the services meet the needs of different customer groups and support IKH's commercial goals.",
+          "Responsible for the success of the introduction of services, the development of the utilization rate and training programs for both internal and external stakeholders.",
+          "Responsible for the digital customer path, set goals with metrics and monitor the commercial performance of the channels.",
+          "Responsible for the service development roadmap, development budget, RFP definition, supplier cooperation and project planning, MVP/scope management and implementation."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "digital commerce, e-commerce, product owner, B2B, B2C, online store, development, commercial goals",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/19.png"
+      }
+    ]
   }
 ]
