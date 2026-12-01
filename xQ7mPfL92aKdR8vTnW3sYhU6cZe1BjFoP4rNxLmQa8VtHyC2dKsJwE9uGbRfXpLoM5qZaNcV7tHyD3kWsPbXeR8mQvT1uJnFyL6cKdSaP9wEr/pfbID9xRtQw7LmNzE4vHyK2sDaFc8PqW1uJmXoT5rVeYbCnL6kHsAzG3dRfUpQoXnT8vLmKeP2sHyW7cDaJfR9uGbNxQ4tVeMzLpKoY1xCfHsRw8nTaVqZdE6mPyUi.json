@@ -460702,5 +460702,300 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/17.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-30 17:51:30",
+    "jobs": [
+      {
+        "id": "cc87b8b1",
+        "job_id": "director-of-professional-teacher-training-jyväskylä-cc87b8b1",
+        "processed": true,
+        "title": "Director of Professional Teacher Training",
+        "company": "Jyväskylän ammattikorkeakoulu",
+        "job_category": "education",
+        "jobLocation": [
+          "Jyväskylä"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/johtaja-ammatillinen-opettajakoulutus-sjsyv-20682947",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/johtaja-ammatillinen-opettajakoulutus-sjsyv-20682947",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/director-of-professional-teacher-training-jyväskylä-cc87b8b1",
+        "date_posted": "2026-10-30",
+        "date_expires": "2026-11-29",
+        "scraped_at": "2026-11-30 17:51:30",
+        "open_positions": 1,
+        "salary_range": "7 500–8 000 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Jyväskylän ammattikorkeakoulu is hiring a Director of Professional Teacher Training in Jyväskylä. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Join Jyväskylän ammattikorkeakoulu as the Director of Professional Teacher Training and shape the future of high-quality vocational teacher training in Finland and internationally. This full-time, permanent position offers a salary range of 7,500–8,000 €/kk and requires strong management experience, a deep understanding of the university environment, and excellent international capabilities. You will lead the professional teacher training college, manage RDI and service business, finance, and personnel, and actively participate in international education projects and exports. Your role will involve building networks with vocational second-degree institutions, universities of applied sciences, universities, and international partners.",
+        "what_we_expect": [
+          "Strong experience in management and front-line work.",
+          "Ability to support an expert organization to achieve its goals effectively.",
+          "Excellent international ability.",
+          "Knowledge of the university environment.",
+          "Own networks with you and work smoothly in various interaction situations.",
+          "Commitment to your operating environment and be a present leader."
+        ],
+        "job_responsibilities": [
+          "Manage our professional teacher training college in a productive and research-based manner together with the heads of the unit and the staff.",
+          "Are active in international education development and research projects and education exports.",
+          "Act as a sought-after network builder and valued partner in Jamk's partner organizations: vocational second degree, universities of applied sciences, universities and international partners (e.g. European University E³UDRES² network).",
+          "Promote the development of Jamki's staff's pedagogical competence, cooperation structures and professional doctoral degrees together with the vice-rector of education.",
+          "Messages to effectively build Jamki's domestic and international brand."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "director professional teacher training education management international development research",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/27.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-30 17:51:32",
+    "jobs": [
+      {
+        "id": "7ced3a35",
+        "job_id": "gnss-and-rtk-positioning-network-expert-vantaa-7ced3a35",
+        "processed": true,
+        "title": "GNSS and RTK Positioning Network Expert",
+        "company": "Karera Oy",
+        "job_category": "information-technology",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/karera-oy-gnss-ja-rtk-paikannusverkon-asiantuntija-sdsuu-20686275",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/karera-oy-gnss-ja-rtk-paikannusverkon-asiantuntija-sdsuu-20686275",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/information-technology/gnss-and-rtk-positioning-network-expert-vantaa-7ced3a35",
+        "date_posted": "2026-10-30",
+        "date_expires": "2026-11-29",
+        "scraped_at": "2026-11-30 17:51:32",
+        "open_positions": 1,
+        "salary_range": "4800 € - 6500 € / kk, kokemuksestasi riippuen, neuvoteltavissa.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Karera Oy is hiring a GNSS and RTK Positioning Network Expert in Vantaa. Explore the job responsibilities, benefits, and apply today.",
+        "description": "At Karera Oy in Vantaa, we are seeking a GNSS and RTK positioning network expert to take responsibility for the operation and continuous development of our RTK network. Key responsibilities include maintaining the network, monitoring its operation, investigating and troubleshooting issues, and developing the Postgres databases that power our services. Ideal candidates will have a solid understanding of technical entities, problem-solving skills, and an interest in GNSS and RTK technology, with experience in databases a plus. This is a full-time, permanent position with a salary range of 4800 € - 6500 € / kk, negotiable based on experience. Fluency in Finnish is required. Join us to build and develop the Finnish RTK network and contribute to our service development.",
+        "what_we_expect": [
+          "Understanding technical entities.",
+          "Ability to solve technical problems.",
+          "Willingness to learn more.",
+          "Understanding the basics of GNSS and satellite positioning.",
+          "Interest in RTK technology.",
+          "Experience and understanding of databases."
+        ],
+        "job_responsibilities": [
+          "Maintenance of the RTK network.",
+          "Monitoring the operation of the network.",
+          "Investigating problem situations.",
+          "Updates and tasks related to positioning services and base stations.",
+          "Troubleshooting.",
+          "Technical development of the Postgres databases on which our service runs."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "GNSS RTK network development database programming",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/17.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-30 17:51:35",
+    "jobs": [
+      {
+        "id": "6f70cff0",
+        "job_id": "im-quality-lead-turku-6f70cff0",
+        "processed": true,
+        "title": "IM Quality Lead",
+        "company": "Orion",
+        "job_category": "quality-assurance-and-inspection",
+        "jobLocation": [
+          "Turku"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/im-quality-lead-sosri-20770124",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/im-quality-lead-sosri-20770124",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/quality-assurance-and-inspection/im-quality-lead-turku-6f70cff0",
+        "date_posted": "2026-11-30",
+        "date_expires": "2026-12-30",
+        "scraped_at": "2026-11-30 17:51:35",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "Orion is hiring a IM Quality Lead in Turku. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Join Orion as an IM Quality Lead to drive continuous improvement and lead computerized system validation in the pharmaceutical industry. As a key player, you will coordinate priorities, monitor quality controls, and drive the adoption of new practices. You will own quality procedures, coordinate annual training, and lead validation for computerized system projects. Based in either Espoo or Turku, Finland, this permanent, full-time role offers opportunities to shape IM Quality practices and explore AI applications. You will work closely with experienced colleagues and the Head of SMO & IM Quality, contributing to reliable IT solutions and meaningful impact. At Orion, you will find a culture of friendliness, respect, and diversity, supporting your professional growth and innovation.",
+        "what_we_expect": [
+          "A relevant degree from a university or university of applied sciences.",
+          "Experience in IT quality and computerized system validation in a regulated industry, preferably in a role of validation manager.",
+          "A strong interest in AI and the ability to identify opportunities to improve quality, validation and testing through its practical application.",
+          "Knowledge of GxP, risk-based validation and quality-management practices.",
+          "Experience with q."
+        ],
+        "job_responsibilities": [
+          "Lead operational IM Quality activities, coordinating priorities and driving continuous improvement.",
+          "Monitor quality controls and metrics, report progress and escalate significant issues.",
+          "Lead quality-development initiatives and support the adoption of new practices across IM.",
+          "Own assigned quality procedures and coordinate annual quality training.",
+          "Coordinate supplier-quality management, quality agreements, audit planning and inspection support.",
+          "Lead validation in a role of validation manager for assigned computerized system projects and coordinate testing when needed."
+        ],
+        "what_we_offer": [
+          "Opportunities to shape IM Quality practices and make a meaningful impact on how we develop and maintain reliable IT solutions.",
+          "Support from the Head of SMO & IM Quality and work closely with experienced colleagues across IM, business teams and Orion's Quality organisation.",
+          "Opportunities to deepen your expertise and explore new approaches, including AI, through shared development initiatives.",
+          "A culture of friendliness, respect, mutual appreciation and diversity that creates a safe working environment where you can strive for excellence.",
+          "A wealth of career paths and development opportunities that support the development of innovative solutions and improving the quality of life."
+        ],
+        "search_keywords": "quality lead, IT quality, computerized system validation, pharmaceutical industry, AI, GxP, validation manager",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/10.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-30 17:51:37",
+    "jobs": [
+      {
+        "id": "4b475760",
+        "job_id": "mechanicalautomation-engineer-lohja-4b475760",
+        "processed": true,
+        "title": "Mechanical/Automation Engineer",
+        "company": "Constructor Finland Oy",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Lohja"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/constructor-finland-mechanicalautomation-engineer-sdsuu-20756443",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/constructor-finland-mechanicalautomation-engineer-sdsuu-20756443",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/mechanicalautomation-engineer-lohja-4b475760",
+        "date_posted": "2026-11-30",
+        "date_expires": "2026-12-30",
+        "scraped_at": "2026-11-30 17:51:37",
+        "open_positions": 1,
+        "salary_range": "4 000–5 000 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Constructor Finland Oy is hiring a Mechanical/Automation Engineer in Lohja. Explore the job responsibilities, benefits, and apply today.",
+        "description": "We are seeking a versatile Mechanical/Automation Engineer to join our team at Constructor Finland Oy in Lohja, Finland. This full-time, permanent position involves developing new mechanical features and improving existing products, creating 3D models and manufacturing drawings in Autodesk Inventor, and supporting sales with technical concepts and customer-specific solutions. You will work closely with software and electrical development to integrate mechanical and control functions, and support prototyping, testing, and troubleshooting. Practical experience in mechanical design and manufacturing, good 3D CAD skills, and proficiency in Finnish and English are essential. A driving license is required.",
+        "what_we_expect": [
+          "Good 3D CAD skills, preferably Autodesk Inventor.",
+          "Practical understanding of mechanical design and manufacturing.",
+          "Ability to develop an idea into a workable solution.",
+          "Good written and spoken Finnish and English.",
+          "Driving license."
+        ],
+        "job_responsibilities": [
+          "Develop new mechanical features and improve existing products.",
+          "Create 3D models, assemblies and manufacturing drawings in Autodesk Inventor.",
+          "Support sales with layouts, drawings, technical concepts, and customer-specific solutions.",
+          "Support sales in interaction with customers.",
+          "Work closely with software and electrical development to integrate mechanical and control functions.",
+          "Support prototyping, testing and troubleshooting."
+        ],
+        "what_we_offer": [
+          "A varied role with involvement from concept to finished machine.",
+          "Significant influence on product development.",
+          "Close cooperation across mechanical, electrical and software development.",
+          "A mix of engineering, customer projects and practical work.",
+          "Domestic and international work and travel."
+        ],
+        "search_keywords": "Mechanical Engineer Automation Engineer 3D CAD Inventor Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-11-30 17:51:47",
+    "jobs": [
+      {
+        "id": "c9a8e0d9",
+        "job_id": "it-support-specialist-kokkola-c9a8e0d9",
+        "processed": true,
+        "title": "IT Support Specialist",
+        "company": "Cabb",
+        "job_category": "information-technology",
+        "jobLocation": [
+          "Kokkola"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/it-tukihenkilo-smsps-20769811",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/it-tukihenkilo-smsps-20769811",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/information-technology/it-support-specialist-kokkola-c9a8e0d9",
+        "date_posted": "2026-11-30",
+        "date_expires": "2026-12-30",
+        "scraped_at": "2026-11-30 17:51:47",
+        "open_positions": 1,
+        "salary_range": "salary expectations by Sunday 20 December 2026",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join CABB as a IT Support Specialist and grow your career in Kokkola. Check the job details and apply now.",
+        "description": "CABB is seeking an IT Support Specialist to join their Kokkola factory IT team and contribute to the international IT organization of CABB Group. As an IT Support Specialist, you will resolve user support requests, guide users in device and software usage, manage workstations and other terminal devices, plan and implement leasing exchanges, and handle user IDs and access rights. You will also collaborate with IT partners and the group's IT organization. Requirements include an IT education or relevant practical experience, knowledge of Windows workstations and common office software, a service-oriented approach, problem-solving and cooperation skills, fluency in Finnish and English, and a willingness to develop skills in a supportive IT environment.",
+        "what_we_expect": [
+          "An IT education suitable for the position or similar knowledge of practical tasks.",
+          "Some experience in IT support tasks.",
+          "Knowledge of Windows workstations and the most common office software.",
+          "A service-oriented, self-initiative and systematic approach.",
+          "Good problem-solving and cooperation skills.",
+          "Fluency in Finnish and the ability to communicate in English."
+        ],
+        "job_responsibilities": [
+          "Resolve user support requests and guide them in the use of devices and software.",
+          "Install, maintain and manage the lifecycle of workstations and other terminal devices.",
+          "Plan and implement leasing exchanges.",
+          "Manage user IDs and access rights.",
+          "Cooperate with IT partners and the group's IT organization."
+        ],
+        "what_we_offer": [
+          "A versatile job.",
+          "A permanent, full-time employment relationship in an international industrial company.",
+          "A good orientation and the support of a competent IT team.",
+          "The opportunity to develop skills as part of a local and experienced IT team and the international IT organization of the group.",
+          "The opportunity to work remotely one day a week on average."
+        ],
+        "search_keywords": "IT support, specialist, factory, international, Kokkola, CABB, permanent, full-time, Windows, office software, support, maintenance, cooperation, development, remote",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/27.png"
+      }
+    ]
   }
 ]
