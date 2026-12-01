@@ -460705,117 +460705,6 @@
   },
 
   {
-    "scrape_timestamp": "2026-11-30 17:51:30",
-    "jobs": [
-      {
-        "id": "cc87b8b1",
-        "job_id": "director-of-professional-teacher-training-jyväskylä-cc87b8b1",
-        "processed": true,
-        "title": "Director of Professional Teacher Training",
-        "company": "Jyväskylän ammattikorkeakoulu",
-        "job_category": "education",
-        "jobLocation": [
-          "Jyväskylä"
-        ],
-        "jobRegions": [],
-        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/johtaja-ammatillinen-opettajakoulutus-sjsyv-20682947",
-        "jobLink": "https://duunitori.fi/tyopaikat/tyo/johtaja-ammatillinen-opettajakoulutus-sjsyv-20682947",
-        "job_employer_email": "",
-        "job_employer_name": "",
-        "job_employer_phone_no": "",
-        "jobUrl": "https://findjobsinfinland.fi/jobs/education/director-of-professional-teacher-training-jyväskylä-cc87b8b1",
-        "date_posted": "2026-10-30",
-        "date_expires": "2026-11-29",
-        "scraped_at": "2026-11-30 17:51:30",
-        "open_positions": 1,
-        "salary_range": "7 500–8 000 €/kk",
-        "workTime": "Full-time",
-        "continuityOfWork": "Permanent",
-        "language_requirements": [
-          "Finnish"
-        ],
-        "meta_description": "Jyväskylän ammattikorkeakoulu is hiring a Director of Professional Teacher Training in Jyväskylä. Explore the job responsibilities, benefits, and apply today.",
-        "description": "Join Jyväskylän ammattikorkeakoulu as the Director of Professional Teacher Training and shape the future of high-quality vocational teacher training in Finland and internationally. This full-time, permanent position offers a salary range of 7,500–8,000 €/kk and requires strong management experience, a deep understanding of the university environment, and excellent international capabilities. You will lead the professional teacher training college, manage RDI and service business, finance, and personnel, and actively participate in international education projects and exports. Your role will involve building networks with vocational second-degree institutions, universities of applied sciences, universities, and international partners.",
-        "what_we_expect": [
-          "Strong experience in management and front-line work.",
-          "Ability to support an expert organization to achieve its goals effectively.",
-          "Excellent international ability.",
-          "Knowledge of the university environment.",
-          "Own networks with you and work smoothly in various interaction situations.",
-          "Commitment to your operating environment and be a present leader."
-        ],
-        "job_responsibilities": [
-          "Manage our professional teacher training college in a productive and research-based manner together with the heads of the unit and the staff.",
-          "Are active in international education development and research projects and education exports.",
-          "Act as a sought-after network builder and valued partner in Jamk's partner organizations: vocational second degree, universities of applied sciences, universities and international partners (e.g. European University E³UDRES² network).",
-          "Promote the development of Jamki's staff's pedagogical competence, cooperation structures and professional doctoral degrees together with the vice-rector of education.",
-          "Messages to effectively build Jamki's domestic and international brand."
-        ],
-        "what_we_offer": [],
-        "search_keywords": "director professional teacher training education management international development research",
-        "display_mode": "fallback",
-        "image_url": "https://findjobsinfinland.fi/images/jobs/other/27.png"
-      }
-    ]
-  },
-
-  {
-    "scrape_timestamp": "2026-11-30 17:51:32",
-    "jobs": [
-      {
-        "id": "7ced3a35",
-        "job_id": "gnss-and-rtk-positioning-network-expert-vantaa-7ced3a35",
-        "processed": true,
-        "title": "GNSS and RTK Positioning Network Expert",
-        "company": "Karera Oy",
-        "job_category": "information-technology",
-        "jobLocation": [
-          "Vantaa"
-        ],
-        "jobRegions": [],
-        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/karera-oy-gnss-ja-rtk-paikannusverkon-asiantuntija-sdsuu-20686275",
-        "jobLink": "https://duunitori.fi/tyopaikat/tyo/karera-oy-gnss-ja-rtk-paikannusverkon-asiantuntija-sdsuu-20686275",
-        "job_employer_email": "",
-        "job_employer_name": "",
-        "job_employer_phone_no": "",
-        "jobUrl": "https://findjobsinfinland.fi/jobs/information-technology/gnss-and-rtk-positioning-network-expert-vantaa-7ced3a35",
-        "date_posted": "2026-10-30",
-        "date_expires": "2026-11-29",
-        "scraped_at": "2026-11-30 17:51:32",
-        "open_positions": 1,
-        "salary_range": "4800 € - 6500 € / kk, kokemuksestasi riippuen, neuvoteltavissa.",
-        "workTime": "Full-time",
-        "continuityOfWork": "Permanent",
-        "language_requirements": [
-          "Finnish"
-        ],
-        "meta_description": "Karera Oy is hiring a GNSS and RTK Positioning Network Expert in Vantaa. Explore the job responsibilities, benefits, and apply today.",
-        "description": "At Karera Oy in Vantaa, we are seeking a GNSS and RTK positioning network expert to take responsibility for the operation and continuous development of our RTK network. Key responsibilities include maintaining the network, monitoring its operation, investigating and troubleshooting issues, and developing the Postgres databases that power our services. Ideal candidates will have a solid understanding of technical entities, problem-solving skills, and an interest in GNSS and RTK technology, with experience in databases a plus. This is a full-time, permanent position with a salary range of 4800 € - 6500 € / kk, negotiable based on experience. Fluency in Finnish is required. Join us to build and develop the Finnish RTK network and contribute to our service development.",
-        "what_we_expect": [
-          "Understanding technical entities.",
-          "Ability to solve technical problems.",
-          "Willingness to learn more.",
-          "Understanding the basics of GNSS and satellite positioning.",
-          "Interest in RTK technology.",
-          "Experience and understanding of databases."
-        ],
-        "job_responsibilities": [
-          "Maintenance of the RTK network.",
-          "Monitoring the operation of the network.",
-          "Investigating problem situations.",
-          "Updates and tasks related to positioning services and base stations.",
-          "Troubleshooting.",
-          "Technical development of the Postgres databases on which our service runs."
-        ],
-        "what_we_offer": [],
-        "search_keywords": "GNSS RTK network development database programming",
-        "display_mode": "fallback",
-        "image_url": "https://findjobsinfinland.fi/images/jobs/other/17.png"
-      }
-    ]
-  },
-
-  {
     "scrape_timestamp": "2026-11-30 17:51:35",
     "jobs": [
       {
@@ -479797,6 +479686,1281 @@
         "search_keywords": "dental assistant healthcare oral health professional",
         "display_mode": "fallback",
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/28.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:20:27",
+    "jobs": [
+      {
+        "id": "eb9d6aa5",
+        "job_id": "junior-analyst-espoo-eb9d6aa5",
+        "processed": true,
+        "title": "Junior Analyst",
+        "company": "Gasum Oyj",
+        "job_category": "government-and-public-sector",
+        "jobLocation": [
+          "Espoo",
+          "Jyväskylä"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://emp.jobylon.com/applications/jobs/400914/create/?utm_source=molfi&utm_medium=promotionserializer",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/98dc33e6-81aa-44bd-a2b6-7cda39e9b1ea/en",
+        "job_employer_email": "taavi.leikola@gasum.com",
+        "job_employer_name": "Taavi Leikola",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/government-and-public-sector/junior-analyst-espoo-eb9d6aa5",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-01 18:20:27",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "English",
+          "Finnish"
+        ],
+        "meta_description": "Join Gasum Oyj as a Junior Analyst and grow your career in Espoo. Check the job details and apply now.",
+        "description": "Join Gasum Oyj as a Junior Analyst in our Power business unit, where you will analyze power markets and customer cases, prepare and check data, and support reporting. You will work in a dynamic environment, developing our management and analytics platform, and potentially supporting project coordination and monthly reporting. With guidance from experienced colleagues, you will gain hands-on experience in power markets, analytical tools, and business processes. The role is fixed-term until the end of September 2027, with a preferred start date of January 7. Requirements include a relevant university degree or studies nearing completion, fluency in Finnish and English, practical experience in data analysis and reporting, and skills in Python or SQL.",
+        "what_we_expect": [
+          "Relevant university degree or studies nearing completion, in a field such as economics, engineering, mathematics or data analytics.",
+          "Fluent in Finnish and English (other Nordic language is an advantage).",
+          "Practical experience in data analysis and reporting, including using AI tools to support your work.",
+          "An interest in power markets, customer solutions and the practical use of AI in analysis.",
+          "Confidence working with data and skills in Python or SQL.",
+          "Strong analytical and problem-solving skills."
+        ],
+        "job_responsibilities": [
+          "Analyze power markets and customer cases.",
+          "Prepare and check data.",
+          "Support reporting.",
+          "Support project coordination and monthly reporting.",
+          "Test changes, check data quality, update documentation and help implement agreed improvements.",
+          "Support customer implementations, keep work instructions up to date and flag issues to the relevant colleagues."
+        ],
+        "what_we_offer": [
+          "Interesting tasks in a Nordic work environment and a front row seat into the renewable energy transition.",
+          "A positive and encouraging work community that drives change together.",
+          "Development opportunities in our sustainable, innovative and inclusive company.",
+          "A forward looking and modern workplace and an encouraging team to support you.",
+          "Flexibility in terms of working remotely or at the office in accordance with job requirements."
+        ],
+        "search_keywords": "junior analyst power market data analysis reporting ai tools",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/8.png"
+      },
+      {
+        "id": "47dcc7cb",
+        "job_id": "service-station-worker-oulu-47dcc7cb",
+        "processed": true,
+        "title": "Service Station Worker",
+        "company": "Huoltamo ja Kahvio Kjellman Ky, Oulu",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Oulu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:toni.kjellman@huoltoasemat.teboil.fi?subject=Application%20for%20the%20Job%20-%20Service%20Station%20Worker&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Service%20Station%20Worker.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f1f87a89-a72e-4d28-8925-4755138c6916/en",
+        "job_employer_email": "toni.kjellman@huoltoasemat.teboil.fi",
+        "job_employer_name": "Toni Kjellman",
+        "job_employer_phone_no": "+358505841698",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/service-station-worker-oulu-47dcc7cb",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-01 18:20:27",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Huoltamo ja Kahvio Kjellman Ky, Oulu as a Service Station Worker and grow your career in Oulu. Check the job details and apply now.",
+        "description": "Huoltamo ja Kahvio Kjellman Ky in Oulu is seeking a motivated and customer service-oriented Service Station Worker for a permanent, full-time position. Responsibilities include providing excellent customer service, handling checkout, manufacturing lunch and showcase products, booking service appointments, selling betting, and performing cleaning duties. Fast food preparation skills are advantageous. Applicants should have a positive attitude and be ready to work mainly in the evenings and weekends. Send your CV to toni.kjellman@huoltoasemat.teboil.fi. A good attitude is a must!",
+        "what_we_expect": [
+          "Good attitude.",
+          "Customer service-minded.",
+          "Motivated."
+        ],
+        "job_responsibilities": [
+          "Customer service.",
+          "Checkout.",
+          "Manufacturing of lunch and showcase products and Rolls products.",
+          "Booking service appointments.",
+          "Betting sales.",
+          "Cleaning."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "service station worker customer service checkout manufacturing betting sales cleaning",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/19.png"
+      },
+      {
+        "id": "019a0f87",
+        "job_id": "special-class-teacher-raisio-019a0f87",
+        "processed": true,
+        "title": "Special Class Teacher",
+        "company": "Raision kaupunki",
+        "job_category": "education",
+        "jobLocation": [
+          "Raisio"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/754430/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/c146e979-60ca-4307-ad93-b2a87d80c434/en",
+        "job_employer_email": "tatu.vahala@raisio.fi",
+        "job_employer_name": "Tatu Vahala",
+        "job_employer_phone_no": "0447971165",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/special-class-teacher-raisio-019a0f87",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-15",
+        "scraped_at": "2026-12-01 18:20:27",
+        "open_positions": 1,
+        "salary_range": "Salary according to ovtes €3316",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Special Class Teacher at Raision kaupunki in Raisio. Apply now and take the next step in your career.",
+        "description": "The Kerttula school in Raisio seeks a dedicated special class teacher to join its team starting January 1, 2027. Responsibilities include teaching the religion of Islam for grades 1-6 and focusing on grades 3 and 5-6 in the 2026-2027 academic year. The ideal candidate will have experience in fostering home-school cooperation, supporting positive student behavior, and promoting co-teaching. A background in S2 teaching and school-level development is beneficial. Key requirements include activity and participation, self-direction, teamwork, flexibility, and a commitment to the school's common operating culture. Free access to the Raisio swimming center Ulpukka and the gym, along with the ePassi benefit and hobby opportunities, are offered.",
+        "what_we_expect": [
+          "Interest and experience in the development of cooperation between home and school and the tasks of the parents' association liaison teacher.",
+          "Experience in positively supporting student behavior and development tasks of the positive pedagogy and notice good model.",
+          "Interest in developing and promoting co-teaching.",
+          "Experience in S2 teaching and school-level development.",
+          "Activity and participation.",
+          "Self-direction and initiative."
+        ],
+        "job_responsibilities": [
+          "Teaching the religion of Islam for grades 1-6.",
+          "Teaching grades 3 and 5-6 in the academic year 2026-2027."
+        ],
+        "what_we_offer": [
+          "Free access to the Raisio swimming center Ulpukka.",
+          "The gym.",
+          "The ePassi benefit.",
+          "Hobby opportunities offered by the active recreation committee."
+        ],
+        "search_keywords": "special class teacher religion of Islam grades 1-6 teaching cooperation with parents initiative flexibility",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
+      },
+      {
+        "id": "cdf4950d",
+        "job_id": "home-delivery-driver-helsinki-cdf4950d",
+        "processed": true,
+        "title": "Home Delivery Driver",
+        "company": "Tandoori Villa Oy, Helsinki",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:info@tandoorivilla.fi?subject=Application%20for%20the%20Job%20-%20Home%20Delivery%20Driver&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Home%20Delivery%20Driver.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/66c0d7fc-712f-4944-96dd-14d6b9eceaf8/en",
+        "job_employer_email": "info@tandoorivilla.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/home-delivery-driver-helsinki-cdf4950d",
+        "date_posted": "2026-12-01",
+        "date_expires": "2027-04-30",
+        "scraped_at": "2026-12-01 18:20:27",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English",
+          "Swedish"
+        ],
+        "meta_description": "Apply now for a Home Delivery Driver role at Tandoori Villa Oy, Helsinki. Join the team and build your career in Helsinki.",
+        "description": "Home delivery using your own car, transporting food orders from Tandoori Villa Oy in Helsinki to customers, ensuring safe and timely delivery, careful handling of food, compliance with delivery instructions, and providing excellent customer service. The role involves contacting the restaurant and customers when necessary, and requires reliability, professionalism, teamwork, and a willingness to learn. Working in Finnish, English, and Swedish, this full-time, permanent position offers the opportunity to contribute to a growing business in the heart of Helsinki.",
+        "what_we_expect": [
+          "Reliability.",
+          "Professionalism.",
+          "Teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [
+          "Transporting food orders from the restaurant to customers with your own car.",
+          "Safe and timely delivery of orders.",
+          "Careful handling of food.",
+          "Compliance with delivery instructions.",
+          "Good customer service.",
+          "Contact with the restaurant and customers if necessary."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "home delivery driver food restaurant transportation",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/2.png"
+      },
+      {
+        "id": "9bd23187",
+        "job_id": "sales-representative-karkkila-9bd23187",
+        "processed": true,
+        "title": "Sales Representative",
+        "company": "Alen Jarkko Tmi, Karkkila",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Karkkila"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:jarkko.alen@alen.fi?subject=Application%20for%20the%20Job%20-%20Sales%20Representative&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Sales%20Representative.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b49fed96-6a60-487d-a403-e67b20f26cfe/en",
+        "job_employer_email": "jarkko.alen@alen.fi",
+        "job_employer_name": "Jarkko Alen",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/sales-representative-karkkila-9bd23187",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-20",
+        "scraped_at": "2026-12-01 18:20:27",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Alen Jarkko Tmi, Karkkila is hiring a Sales Representative in Karkkila. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Alen Jarkko Tmi is seeking a Sales Representative for permanent, full-time employment in Karkkila, Finland. Responsibilities include selling in various locations such as event centers, fairs, markets, and different departments using sales carts and tents. A positive attitude, reliability, professionalism, teamwork, and a willingness to learn are essential. Applicants must have a driver's license to travel between locations. Applications should be sent to jarkko.alen@alen.fi. The work schedule focuses on weekends with 20-30 hours per week, and the position starts immediately.",
+        "what_we_expect": [
+          "A good attitude.",
+          "Reliability.",
+          "Professionalism.",
+          "Teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [
+          "Sales take place according to the sales location, in own sales carts, sales tents or in different departments."
+        ],
+        "what_we_offer": [
+          "A vehicle or at least a driver's license is necessary to get around."
+        ],
+        "search_keywords": "sales representative event market fair",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/26.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:20:28",
+    "jobs": [
+      {
+        "id": "e9998921",
+        "job_id": "traveling-sales-representative-helsinki-e9998921",
+        "processed": true,
+        "title": "Traveling Sales Representative",
+        "company": "Key Solutions Helsinki",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://career.keysolutions.fi/jobs/7362822-matkustava-myyntiedustaja-koko-suomi/applications/new?promotion=2322753-tyomarkkinatori",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7f034925-1645-4430-a8e8-1dc0a6160d20/en",
+        "job_employer_email": "julia.kahelin@keysolutions.fi",
+        "job_employer_name": "Julia Kahelin",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/traveling-sales-representative-helsinki-e9998921",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-01 18:20:28",
+        "open_positions": 1,
+        "salary_range": "salary + commission without ceiling Full-time a",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Key Solutions Helsinki as a Traveling Sales Representative in Helsinki. Learn more about the role and apply now.",
+        "description": "Key Solutions Helsinki is seeking dynamic and ambitious Traveling Sales Representatives to join our expanding team. As a representative, you will be responsible for the entire sales process, from initial contact to closing deals, and will have the opportunity to travel across Finland. Fluency in Finnish and strong communication skills are essential, along with the ability to work both independently and in a team. We offer a guaranteed salary plus commission, full-time permanent employment, and comprehensive support including accommodation and travel expenses during business trips. Key Business School provides sales and leadership training, and personal coaching is available to help you succeed.",
+        "what_we_expect": [
+          "Fluent Finnish language skills and good communication skills.",
+          "Ability to work both in a team and independently and proactively.",
+          "Willingness to travel around Finland.",
+          "Ambition and ambition to develop.",
+          "Courage to jump into the zone of discomfort."
+        ],
+        "job_responsibilities": [
+          "Responsible for the entire sales process, from the first contact to closing the deal."
+        ],
+        "what_we_offer": [
+          "Guaranteed salary + commission without ceiling.",
+          "Full-time and permanent employment and occupational health care.",
+          "Accommodation and travel expenses covered during business trips.",
+          "Sales and leadership training at Key Business School, personal coaching and your own coach to help you get started.",
+          "Excellent opportunities to advance your career in a growing international group according to your own interest and ambition.",
+          "Ambitious and encouraging company culture where employees are cared for and supported."
+        ],
+        "search_keywords": "sales representative finland travel marketing",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/6.png"
+      },
+      {
+        "id": "975e3050",
+        "job_id": "mechanic-kotka-975e3050",
+        "processed": true,
+        "title": "Mechanic",
+        "company": "Raskaspari Oy, Korjaamo Kotka",
+        "job_category": "technical-services",
+        "jobLocation": [
+          "Kotka"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:heikki.joutjarvi@raskaspari.fi?subject=Application%20for%20the%20Job%20-%20Mechanic&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Mechanic.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/5a497458-e520-45c2-af7b-7a7e5d9ce256/en",
+        "job_employer_email": "heikki.joutjarvi@raskaspari.fi",
+        "job_employer_name": "Heikki Joutjärvi",
+        "job_employer_phone_no": "050 595 9392",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/technical-services/mechanic-kotka-975e3050",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-20",
+        "scraped_at": "2026-12-01 18:20:28",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Mechanic role at Raskaspari Oy, Korjaamo Kotka. Join the team and build your career in Kotka.",
+        "description": "We are seeking a competent and motivated commercial vehicle mechanic for our permanent, full-time position at Raskaspari Oy in Kotka. Ideal candidates will have basic training and experience in the duties of an installer or a strong motivation to learn. You should be flexible, self-initiated, and willing to work shifts. Enjoy high-quality Volvo trainings, modern tools, and versatile tasks with the best products in the field. Join a great team that values cooperation and expertise, and receive excellent employment benefits. If you want to be part of a professional team in a safe and supportive work environment, apply today!",
+        "what_we_expect": [
+          "Basic training and experience in the duties of an installer and/or strong motivation to learn.",
+          "Flexible and self-initiated approach to work.",
+          "Willingness for shift work."
+        ],
+        "job_responsibilities": [
+          "Basic training and experience in the duties of an installer and/or strong motivation to learn.",
+          "Versatile tasks with the best products in the field."
+        ],
+        "what_we_offer": [
+          "High-quality Volvo trainings to develop and maintain professional skills.",
+          "Modern tools and a modern work environment.",
+          "Versatile tasks with the best products in the field.",
+          "A great team, where cooperation and expertise are valued.",
+          "Excellent employment benefits that support your well-being."
+        ],
+        "search_keywords": "mechanic vehicle maintenance training benefits",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/15.png"
+      },
+      {
+        "id": "03f276b1",
+        "job_id": "automation-expert-project-manager-vantaa-03f276b1",
+        "processed": true,
+        "title": "Automation Expert / Project Manager",
+        "company": "Caverion Suomi Oy",
+        "job_category": "information-technology",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ats.talentadore.com/apply/automaatioasiantuntija-projektinhoitaja-vantaa/Zy1BL7",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/666d2ee1-067a-421a-b704-dc8eb51333dd/en",
+        "job_employer_email": "pekka.leipala@caverion.com",
+        "job_employer_name": "Pekka Leipälä",
+        "job_employer_phone_no": "050 3050000",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/information-technology/automation-expert-project-manager-vantaa-03f276b1",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-12-01 18:20:28",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English",
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Automation Expert / Project Manager at Caverion Suomi Oy. Great opportunity in Vantaa — apply now.",
+        "description": "Automation expert / project manager, Vantaa, you will be part of Caverion Suomi Oy, where your skills contribute to creating intelligent and sustainable buildings. This role involves practical planning, coordination, and implementation of building automation projects, defining and ordering materials, participating in site meetings, and handling programming and maintenance tasks. Suitable for professionals with relevant education and experience in building automation, this permanent, full-time position in Vantaa offers a competitive hourly wage based on Finnish collective agreements. If you are self-driven, efficient, and possess strong communication skills, this could be the ideal opportunity to build a more sustainable future.",
+        "what_we_expect": [
+          "Appropriate education, for example automation/electrical fitter or automation/electrical engineer.",
+          "Practical experience in building automation tasks and readiness to participate in system implementation, troubleshooting and programming.",
+          "Experience in implementing building automation projects, project management or working as a responsible member of a project team.",
+          "Understanding of building technology processes, building automation systems, lighting control systems or LVIAS systems.",
+          "Good IT skills; you control the use of IT equipment and computer programs.",
+          "B driver's license, in the task you will move with your own car."
+        ],
+        "job_responsibilities": [
+          "Practical planning, coordination and implementation of building automation small projects.",
+          "Defining and ordering materials and equipment.",
+          "Participating in site and contractor meetings and clarifying issues that come up at the site.",
+          "Programming, implementation and expert tasks of building automation systems.",
+          "System service and maintenance tasks."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "automation project manager building technology",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/12.png"
+      },
+      {
+        "id": "f8bddd49",
+        "job_id": "nurse-mtpfirst-line-raasepori-f8bddd49",
+        "processed": true,
+        "title": "Nurse, MTP/First Line",
+        "company": "Länsi-Uudenmaan hyvinvointialue",
+        "job_category": "healthcare",
+        "jobLocation": [
+          "Raasepori"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/LUVN-05-465-26/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/5d4050f0-abd7-44fc-8ac2-c828bef0ab4b/en",
+        "job_employer_email": "pamela.stoor@luvn.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/healthcare/nurse-mtpfirst-line-raasepori-f8bddd49",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-15",
+        "scraped_at": "2026-12-01 18:20:28",
+        "open_positions": 1,
+        "salary_range": "Tasopalkka : 3282,85 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "Finnish",
+          "Swedish"
+        ],
+        "meta_description": "Apply now for a Nurse, MTP/First Line role at Länsi-Uudenmaan hyvinvointialue. Join the team and build your career in Raasepori.",
+        "description": "Are you a dedicated nurse with expertise in mental health and substance abuse services seeking to contribute to the development of innovative treatment models? Join Länsi-Uudenmaan hyvinvointialue in Raasepori as a Nurse, MTP/First Line, where you will assess the need for treatment, work at the emergency reception, and develop the role of a mental health and substance abuse nurse. This temporary, full-time position offers versatile work combining customer care, development, and training, along with the support of a competent team and opportunities for skill development through online training. The role requires strong expertise, the ability to work independently, and proficiency in Finnish and Swedish.",
+        "what_we_expect": [
+          "Strong expertise in mental health and substance abuse work.",
+          "Ability to work and develop independently.",
+          "Courageous, positive attitude and initiative.",
+          "Oral and written Swedish and Finnish language skills are a plus."
+        ],
+        "job_responsibilities": [
+          "Assess the need for treatment of mental health and substance abuse patients and refer them to further treatment.",
+          "Work at Raasepor's emergency reception.",
+          "Develop and conceptualize the role of a mental health and substance abuse nurse in a service with extensive opening hours.",
+          "Take part in internal training (e.g. Identifying a substance abuse problem and talking about it)."
+        ],
+        "what_we_offer": [
+          "The opportunity to be involved in renewing services and influencing the treatment path of customers.",
+          "Versatile work that combines customer work, development and training.",
+          "The support of an encouraging and competent team.",
+          "A lunch allowance of €300 per year, which can be used for cultural, wellness, sports or travel ticket benefits.",
+          "Opportunities to develop skills through Eduhouse and Oppiporti's extensive online training."
+        ],
+        "search_keywords": "nurse mental health substance abuse emergency reception shift work training",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
+      },
+      {
+        "id": "e8cbe84d",
+        "job_id": "electrician-hamina-e8cbe84d",
+        "processed": true,
+        "title": "Electrician",
+        "company": "Visio Sähkö Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Hamina",
+          "Iitti",
+          "Kotka",
+          "Kouvola",
+          "Miehikkälä",
+          "Pyhtää",
+          "Virolahti"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://visiohr.likeit.fi/apply/76233017",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/c7a9ca66-9964-4d66-8bfb-b4e1332133c3/en",
+        "job_employer_email": "perttu.ikonen@visiohr.fi",
+        "job_employer_name": "Perttu Ikonen",
+        "job_employer_phone_no": "+358505771042",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/electrician-hamina-e8cbe84d",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-16",
+        "scraped_at": "2026-12-01 18:20:28",
+        "open_positions": 1,
+        "salary_range": "salary determined according to your skills",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Visio Sähkö Oy as a Electrician and grow your career in Hamina. Check the job details and apply now.",
+        "description": "We are seeking an experienced electrician for independent installations in the Kotka area. Responsibilities include basic electrical installations and connecting centers, with a focus on ventilation machine installations. A strong work ethic and good communication skills are essential. This is a full-time, permanent position with a competitive hourly wage based on Finnish collective agreements. Requirements include education in the electrical field, valid professional cards, good knowledge of Finnish, and a proven track record in electrical work. Benefits include salary payment twice a month, orientation to work, suitable work equipment, round-the-clock support, and opportunities for skill development and advancement.",
+        "what_we_expect": [
+          "Education in the electrical field.",
+          "Experience in electrical work.",
+          "Valid professional cards (work safety card and electrical work safety card).",
+          "Good knowledge of the Finnish language.",
+          "High work ethic."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "TES of the salary determined according to your skills.",
+          "Salary payment twice a month.",
+          "Orientation to work.",
+          "Work equipment suitable for each job.",
+          "Round-the-clock support in work matters.",
+          "The opportunity to develop your skills and advance to more demanding positions."
+        ],
+        "search_keywords": "electrician installation maintenance Kotka Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:20:30",
+    "jobs": [
+      {
+        "id": "39a7aa11",
+        "job_id": "early-childhood-education-teacher-helsinki-39a7aa11",
+        "processed": true,
+        "title": "Early Childhood Education Teacher",
+        "company": "Pilke Playschool Espoonlahti",
+        "job_category": "education",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ats.talentadore.com/apply/varhaiskasvatuksen-opettaja/mWXgBk",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/2e4c435a-a201-46e7-9450-15ab85e3aed6/en",
+        "job_employer_email": "riikka.jokela@pilkepaivakodit.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "0444939058",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/early-childhood-education-teacher-helsinki-39a7aa11",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-10",
+        "scraped_at": "2026-12-01 18:20:30",
+        "open_positions": 1,
+        "salary_range": "salary €2831",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English",
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Early Childhood Education Teacher at Pilke Playschool Espoonlahti. Great opportunity in Helsinki — apply now.",
+        "description": "Pilke Playschool Espoonlahti is seeking an Early Childhood Education Teacher to join our team in Helsinki, starting on January 11, 2027. As a bilingual educator fluent in both Finnish and English, you will play a crucial role in guiding young children through play-based learning. Our goal is to provide a warm, supportive environment where children aged 0-6 can thrive. The position offers a competitive monthly salary ranging from €2831.64 to €3086.53, a signing bonus of €1,500, and opportunities for professional development. Join us in Espoonlahti, where we value a positive, active attitude and strong communication skills. Apply now to influence the early years of many children's lives.",
+        "what_we_expect": [
+          "Fluently speak both Finnish and English.",
+          "Comfortable with young children.",
+          "Understand the pedagogy of young children.",
+          "Positive and active attitude.",
+          "Good communication skills.",
+          "Ability to face children genuinely."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Monthly salary €2831.64-€3086.53 depending on your experience.",
+          "Master's supplement of €153.75/month for a Master's in Education.",
+          "Signing bonus €1,500.",
+          "Support for training and qualification in accordance with the 2030 eligibility requirements.",
+          "Inspiring, agile and gentle operating culture.",
+          "Work community committed to acting in the best interest of the child."
+        ],
+        "search_keywords": "early childhood education teacher finland pilke playschool espoonlahti",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/28.png"
+      },
+      {
+        "id": "79c90bb9",
+        "job_id": "snowworker-helsinki-79c90bb9",
+        "processed": true,
+        "title": "Snowworker",
+        "company": "TaitoHuolto Oy, Helsinki",
+        "job_category": "construction",
+        "jobLocation": [
+          "Helsinki",
+          "Vantaa",
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:Alban.metolli@taitohuolto.fi?subject=Application%20for%20the%20Job%20-%20Snowworker&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Snowworker.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ef4654d0-0a23-45a6-9eaf-d4613fcdfdde/en",
+        "job_employer_email": "Alban.metolli@taitohuolto.fi",
+        "job_employer_name": "Alban Metolli",
+        "job_employer_phone_no": "0449802465",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/snowworker-helsinki-79c90bb9",
+        "date_posted": "2026-12-01",
+        "date_expires": "2027-02-28",
+        "scraped_at": "2026-12-01 18:20:30",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "A new job opportunity is available at TaitoHuolto Oy, Helsinki as a Snowworker in Helsinki. Learn more about the role and apply now.",
+        "description": "We are seeking a Snowworker for winter maintenance in the capital region and Uusimaa, focusing on residential and commercial properties. Key responsibilities include creating snow from entrances, stairs, and walkways, finishing machine plowing marks in tight spaces, and hand sanding to prevent slips. The role requires punctuality, initiative, and a careful approach to work. Full-time, permanent position with Finnish and English language proficiency required. Outdoor, physical work in varying weather conditions, with potential early morning, evening, and weekend shifts.",
+        "what_we_expect": [
+          "Punctuality.",
+          "Initiative.",
+          "A careful approach to work."
+        ],
+        "job_responsibilities": [
+          "Creation of snow from entrances, stairs, walkways and other manually managed areas.",
+          "Finishing machine plowing marks around doors, passageways and other tight spaces.",
+          "Hand sanding and slip prevention of walkways."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "snowworker construction maintenance outdoor",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/10.png"
+      },
+      {
+        "id": "95fa8272",
+        "job_id": "construction-worker-helsinki-95fa8272",
+        "processed": true,
+        "title": "Construction Worker",
+        "company": "TaitoHuolto Oy, Helsinki",
+        "job_category": "construction",
+        "jobLocation": [
+          "Helsinki",
+          "Vantaa",
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:Alban.metolli@taitohuolto.fi?subject=Application%20for%20the%20Job%20-%20Construction%20Worker&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Construction%20Worker.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/d38021af-50a9-43e8-8ffc-59d23bfa82be/en",
+        "job_employer_email": "Alban.metolli@taitohuolto.fi",
+        "job_employer_name": "Alban Metolli",
+        "job_employer_phone_no": "0449802465",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-worker-helsinki-95fa8272",
+        "date_posted": "2026-12-01",
+        "date_expires": "2027-03-31",
+        "scraped_at": "2026-12-01 18:20:30",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "A new job opportunity is available at TaitoHuolto Oy, Helsinki as a Construction Worker in Helsinki. Learn more about the role and apply now.",
+        "description": "We are seeking a construction worker for versatile renovation work in the capital region and the rest of Uusimaa, primarily focusing on apartments and other properties. Key responsibilities include bathroom and wet room renovations, such as demolition, foundation and tiling work; installation of kitchen furniture, countertops, and other kitchen parts; groundwork for floors and installation of laminate, vinyl, and parquet floors; leveling, sanding, and painting of walls and ceilings; and finishing works. Practical experience in bathroom renovations, kitchen and floor installations, as well as painting and leveling work is required. The position demands the ability to work both independently and as part of a work group, with a focus on careful and neat work.",
+        "what_we_expect": [
+          "Practical experience in bathroom renovations.",
+          "Practical experience in kitchen installations.",
+          "Practical experience in floor installations.",
+          "Ability to work independently.",
+          "Ability to work as part of a work group.",
+          "Careful work."
+        ],
+        "job_responsibilities": [
+          "Demolition of bathrooms and wet rooms.",
+          "Foundation and tiling work in bathrooms and wet rooms.",
+          "Installation of kitchen furniture.",
+          "Installation of countertops and other kitchen parts.",
+          "Groundwork for floors.",
+          "Installation of laminate, vinyl and parquet floors."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "construction worker renovation bathroom kitchen flooring painting",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/2.png"
+      },
+      {
+        "id": "86f2db07",
+        "job_id": "stage-worker-for-engine-assembly-tasks-tampere-86f2db07",
+        "processed": true,
+        "title": "Stage Worker for Engine Assembly Tasks",
+        "company": "Adecco Finland",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Tampere",
+          "Nokia"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://recruitment.fi.adecco.com/jobs/8821338-vaihetyontekija-moottorikokoonpanon-tehtaviin-nokialle/applications/new?promotion=2322606-tyomarkkinatori",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/aa7a6f05-2b91-43d9-98f0-f3c300b80f16/en",
+        "job_employer_email": "heidi.karkkainen@adecco.fi",
+        "job_employer_name": "Heidi Kärkkäinen",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/stage-worker-for-engine-assembly-tasks-tampere-86f2db07",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-23",
+        "scraped_at": "2026-12-01 18:20:30",
+        "open_positions": 1,
+        "salary_range": "Salary: According to the local agreement",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Adecco Finland is hiring a Stage Worker for Engine Assembly Tasks in Tampere. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Adecco Finland is seeking a Stage Worker for Engine Assembly Tasks at AGCO Power in Tampere, Nokia. Responsibilities include manual assembly and installation tasks on the engine assembly line, as well as robot-assisted steps. Previous experience in an industrial work environment and in installation and assembly is preferred, along with dexterity and a willingness to learn. The role involves 2-shift work (morning 6-14 and evening 14-22) and a starting salary of approximately €16.50/hour. Applications are accepted until December 13, 2026, and interested candidates should apply through Adecco's recruitment system.",
+        "what_we_expect": [
+          "Previous experience working in an industrial work environment.",
+          "Previous experience in installation and assembly work.",
+          "Dexterity with hands.",
+          "Willingness to learn and self-initiative.",
+          "Interest and hobby in working with machines and equipment and vehicles."
+        ],
+        "job_responsibilities": [
+          "Manual assembly and installation tasks on the engine assembly line.",
+          "Robot-assisted steps in engine assembly tasks."
+        ],
+        "what_we_offer": [
+          "2-shift work (morning 6-14 and evening 14-22).",
+          "Location: Nokia, Linnavuori.",
+          "Salary: According to the local agreement, starting salary approx. €16.50/h."
+        ],
+        "search_keywords": "stage worker engine assembly Nokia Linnavuori",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/21.png"
+      },
+      {
+        "id": "c81b2552",
+        "job_id": "migmag-welder-tornio-c81b2552",
+        "processed": true,
+        "title": "MIG/MAG Welder",
+        "company": "Landermet Oü",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Tornio"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:Landermet.ou@hmail.com?subject=Application%20for%20the%20Job%20-%20MIG/MAG%20Welder&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20MIG/MAG%20Welder.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/85ab18fc-4b5c-476f-a33a-a6b8ce52a98e/en",
+        "job_employer_email": "Landermet.ou@hmail.com",
+        "job_employer_name": "Fomin Ilja",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/migmag-welder-tornio-c81b2552",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-01 18:20:30",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Start your next job as a MIG/MAG Welder at Landermet Oü. Great opportunity in Tornio — apply now.",
+        "description": "Landermet Oü is seeking a MIG/MAG Welder (135/136) to join our team in Tornio. Key responsibilities include welding steel structures, manufacturing and assembling steel structures, reading technical drawings, preparing and fitting metal parts, checking weld quality, and adhering to safety and quality standards. Applicants should have previous experience in machine shop and welding, management of MIG/MAG welding processes, literacy of technical drawings, and the ability to work independently and accurately. If you meet these requirements and are fluent in Finnish and English, please send your application, resume, and welding qualifications to Landermet.ou@hmail.com.",
+        "what_we_expect": [
+          "Previous experience in machine shop and welding work.",
+          "Management of MIG/MAG welding processes 135/136.",
+          "Welding qualifications required for the job.",
+          "Literacy of technical drawings.",
+          "Ability to work independently, accurately and responsibly."
+        ],
+        "job_responsibilities": [
+          "Welding of steel structures with MIG/MAG processes 135/136.",
+          "Manufacture and assembly of steel structures.",
+          "Reading technical drawings.",
+          "Preparation and fitting of metal parts before welding.",
+          "Checking the quality of the weld mark.",
+          "Compliance with occupational safety and quality requirements."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "MIG MAG Welder steel structures machine shop welding qualifications",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/23.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:20:31",
+    "jobs": [
+      {
+        "id": "5c57d824",
+        "job_id": "assistant-espoo-5c57d824",
+        "processed": true,
+        "title": "Assistant",
+        "company": "RTK-Henkilöstöpalvelu Oy, Rauma",
+        "job_category": "business-and-administration",
+        "jobLocation": [
+          "Espoo",
+          "Kauniainen",
+          "Kirkkonummi",
+          "Vihti",
+          "Lohja",
+          "Karkkila",
+          "Siuntio",
+          "Inkoo",
+          "Raasepori",
+          "Hanko"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://rtkhenk.recru.eu/jobseeker/send-cv/id/0/p/0/token/d6c3baab7426618fd80556cf2b0f5b45?locale=fi&o=92",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/65782583-1e03-4afc-925f-758e443e9292/en",
+        "job_employer_email": "info@aana.fi",
+        "job_employer_name": "Marko Arohalmi",
+        "job_employer_phone_no": "044 412 5060",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/business-and-administration/assistant-espoo-5c57d824",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-01 18:20:31",
+        "open_positions": 1,
+        "salary_range": "Palkka alkaen 13,20 €/h (Espoossa ja Kauniaisissa alkaen 13,31 €/h) sekä ilta-, yö- ja viikonloppulisät.",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Assistant at RTK-Henkilöstöpalvelu Oy, Rauma. Great opportunity in Espoo — apply now.",
+        "description": "Apply to be an assistant at RTK-Henkilöstöpalvelu Oy in Espoo and surrounding areas! This role offers a permanent, part-time position with a starting salary of €13.20/h (€13.31/h in Espoo and Kauniainen) and additional evening, night, and weekend supplements. The job involves mapping language, communication, habits, and individual assistance needs with each client to ensure a personalized and reliable service. You will work with a client where cooperation truly works, and your absence will not disrupt the customer's daily routine. Regular customer feedback and development of work together ensure quality and trust. The employment contract is based on Aana, the collective agreement of the private social service sector, and you can agree on full-time, part-time, or gig-based working hours.",
+        "what_we_expect": [
+          "Reliability.",
+          "Situational awareness.",
+          "Respect for the customer's own way of life.",
+          "Experience in personal assistance or other work in the social and health sector.",
+          "Knowledge of Finnish or Swedish."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Employment contract with Aana, the collective agreement of the private social service sector.",
+          "Agreed working time: full-time or part-time or on a gig basis.",
+          "Familiarization with the customer before the start of work.",
+          "Contact person and the Aana community: you are not alone."
+        ],
+        "search_keywords": "assistant personal assistance social service reliability",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:20:32",
+    "jobs": [
+      {
+        "id": "b2d03e05",
+        "job_id": "ai-data-trainee-jyväskylä-b2d03e05",
+        "processed": true,
+        "title": "AI & Data Trainee",
+        "company": "Pengon Oy, Jyväskylä",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Jyväskylä"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:taru.kaaja@saranen.fi?subject=Application%20for%20the%20Job%20-%20AI%20%26%20Data%20Trainee&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20AI%20%26%20Data%20Trainee.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/368e577d-cc18-4b91-9c1a-c4a54c753fef/en",
+        "job_employer_email": "taru.kaaja@saranen.fi",
+        "job_employer_name": "Taru Kaaja, Saranen Consulting Oy",
+        "job_employer_phone_no": "044 460 2272",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/ai-data-trainee-jyväskylä-b2d03e05",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-01 18:20:32",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Pengon Oy, Jyväskylä as a AI & Data Trainee in Jyväskylä. Learn more about the role and apply now.",
+        "description": "Pengon Oy is seeking an AI & Data Trainee to grow into an expert in analytics, data, and artificial intelligence within a supportive and dynamic consulting team in Jyväskylä. This role, filled through workforce training, offers involvement in diverse customer projects where real business challenges are addressed using data, analytics, and AI. You will have the opportunity to develop into a responsible consultant, working from need identification to solution implementation. Suitable candidates are excited about learning, have experience in data and analytics, and are fluent in both Finnish and English. A keen interest in AI, analytics, and data, along with readiness to engage in client consulting, is essential.",
+        "what_we_expect": [
+          "Experience working with data and analytics.",
+          "Fluent Finnish language skills, as well as good knowledge of the English language.",
+          "Interest in artificial intelligence, analytics and data.",
+          "Readiness to act in a consulting role with clients.",
+          "A good attitude.",
+          "Reliability."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "The support of experienced consultants.",
+          "Interesting customer projects in different industries.",
+          "A flexible hybrid work model.",
+          "Low hierarchy and immediate work community.",
+          "The opportunity to build future AI-driven solutions as part of our company's strategy."
+        ],
+        "search_keywords": "AI trainee data analytics consulting Finland English",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/11.png"
+      },
+      {
+        "id": "fd706d4b",
+        "job_id": "junior-ai-solutions-engineer-espoo-fd706d4b",
+        "processed": true,
+        "title": "Junior AI Solutions Engineer",
+        "company": "ICEYE Oy, Espoo",
+        "job_category": "information-technology",
+        "jobLocation": [
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/d3a2964d-f812-4fc9-b604-359499c157b7/en",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/d3a2964d-f812-4fc9-b604-359499c157b7/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/information-technology/junior-ai-solutions-engineer-espoo-fd706d4b",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-15",
+        "scraped_at": "2026-12-01 18:20:32",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "Discover a new job opportunity as a Junior AI Solutions Engineer at ICEYE Oy, Espoo in Espoo. Apply now and take the next step in your career.",
+        "description": "ICEYE Oy is seeking a Junior AI Solutions Engineer to own and develop internal products end to end, working closely with Product Managers and business teams to understand and solve problems. You will prototype solutions using LLMs, no-code and low-code tools, and traditional code (Python, TypeScript), and ensure the software is clean, tested, and maintainable. Responsibilities include deploying tools on ICEYE’s internal platform, collecting user feedback, and documenting your work. You will collaborate with various business teams and stakeholders, and demonstrate your ability to ship real, impactful software. A degree in Computer Science, Data Science, Engineering, or a related field, proficiency in Python or TypeScript/JavaScript, and experience with AI basics are required.",
+        "what_we_expect": [
+          "Have a degree (or equivalent experience) in Computer Science, Data Science, Engineering, Information Systems, or a related field.",
+          "Write code in Python or TypeScript/JavaScript and are at ease with APIs.",
+          "Have built and shipped something real that other people use.",
+          "Know the basics of LLMs and AI: prompting, RAG, agents, and their limits.",
+          "Prototype quickly, from a script to a simple UI or workflow automation.",
+          "Explain technical ideas in plain language to non-technical colleagues."
+        ],
+        "job_responsibilities": [
+          "Own one or more internal products end to end.",
+          "Work with Product Managers and business teams to understand the problem and agree what to build.",
+          "Turn ideas into a clear technical plan.",
+          "Prototype fast using LLMs, no-code and low-code tools, and traditional code (Python, TypeScript).",
+          "Write and ship software: AI features, assistants, automations, and integrations with company data and internal systems.",
+          "Keep the code clean, tested, and easy to maintain."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "AI Solutions Engineer Computer Science Engineering Information Systems Python TypeScript LLMs",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
+      },
+      {
+        "id": "8fbf57b1",
+        "job_id": "employees-in-textile-service-industry-mäntsälä-8fbf57b1",
+        "processed": true,
+        "title": "Employees in Textile Service Industry",
+        "company": "Henkilöstöliiga",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Mäntsälä"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://tyopaikat.henkilostoliiga.fi/jobs/8820871-tyontekijoita-tekstiilipalvelualalle/applications/new?promotion=2322554-tyomarkkinatori",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f60c2ce5-e5b8-4bd3-8249-913b498386ff/en",
+        "job_employer_email": "nea.kattainen@henkilostoliiga.fi",
+        "job_employer_name": "Nea Kattainen",
+        "job_employer_phone_no": "+358400167076",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/employees-in-textile-service-industry-mäntsälä-8fbf57b1",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-20",
+        "scraped_at": "2026-12-01 18:20:32",
+        "open_positions": 1,
+        "salary_range": "11.42 - 14.96 EUR/hourly",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Employees in Textile Service Industry at Henkilöstöliiga. Great opportunity in Mäntsälä — apply now.",
+        "description": "Employees for the textile service industry are needed in Mäntsälä, Finland. This versatile role involves four different phases, alternating every hour, combining physical tasks with computer use. No prior experience is required as training is provided. The job offers flexible 3-shift work, including weekends, and can be a good fit for students or those looking for additional work. Requirements include self-initiative, good physical condition and endurance, basic IT skills, and the ability to work shifts. Applications must be submitted through the electronic application system. The employment is permanent and will last at least until spring 2027. Join our team and become part of the Personnel League, a leading personnel service company in Southern Finland.",
+        "what_we_expect": [
+          "Self-initiative and an attitude that sticks to work.",
+          "Good physical condition and endurance.",
+          "Basic IT skills.",
+          "Possibility to do shift work."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [],
+        "search_keywords": "textile service cleaning facility shifts",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/30.png"
+      },
+      {
+        "id": "4c533b21",
+        "job_id": "waitress-gig-work-turku-4c533b21",
+        "processed": true,
+        "title": "Waitress, Gig Work",
+        "company": "Eezy Henkilöstöpalvelut Oy",
+        "job_category": "hospitality-and-tourism",
+        "jobLocation": [
+          "Turku"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://tyopaikat.eezy.fi/tyopaikat/oKUTjfnBNUU6p8eGTUuZaw",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b15850cc-40bc-4b21-b4df-8652d0f7c421/en",
+        "job_employer_email": "piia.virrasoja@eezy.fi",
+        "job_employer_name": "Piia Virrasoja",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/hospitality-and-tourism/waitress-gig-work-turku-4c533b21",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-07",
+        "scraped_at": "2026-12-01 18:20:32",
+        "open_positions": 1,
+        "salary_range": "marava-työehtosopimuksen mukainen",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Eezy Henkilöstöpalvelut Oy is hiring a Waitress, Gig Work in Turku. Explore the job responsibilities, benefits, and apply today.",
+        "description": "We are seeking brisk and service-minded waiters for gig work during the Christmas and New Year season in Turku. Responsibilities include customer reception and service, taking and serving orders, cashier work, and maintaining cleanliness. Ideal candidates will have previous catering experience, a hygiene pass, and the ability to serve customers in Finnish and English. A positive attitude and the ability to work under pressure are essential. Apply now by creating a profile in the Eezy Talents service. We at Eezy strive for a diverse and equal workplace.",
+        "what_we_expect": [
+          "Customer service mentality and cheerful attitude and the ability to work under pressure.",
+          "Previous experience in catering.",
+          "Hygiene pass (dispensing pass is considered an advantage.).",
+          "Ability to serve customers in Finnish and English."
+        ],
+        "job_responsibilities": [
+          "Customer reception and service.",
+          "Taking orders and serving.",
+          "Cashier work.",
+          "General care for cleanliness."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "waitress gig work turku christmas new year season",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:20:33",
+    "jobs": [
+      {
+        "id": "7ae6d782",
+        "job_id": "early-childhood-education-teacher-kempele-7ae6d782",
+        "processed": true,
+        "title": "Early Childhood Education Teacher",
+        "company": "Touhula Touhuvekara",
+        "job_category": "education",
+        "jobLocation": [
+          "Kempele"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ats.talentadore.com/apply/varhaiskasvatuksen-opettaja/ZAYQOq",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9f7359f7-15eb-48ed-b264-03383b673689/en",
+        "job_employer_email": "eeva.nyman@touhula.fi",
+        "job_employer_name": "Eeva Nyman",
+        "job_employer_phone_no": "010 3258822",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/early-childhood-education-teacher-kempele-7ae6d782",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-13",
+        "scraped_at": "2026-12-01 18:20:33",
+        "open_positions": 1,
+        "salary_range": "Tarjoamme varhaiskasvatuksen opettajalle kilpailukykyisen palkan, joka kokoaikaisella työntekijällä sijoittuu välille 2 792,02 – 3 293,23 €/kk. Lopullinen palkka määräytyy työkokemusvuosien sekä mahdollisen erityisosaamiseen perustuvan henkilökohtaisen palkanlisän mukaan. Voimme haastattelutilanteessa keskustella erityisosaamisesi huomioimisesta ja palkan tarkemmasta sijoittumisesta palkkahaitariin.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Touhula Touhuvekara as a Early Childhood Education Teacher in Kempele. Learn more about the role and apply now.",
+        "description": "We are seeking an early childhood education teacher to join Touhula Touhuvekara in Kempele, where we prioritize a warm, community-driven environment. As the pedagogical leader of your team, you will plan activities and ensure high-quality construction processes, utilizing Touhula's annual pedagogical plan, Touhula Rhythm. You will bring an active, proactive approach, embracing play, adventures, and outdoor pedagogy to support children's learning. You will collaborate with the team to develop everyday activities and pedagogy, fostering a supportive work community where challenges are addressed openly. This permanent, full-time role offers a competitive salary and the opportunity to significantly influence the lives of children and families in a small, close-knit daycare center.",
+        "what_we_expect": [
+          "An active, proactive and forward-looking approach to work.",
+          "An interest in utilizing play, adventures and outdoor pedagogy as part of children's learning.",
+          "The desire to develop everyday activities and pedagogy together with the rest of the work community."
+        ],
+        "job_responsibilities": [
+          "You are the pedagogical leader of your team and an inspiring enabler.",
+          "You are responsible for the planning of your group's activities and the high-quality construction process, utilizing Touhula's annual pedagogical plan, Touhula Rhythm."
+        ],
+        "what_we_offer": [
+          "The opportunity to work in a small and communal daycare center where every employee has a genuine opportunity to influence the everyday life of children, families and the entire daycare center.",
+          "You get the support of a work community where you help others and build successes together.",
+          "During orientation, you will be supported by both your supervisor and colleagues, and everyday challenges will be solved openly in cooperation."
+        ],
+        "search_keywords": "early childhood education teacher daycare center pedagogical leader teamwork",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/11.png"
+      },
+      {
+        "id": "cb58180b",
+        "job_id": "cnc-machinist-hyvinkää-cb58180b",
+        "processed": true,
+        "title": "CNC Machinist",
+        "company": "Contact-Center Masters Oy, Kirkkonummi",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Hyvinkää"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://rekry.ccmasters.fi/jobs/8821020-cnc-jyrsija",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a965f891-f970-403f-8834-7e4ef1fa5799/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/cnc-machinist-hyvinkää-cb58180b",
+        "date_posted": "2026-12-01",
+        "date_expires": "2027-02-01",
+        "scraped_at": "2026-12-01 18:20:33",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Contact-Center Masters Oy, Kirkkonummi as a CNC Machinist in Hyvinkää. Learn more about the role and apply now.",
+        "description": "We are seeking a CNC machinist with experience using Mazak machines for versatile machining tasks in Hyvinkää. The ideal candidate will have skills in setting up and adjusting machines, measuring and ensuring quality of parts, reading technical drawings, and maintaining an accurate and careful working style. Strong ability to work both independently and as part of a team is essential. Fluency in Finnish at least A1 level is required. If you meet these requirements and are interested, please submit your application and CV as soon as possible. Applications are processed during the application period, and the position will be filled as soon as a suitable candidate is found.",
+        "what_we_expect": [
+          "Experience using Mazak machines.",
+          "Experience in setting up and adjusting machines.",
+          "Measuring and quality assurance skills for parts.",
+          "Good ability to read technical drawings.",
+          "Accurate and careful working style.",
+          "Ability to work independently and as part of a team."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [],
+        "search_keywords": "CNC machinist Mazak machining quality assurance technical drawings",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/19.png"
+      },
+      {
+        "id": "429bf8cc",
+        "job_id": "controller-kauhava-429bf8cc",
+        "processed": true,
+        "title": "Controller",
+        "company": "Skaala Ifn Oy, Kauhava",
+        "job_category": "accounting-and-finance",
+        "jobLocation": [
+          "Kauhava"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://skaala.catsone.com/careers/39032/jobs/16877054-Controller-Skaala-IFN-Yliharma",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/75c9fa3d-e451-42c2-a399-8fdfe501dca8/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/accounting-and-finance/controller-kauhava-429bf8cc",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-13",
+        "scraped_at": "2026-12-01 18:20:33",
+        "open_positions": 1,
+        "salary_range": "- Palkkahaitari on 3500-3900 €/kk. Lopullinen palkka määräytyy valittavan henkilön kokemuksen ja osaamisen perusteella.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Controller at Skaala Ifn Oy, Kauhava in Kauhava. Check the requirements and apply today.",
+        "description": "We are seeking a Controller to join Skaala Ifn Oy in Kauhava, Finland, for a permanent, full-time position. As a Controller, you will handle monthly management and business reporting, budgeting, forecasting, and monitoring. You will also conduct profitability, cost, and deviation analyses, manage financial aspects of production and sales, and develop financial processes and reporting models. This role involves working closely with management and various business functions. Requirements include a relevant university degree, experience in financial management, proficiency in Finnish and English, and strong analytical skills. The salary range is 3500-3900 €/month, with the final amount based on experience.",
+        "what_we_expect": [
+          "A suitable university degree in commercial or financial administration.",
+          "Experience of Controller, Business Controller or other expert tasks in financial management.",
+          "Good understanding of income statement, balance sheet, cash flow and cost accounting.",
+          "Good capabilities to use modern reporting and analytics tools, with Qlik Sense knowledge considered an advantage.",
+          "The ability to process large amounts of data and form clear conclusions from them.",
+          "Fluent oral and written skills in Finnish and English."
+        ],
+        "job_responsibilities": [
+          "Monthly management and business reporting.",
+          "Budgeting, forecasting and monitoring.",
+          "Profitability, cost and deviation analyses.",
+          "Financial management of production and sales, including analysis of costs, efficiency, margins and profitability and identification of development targets.",
+          "Tasks related to group reporting and financial statements.",
+          "The development of financial processes, reporting models and systems."
+        ],
+        "what_we_offer": [
+          "The opportunity to work in an international operating environment.",
+          "A role in business planning and development.",
+          "The opportunity to develop reporting, systems and economic processes.",
+          "Close cooperation with the company's management and various business functions."
+        ],
+        "search_keywords": "controller accounting finance reporting budgeting forecasting",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/17.png"
+      },
+      {
+        "id": "1c7aa201",
+        "job_id": "cnc-turner-hyvinkää-1c7aa201",
+        "processed": true,
+        "title": "CNC Turner",
+        "company": "Contact-Center Masters Oy, Kirkkonummi",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Hyvinkää"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://rekry.ccmasters.fi/jobs/8820978-cnc-sorvaaja",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/043ad4ad-d73e-44c7-a859-aecb613d2b3a/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/cnc-turner-hyvinkää-1c7aa201",
+        "date_posted": "2026-12-01",
+        "date_expires": "2027-02-01",
+        "scraped_at": "2026-12-01 18:20:33",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a CNC Turner role at Contact-Center Masters Oy, Kirkkonummi. Join the team and build your career in Hyvinkää.",
+        "description": "We are seeking an experienced CNC Turner to join our team at Contact-Center Masters Oy in Hyvinkää. This full-time, permanent position involves working with Okuma CNC lathes and multifunction lathes, ensuring high-quality production and accurate settings. Responsibilities include operating CNC lathes, making program changes, measuring parts, and maintaining quality standards. Strong reading of technical drawings and the ability to work both independently and as part of a team are essential. Fluency in Finnish at least A1 level is required. If you meet these criteria and are passionate about precision machining, we encourage you to apply and submit your CV. Applications will be reviewed during the application period, and the position will be filled as soon as a suitable candidate is found.",
+        "what_we_expect": [
+          "Experience in operating CNC lathes, especially Okuma machines.",
+          "Experience in using multifunction lathes and making settings.",
+          "Measuring and quality assurance skills for parts.",
+          "CNC programming skills or readiness to make program changes.",
+          "Good ability to read technical drawings.",
+          "Accurate and responsible working attitude."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [],
+        "search_keywords": "CNC lathe CNC programming machining quality assurance",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/23.png"
+      },
+      {
+        "id": "9e7e53fa",
+        "job_id": "administrative-secretary-hämeenlinna-9e7e53fa",
+        "processed": true,
+        "title": "Administrative Secretary",
+        "company": "Asuntopehtoori Oy Hämeenlinna",
+        "job_category": "business-and-administration",
+        "jobLocation": [
+          "Hämeenlinna"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:rekrytointi@asuntopehtoori.fi?subject=Application%20for%20the%20Job%20-%20Administrative%20Secretary&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Administrative%20Secretary.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee12bc7e-0dd3-4e3e-bb1f-23e4e3923fb2/en",
+        "job_employer_email": "rekrytointi@asuntopehtoori.fi",
+        "job_employer_name": "Kirsi Yliniemi",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/business-and-administration/administrative-secretary-hämeenlinna-9e7e53fa",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-07",
+        "scraped_at": "2026-12-01 18:20:33",
+        "open_positions": 1,
+        "salary_range": "Työaika arkisin klo 8.00-16.00. Työskentelypaikka tulee olemaan Hämeenlinnan toimistomme. Työ pitää sisällään viikonloppuvuoron muutaman kerran vuodessa. Kiinteä kuukausipalkka. Aloituspalkka 2 000 - 2 300 €/kk, riippuen aiemmasta kokemuksesta.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Asuntopehtoori Oy Hämeenlinna is looking for a Administrative Secretary in Hämeenlinna. Don't miss this opportunity — apply today.",
+        "description": "As a full-service housing asset manager, Asuntopehtoori Oy Hämeenlinna seeks a dedicated Administrative Secretary to join our team in Hämeenlinna. The role involves solving tenant issues, managing communication between owners and tenants, invoicing rents, handling key handovers, and overseeing tenancy management. You will also be responsible for apartment inspections, contract drafting, and assessing rent increases. We are looking for an organized, multithreaded team player with strong IT skills and fluency in English. The position is full-time and permanent, with a salary range of 2,000 - 2,300 €/month, depending on experience. Working hours are from 8:00 a.m. to 4:00 p.m., with occasional weekend shifts. Apply by 7 December 2026 to rekrytointi@asuntopehtoori.fi.",
+        "what_we_expect": [
+          "Organizational skills and the ability to manage his own work.",
+          "Customer service-minded team player who is able to handle many threads.",
+          "Good IT skills.",
+          "Good command of English.",
+          "A motivated attitude."
+        ],
+        "job_responsibilities": [
+          "Finding out and solving problems that arise during the tenancy.",
+          "Invoicing rents.",
+          "Handover and reception of keys when tenants change."
+        ],
+        "what_we_offer": [
+          "Assistance with finding accommodation is provided."
+        ],
+        "search_keywords": "administrative secretary Hämeenlinna real estate rental brokerage",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
       }
     ]
   }
