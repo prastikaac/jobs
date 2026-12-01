@@ -460997,5 +460997,1352 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/27.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 10:37:31",
+    "jobs": [
+      {
+        "id": "50aa0d74",
+        "job_id": "early-childhood-education-social-worker-turku-50aa0d74",
+        "processed": true,
+        "title": "Early Childhood Education Social Worker",
+        "company": "Turun kaupunki",
+        "job_category": "education",
+        "jobLocation": [
+          "Turku"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/TKU00-40-1638-26/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e2a6e186-3193-443b-8d2f-59975e4dc7f1/en",
+        "job_employer_email": "etunimi.sukunimi@edu.turku.fi",
+        "job_employer_name": "Tiina Lehto",
+        "job_employer_phone_no": "0449075223",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/early-childhood-education-social-worker-turku-50aa0d74",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-15",
+        "scraped_at": "2026-12-01 10:37:31",
+        "open_positions": 1,
+        "salary_range": "2 966,42 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Turun kaupunki is hiring a Early Childhood Education Social Worker in Turku. Explore the job responsibilities, benefits, and apply today.",
+        "description": "We are seeking an enthusiastic early childhood education social worker to join our team at Halisten daycare center in Turku. As a key member of our multi-professional work community, you will promote children's well-being, growth, and development, while also strengthening the well-being, inclusion, and equality of families. Your role will involve planning, implementing, developing, and evaluating operations, as well as engaging in educational cooperation with families and various expert bodies. We value good interaction and teamwork skills, and the ability to work effectively with multicultural children and families is highly advantageous. The position is permanent, starting on January 4, 2027, and requires good enough Finnish language skills for the task.",
+        "what_we_expect": [
+          "Enthusiasm for working with children.",
+          "Good interaction skills.",
+          "Commitment to teamwork.",
+          "Good enough Finnish language skills for the task."
+        ],
+        "job_responsibilities": [
+          "Promoting children's well-being, growth, development and learning.",
+          "Strengthening the well-being, inclusion and equality of families.",
+          "Planning, implementation, development and evaluation of operations.",
+          "Educational cooperation with families and cooperation with various expert bodies."
+        ],
+        "what_we_offer": [
+          "Versatile trainings.",
+          "For cheaper bus journeys with Föl's business travel card.",
+          "Tyky wristban."
+        ],
+        "search_keywords": "early childhood education social worker daycare center multicultural children families",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      },
+      {
+        "id": "1735a537",
+        "job_id": "snow-worker-vaasa-1735a537",
+        "processed": true,
+        "title": "Snow Worker",
+        "company": "Rekrymesta Henkilöstöpalvelut Oy",
+        "job_category": "general-labor-and-manual-work",
+        "jobLocation": [
+          "Vaasa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://rekrymesta.likeit.fi/apply/11373159",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/c7cb82cd-a8d2-4f62-afd0-af374ab28104/en",
+        "job_employer_email": "jukka.haavisto@rekrymesta.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/general-labor-and-manual-work/snow-worker-vaasa-1735a537",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-28",
+        "scraped_at": "2026-12-01 10:37:31",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Rekrymesta Henkilöstöpalvelut Oy as a Snow Worker and grow your career in Vaasa. Check the job details and apply now.",
+        "description": "Snow workers are needed for the upcoming season in Vaasa, working in the yards of various properties, with the option to remove snow from roofs if desired. The role requires a self-motivated and energetic approach, good physical condition, and flexibility in working hours. A valid occupational safety card is required. Versatile tasks and a comfortable working environment are offered. Apply soon for a long-term position with a reliable employer.",
+        "what_we_expect": [
+          "Self-motivated and energetic approach to work.",
+          "Good physical condition.",
+          "Willingness to work on varied tasks.",
+          "Flexibility in working hours.",
+          "A valid occupational safety card."
+        ],
+        "job_responsibilities": [
+          "Work as a snow worker in the yards of various properties."
+        ],
+        "what_we_offer": [
+          "Versatile tasks in the Vaasa region.",
+          "A comfortable place to work for a team.",
+          "Good work equipment."
+        ],
+        "search_keywords": "snow worker vaasa physical work",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/13.png"
+      },
+      {
+        "id": "05679335",
+        "job_id": "design-consultant-pori-05679335",
+        "processed": true,
+        "title": "Design Consultant",
+        "company": "Porin kaupunki",
+        "job_category": "general-labor-and-manual-work",
+        "jobLocation": [
+          "Pori"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/PORI-04-37-26/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1cc54413-43bc-4175-96c7-5709e66134fa/en",
+        "job_employer_email": "eija.riihimaki@pori.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/general-labor-and-manual-work/design-consultant-pori-05679335",
+        "date_posted": "2026-12-01",
+        "date_expires": "2027-02-16",
+        "scraped_at": "2026-12-01 10:37:31",
+        "open_positions": 1,
+        "salary_range": "3 858,64 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Design Consultant at Porin kaupunki in Pori. Apply now and take the next step in your career.",
+        "description": "Design Consultant at Porin kaupunki offers a permanent, full-time position in Pori, Finland, focusing on the planning of public green areas, drawing up plans, and participating in procurement processes. Responsibilities include designing parks, markets, squares, traffic and street green areas, and play, community sports, and recreation areas. Candidates should have a background in hortonomy or a similar AMK degree, be familiar with cost awareness and vegetation care, and possess strong communication and IT skills, including CAD software. Fluent Finnish is essential, and a B driver's license is required. Comprehensive occupational health care and cultural services are provided. Applications are due by [application deadline, if provided].",
+        "what_we_expect": [
+          "Familiarity with the design of public green areas (cost awareness, feasibility, extensive knowledge of vegetation and understanding of care and maintenance of green areas).",
+          "Self-initiative, customer service attitude and good communication skills.",
+          "Fluent oral and written Finnish language skills.",
+          "Good basic IT skills and knowledge of CAD design software.",
+          "B driver's license."
+        ],
+        "job_responsibilities": [
+          "Planning of public green areas, such as parks, markets, squares, traffic and street green areas, as well as play, community sports and recreation areas.",
+          "Drawing up plans both independently and in close cooperation with experts from other fields in multidisciplinary projects.",
+          "Participating in the preparation of procurement of materials, furniture and equipment with background investigations."
+        ],
+        "what_we_offer": [
+          "Comprehensive occupational health care.",
+          "Versatile sports and cultural services through Epass."
+        ],
+        "search_keywords": "hortonomist, design, public green areas, planning, CAD",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/21.png"
+      },
+      {
+        "id": "966fa8ea",
+        "job_id": "ce-carded-driver-hiab-crane-driver-tampere-966fa8ea",
+        "processed": true,
+        "title": "CE-Carded Driver, Hiab Crane Driver",
+        "company": "WorkPower Palvelut Oy",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.workpower.fi/likeit/likeit_form.php?id=214175273",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8836a6e2-b9df-4bfd-baf9-ae1d1516e1ec/en",
+        "job_employer_email": "tommi.suhonen@workpower.fi",
+        "job_employer_name": "Tommi Suhonen",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/ce-carded-driver-hiab-crane-driver-tampere-966fa8ea",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-01 10:37:31",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at WorkPower Palvelut Oy as a CE-Carded Driver, Hiab Crane Driver in Tampere. Learn more about the role and apply now.",
+        "description": "We are seeking a CE-carded driver with a Hiab crane to transport construction materials to Pirkanmaa and Southern Finland. The role involves using a general cargo crane to load and unload products independently. Based in Tampere, this full-time, permanent position offers a competitive hourly wage in accordance with AKT-TES and high-quality work clothes. Requirements include valid CE, digital recorder, and professional qualifications, along with punctuality, precision, customer service skills, and a brisk attitude. Apply via the link or email for immediate consideration.",
+        "what_we_expect": [
+          "Valid driver's licenses (CE, digital recorder and professional qualification).",
+          "Punctuality and precision.",
+          "Customer service skills.",
+          "A brisk attitude."
+        ],
+        "job_responsibilities": [
+          "Transport construction materials to Pirkanmaa and Southern Finland."
+        ],
+        "what_we_offer": [
+          "Salary in accordance with AKT-TES.",
+          "High-quality work clothes."
+        ],
+        "search_keywords": "transport logistics driver professional qualification tampere hiab",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/8.png"
+      },
+      {
+        "id": "3dd69bbd",
+        "job_id": "cnc-machinist-salo-3dd69bbd",
+        "processed": true,
+        "title": "CNC Machinist",
+        "company": "Wellpack",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Salo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://rekry.wellpack.fi/jobs/8798134-koneistaja-salo/applications/new?promotion=2320887-tyomarkkinatori",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/17d74347-6c17-47cd-8734-6fdbdd4b8158/en",
+        "job_employer_email": "wellpack@wellpack.fi",
+        "job_employer_name": "Wellpackin rekrytointitiimi",
+        "job_employer_phone_no": "+358 40 626 8033",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/cnc-machinist-salo-3dd69bbd",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-15",
+        "scraped_at": "2026-12-01 10:37:31",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Wellpack is hiring a CNC Machinist in Salo. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Machinists with experience in CNC turning or milling, CNC or CAM programming, and serial production are encouraged to apply for this permanent, full-time position at Wellpack in Salo. The role offers a competitive hourly wage based on Finnish collective agreements and the opportunity to develop your skills in a high-quality industrial setting. Wellpack provides comprehensive employment benefits and personal assistance in finding a suitable position. If you have technical know-how, motivation, and a desire to advance, this could be the perfect opportunity to join the Salo region's thriving industry.",
+        "what_we_expect": [
+          "Technical know-how.",
+          "Motivation.",
+          "Desire to find the next step that suits you."
+        ],
+        "job_responsibilities": [
+          "The opportunity to utilize your current skills or to develop into more demanding tasks."
+        ],
+        "what_we_offer": [
+          "A job matching your skills in a high-quality industrial company in the Salo region.",
+          "A long-term job and the possibility of a permanent employment relationship.",
+          "Competitive salary, negotiable according to your experience.",
+          "The opportunity to utilize your current skills or to develop into more demanding tasks.",
+          "Comprehensive employment benefits in many locations.",
+          "Personal help in finding a suitable employer and position."
+        ],
+        "search_keywords": "CNC machinist Salo industry manufacturing production",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/30.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 10:37:33",
+    "jobs": [
+      {
+        "id": "bbdbc97a",
+        "job_id": "edger-lohja-bbdbc97a",
+        "processed": true,
+        "title": "Edger",
+        "company": "Wellpack",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Lohja"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://rekry.wellpack.fi/jobs/8798075-sarmaaja-lohja/applications/new?promotion=2320879-tyomarkkinatori",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/40787100-345d-4ac6-90db-9900920b114b/en",
+        "job_employer_email": "wellpack@wellpack.fi",
+        "job_employer_name": "Wellpackin rekrytointitiimi",
+        "job_employer_phone_no": "+358 40 626 8033",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/edger-lohja-bbdbc97a",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-15",
+        "scraped_at": "2026-12-01 10:37:33",
+        "open_positions": 1,
+        "salary_range": "salary according to your skills and experience",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Edger at Wellpack in Lohja. Apply now and take the next step in your career.",
+        "description": "Särmääja, Lohja, are you a skilled job seeker from the Lohja area? Wellpack is seeking an edger for its client company in Lohja, operating in industrial contract manufacturing. Your tasks will include edging thin sheet and other metals using Amada machines. Previous work experience in edging, literacy of technical drawings, and fluent Finnish language skills are required. Accuracy, a long-term approach to work, and the ability to work as part of a team are essential. Two-shift work from Monday to Friday is involved, with the start of work as soon as possible. Wellpack offers careful orientation, the opportunity to develop your skills, and a reliable employer. Apply now via the provided link to start your application journey.",
+        "what_we_expect": [
+          "Previous work experience in edging.",
+          "Literacy of technical drawings.",
+          "Fluent Finnish language skills.",
+          "Accurate and long-term approach to work.",
+          "Ability to work as part of a team.",
+          "Interest in production tasks."
+        ],
+        "job_responsibilities": [
+          "Edging thin sheet and other metals."
+        ],
+        "what_we_offer": [
+          "Careful orientation and the opportunity to develop your skills in edging.",
+          "Possibility of long-term employment.",
+          "Necessary work clothes and safety shoes.",
+          "A reliable employer."
+        ],
+        "search_keywords": "edger metal industry production skills",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/7.png"
+      },
+      {
+        "id": "d30df954",
+        "job_id": "food-service-supervisor-kurikka-d30df954",
+        "processed": true,
+        "title": "Food Service Supervisor",
+        "company": "Tukena Oy",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Kurikka"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://jobilla.talentadore.com/apply/ruokapalveluohjaaja-tukena-hirvinummi/LkgdyL",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/37832589-7a26-4425-b6ec-6d13b1b24b6e/en",
+        "job_employer_email": "jyrki.kariluoma@tukena.fi",
+        "job_employer_name": "Jyrki Kariluoma",
+        "job_employer_phone_no": "0406210918",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/food-service-supervisor-kurikka-d30df954",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-13",
+        "scraped_at": "2026-12-01 10:37:33",
+        "open_positions": 1,
+        "salary_range": "Tehtäväkohtainen pohjapalkka on kokemusvuosista riippuen 2493,06 – 2719,93 €/kk. (yksityisen sosiaalipalvelualan TES, G20C).",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Tukena Oy is looking for a Food Service Supervisor in Kurikka. Don't miss this opportunity — apply today.",
+        "description": "Food service supervisor at Tukena Oy in Kurikka seeks a dedicated professional to support the well-being of customers requiring special support. Responsibilities include preparing special diets, managing kitchen hygiene, and overseeing food services. The ideal candidate will have a relevant qualification, the ability to prepare various diets, and a hygiene passport. A genuine passion for enabling customers' good and independent lives, along with flexibility and a customer service spirit, is essential. The position is full-time and permanent, with a salary ranging from €2,493.06 to €2,719.93 per month based on experience. Join a multi-professional team committed to the well-being of residents in a warm and supportive environment.",
+        "what_we_expect": [
+          "A suitable professional qualification in food service.",
+          "The ability to prepare various diet foods.",
+          "Suitability according to the Infectious Diseases Act.",
+          "A hygiene passport.",
+          "A genuine desire to work as an enabler of our customers' good and independent lives.",
+          "Flexibility and customer service spirit."
+        ],
+        "job_responsibilities": [
+          "Prepare several special diets in accordance with the individual needs of customers.",
+          "Act as an expert in nutrition matters.",
+          "Plan and implement food services.",
+          "Take care of the hygiene level of the kitchen.",
+          "Manage raw material and dish inventories."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "food service supervisor restaurant catering special diets nutrition",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/26.png"
+      },
+      {
+        "id": "ec56a499",
+        "job_id": "electricians-for-hospital-site-hamina-ec56a499",
+        "processed": true,
+        "title": "Electricians for Hospital Site",
+        "company": "Huiput ei Hosu Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Hamina",
+          "Kotka",
+          "Kouvola",
+          "Miehikkälä",
+          "Pyhtää",
+          "Virolahti",
+          "Asikkala",
+          "Hartola",
+          "Heinola",
+          "Hollola",
+          "Kärkölä",
+          "Lahti",
+          "Orimattila",
+          "Padasjoki",
+          "Sysmä",
+          "Iitti"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://huiput.likeit.fi/apply/1350367",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/641305ac-3802-4476-887c-7c6c6d38c6d5/en",
+        "job_employer_email": "karita.kotamaki@huiput.com",
+        "job_employer_name": "Karita Kotamäki",
+        "job_employer_phone_no": "+358401417486",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/electricians-for-hospital-site-hamina-ec56a499",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-01 10:37:33",
+        "open_positions": 1,
+        "salary_range": "salary based on your experience * Guaranteed sa",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Electricians for Hospital Site at Huiput ei Hosu Oy in Hamina. Check the requirements and apply today.",
+        "description": "Huiput Oy is seeking skilled and motivated electricians for the Kotka hospital site. Responsibilities include versatile electrical installation work, with a focus on cabling and socket connections. We value candidates with at least 2 years of experience, valid electrical work and occupational safety cards, and the ability to work both independently and in teams. Competitive hourly wages based on Finnish collective agreements and guaranteed timely salary payments are offered, along with opportunities for professional development and high-quality work clothes and equipment. Apply through our system or contact Jonna Erola at jonna.erola@huiput.com.",
+        "what_we_expect": [
+          "Electrician training.",
+          "Previous work experience in electrical work for at least 2 years.",
+          "Valid electrical work and occupational safety cards.",
+          "Independent work ethic and reliability.",
+          "Finnish language skills."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Competitive salary based on your experience.",
+          "Guaranteed salary payment on time.",
+          "From the beginning of the occupational health care employment relationship.",
+          "The opportunity to develop in your work.",
+          "High-quality work clothes and equipment.",
+          "Any additional courses required."
+        ],
+        "search_keywords": "electrician hospital installation maintenance",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
+      },
+      {
+        "id": "bc89211c",
+        "job_id": "house-cleaner-seinäjoki-bc89211c",
+        "processed": true,
+        "title": "House Cleaner",
+        "company": "Onni",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Seinäjoki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://rekry.onnion.fi/jobs/8817650-siivoojia-kotisiivoukseen-seinajoelle/applications/new?promotion=2320878-tyomarkkinatori",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/54a8d052-98dd-4d5d-9a9c-f259a55f5c3a/en",
+        "job_employer_email": "maria.kortelahti@onnion.fi",
+        "job_employer_name": "Maria Kortelahti",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/house-cleaner-seinäjoki-bc89211c",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-12-01 10:37:33",
+        "open_positions": 1,
+        "salary_range": "Tarjoamme sinulle merkityksellistä työtä, jossa työn jälki on nähtävissä välittömästi. Onnilaisten mukava tiimi jakaa arjen kanssasi ja toimii tukenasi. Maksamme osaamisestasi ja koulutuksestasi riippuen 12,59–16,10 €/h (Kiinteistöpalvelualan TES).",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Onni as a House Cleaner in Seinäjoki. Learn more about the role and apply now.",
+        "description": "We are seeking house cleaners to make our customers' everyday life easier at Onni in Seinäjoki. As a cleaner, you will be responsible for regular house cleaning, one-time cleaning, window washing, and office cleaning. We value a friendly and customer-oriented approach, initiative, and responsibility, as well as good Finnish language skills and a driver's license to use your own car at work. You will receive a mileage allowance for using your own car. Onnilaisten mukava tiimi will support you, and depending on your skills and education, you will be paid €12.59–€16.10/h (Kiinteistöpalvelualan TES). We offer substantial discounts at Restel restaurants and very affordable prices for massage. Apply today to start your meaningful work with us!",
+        "what_we_expect": [
+          "Friendly and customer-oriented approach.",
+          "Initiative and responsibility.",
+          "Good Finnish language skills.",
+          "Driver's license and the possibility to use your own car at work."
+        ],
+        "job_responsibilities": [
+          "Regular house cleaning.",
+          "One-time cleaning.",
+          "Window washing.",
+          "Office cleaning."
+        ],
+        "what_we_offer": [
+          "Mileage allowance for using your own car.",
+          "Sickness insurance when you have min. 10 h/week employment contract with us for 6 months.",
+          "Substantial discounts at Restel restaurants.",
+          "Very affordable prices for massage.",
+          "Services at a contract price for an A inspection."
+        ],
+        "search_keywords": "house cleaner cleaning facility services",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/9.png"
+      },
+      {
+        "id": "c5c4d54d",
+        "job_id": "construction-assistant-vaasa-c5c4d54d",
+        "processed": true,
+        "title": "Construction Assistant",
+        "company": "Rekrymesta Henkilöstöpalvelut Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Vaasa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://rekrymesta.likeit.fi/apply/11372069",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f1106857-ba00-4eed-96f4-177177c0016c/en",
+        "job_employer_email": "info@rekrymesta.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-assistant-vaasa-c5c4d54d",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-28",
+        "scraped_at": "2026-12-01 10:37:33",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Construction Assistant at Rekrymesta Henkilöstöpalvelut Oy. Great opportunity in Vaasa — apply now.",
+        "description": "Seeking motivated construction assistants for immediate roles in the Vaasa region. Responsibilities include varied tasks and require a brisk work ethic, good physical condition, and a valid occupational safety card. A lively and positive attitude is essential, and previous experience is advantageous but not mandatory. Enjoy working with a good and relaxed team, and the possibility of a longer-term employment relationship. Apply soon as positions will be filled as suitable candidates are found. Rekrymesta Henkilöstöpalvelut Oy, with 25 years of experience in professional personnel supply, offers reliable and flexible employment.",
+        "what_we_expect": [
+          "A lively and positive attitude.",
+          "Good physical condition.",
+          "A valid occupational safety card."
+        ],
+        "job_responsibilities": [
+          "Varied and varied tasks in the Vaasa region."
+        ],
+        "what_we_offer": [
+          "Varied and varied tasks in the Vaasa region.",
+          "A good and relaxed work team.",
+          "The possibility of a longer-term employment relationship."
+        ],
+        "search_keywords": "construction assistant vaasa experience attitude",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/26.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 10:37:35",
+    "jobs": [
+      {
+        "id": "fb43fc97",
+        "job_id": "electricians-for-data-center-imatra-fb43fc97",
+        "processed": true,
+        "title": "Electricians for Data Center",
+        "company": "Huiput ei Hosu Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Imatra",
+          "Lappeenranta",
+          "Lemi",
+          "Luumäki",
+          "Parikkala",
+          "Rautjärvi",
+          "Ruokolahti",
+          "Savitaipale",
+          "Taipalsaari",
+          "Hamina",
+          "Kotka",
+          "Kouvola",
+          "Miehikkälä",
+          "Pyhtää",
+          "Virolahti",
+          "Ilomantsi",
+          "Joensuu",
+          "Juuka",
+          "Kitee",
+          "Kontiolahti",
+          "Lieksa",
+          "Liperi",
+          "Nurmes",
+          "Outokumpu",
+          "Polvijärvi",
+          "Rääkkylä",
+          "Tohmajärvi",
+          "Heinävesi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://huiput.likeit.fi/apply/1267685",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/85dd05e1-d411-479a-9629-8d9c14096031/en",
+        "job_employer_email": "karita.kotamaki@huiput.com",
+        "job_employer_name": "Karita Kotamäki",
+        "job_employer_phone_no": "+358401417486",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/electricians-for-data-center-imatra-fb43fc97",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-01 10:37:35",
+        "open_positions": 1,
+        "salary_range": "salary based on your experience * The opportuni",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Electricians for Data Center at Huiput ei Hosu Oy. Great opportunity in Imatra — apply now.",
+        "description": "Huiput ei Hosu Oy is seeking electricians for data centers in various locations across Finland, including Imatra, Lappeenranta, and others. We are looking for self-starting professionals with at least 2 years of experience in electrical work, valid electrical work and occupational safety cards, and proficiency in both Finnish and English. As a member of our team, you will have the opportunity to work on diverse installation tasks, develop your skills, and contribute to the future of data centers in Finland. Competitive hourly wages based on Finnish collective agreements and high-quality work clothes and equipment are provided. Applications can be submitted through the \"Apply for a job\" button or by contacting Jonna Erola at jonna.erola@huiput.com.",
+        "what_we_expect": [
+          "Electrician training.",
+          "Previous work experience in electrical work for at least 2 years.",
+          "Valid electrical work and occupational safety cards.",
+          "Independent work ethic and reliability.",
+          "Finnish and English language skills."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Competitive salary based on your experience.",
+          "The opportunity to be building the future of data centers in Finland.",
+          "Guaranteed salary payment on time.",
+          "From the beginning of the occupational health care employment relationship.",
+          "The opportunity to develop in your work.",
+          "High-quality work clothes and equipment."
+        ],
+        "search_keywords": "electrician data center installation maintenance",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/7.png"
+      },
+      {
+        "id": "e41623f7",
+        "job_id": "early-childhood-education-teacher-tampere-e41623f7",
+        "processed": true,
+        "title": "Early Childhood Education Teacher",
+        "company": "Norlandia Päiväkodit Oy, Liikuntapäiväkoti Voitto",
+        "job_category": "education",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ura.norlandia.fi/jobs/8629254-varhaiskasvatuksen-opettaja-norlandia-voitto-tampere/applications/new?promotion=2320870-tyomarkkinatori",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bae882ee-d4b4-453f-b484-a71be12883f9/en",
+        "job_employer_email": "anne.koski@norlandia.com",
+        "job_employer_name": "Anne Koski",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/early-childhood-education-teacher-tampere-e41623f7",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-15",
+        "scraped_at": "2026-12-01 10:37:35",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Norlandia Päiväkodit Oy, Liikuntapäiväkoti Voitto as a Early Childhood Education Teacher and grow your career in Tampere.",
+        "description": "We are seeking a qualified early childhood education teacher for Norlandia Voitto in Tampere, where you will guide children's learning and contribute to the development of the kindergarten. As a pedagogue, you will be responsible for your group's pedagogy, using AI and digital tools to support planning and evaluation. Fluency in Finnish is required, and you should be flexible and adaptable to changing situations. Permanent employment begins on January 4, 2027, with benefits including private occupational health care, sports and cultural benefits, an employee benefit program, inexpensive workplace catering, and educational opportunities through Norlandia Academy. Apply by December 15, 2026.",
+        "what_we_expect": [
+          "You are a qualified early childhood education teacher who wants to do his work professionally, taking the children's learning and insights into account.",
+          "You are responsible for the pedagogy of your own group.",
+          "You are flexible and take on changing situations with a positive attitude together with your team.",
+          "You have fluent Finnish language skills."
+        ],
+        "job_responsibilities": [
+          "Guide the children's learning and participate in the development of the kindergarten."
+        ],
+        "what_we_offer": [
+          "Permanent employment from 4 January 2027.",
+          "Private occupational health care.",
+          "Sports, cultural and well-being benefits.",
+          "Employee benefit program.",
+          "Inexpensive workplace catering.",
+          "Norlandia Academy's educational opportunities."
+        ],
+        "search_keywords": "early childhood education teacher pedagogy kindergarten qualifications benefits",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/18.png"
+      },
+      {
+        "id": "5e28afc1",
+        "job_id": "construction-worker-vaasa-5e28afc1",
+        "processed": true,
+        "title": "Construction Worker",
+        "company": "Rekrymesta Henkilöstöpalvelut Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Vaasa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://rekrymesta.likeit.fi/apply/11371626",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/d41586c0-77d3-4f92-a797-94d758f706fc/en",
+        "job_employer_email": "info@rekrymesta.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-worker-vaasa-5e28afc1",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-28",
+        "scraped_at": "2026-12-01 10:37:35",
+        "open_positions": 1,
+        "salary_range": "Salary is determined based on the collective ag",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Rekrymesta Henkilöstöpalvelut Oy as a Construction Worker and grow your career in Vaasa. Check the job details and apply now.",
+        "description": "Join Rekrymesta Henkilöstöpalvelut Oy as a construction worker in Vaasa, where you can look forward to varied and interesting tasks in the construction industry. Previous experience, a self-motivated and energetic approach, careful work, and a valid occupational safety card are required. Enjoy good and high-quality work equipment, support from professional management, and a nice team. Competitive hourly wages based on Finnish collective agreements will be offered, with the possibility of a longer-term employment relationship. For more information or to apply, contact Jaakko Hiltunen at 045 144 8910 or jaakko.hiltunen@rekrymesta.fi.",
+        "what_we_expect": [
+          "Previous experience in construction work.",
+          "Self-motivated and energetic approach to work.",
+          "Careful and accurate work.",
+          "A valid occupational safety card."
+        ],
+        "job_responsibilities": [
+          "Varied and interesting tasks in the construction industry."
+        ],
+        "what_we_offer": [
+          "Varied and interesting tasks in the construction industry.",
+          "Good and high-quality work equipment.",
+          "The support of professional management and a nice team.",
+          "Competitive salary depending on your experience and skills.",
+          "The possibility of a longer-term employment relationship."
+        ],
+        "search_keywords": "construction worker vaasa experience safety",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      },
+      {
+        "id": "753ca5a2",
+        "job_id": "plumber-espoo-753ca5a2",
+        "processed": true,
+        "title": "Plumber",
+        "company": "Huiput ei Hosu Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://huiput.likeit.fi/apply/692972",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/045c7e29-9ecf-44d8-a144-5cf66acec42a/en",
+        "job_employer_email": "karita.kotamaki@huiput.com",
+        "job_employer_name": "Karita Kotamäki",
+        "job_employer_phone_no": "+358401417486",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/plumber-espoo-753ca5a2",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-01 10:37:35",
+        "open_positions": 1,
+        "salary_range": "salary depending on your skills",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Plumber at Huiput ei Hosu Oy in Espoo. Check the requirements and apply today.",
+        "description": "Huiput ei Hosu Oy is seeking a skilled and experienced plumber for full-time, permanent employment in Espoo, Helsinki, or Vantaa. Responsibilities include installation and replacement of boiler rooms and district heat exchangers, furniture installations, and drainage and radiator installations. Applicants should have a basic degree in HVAC, at least 3 years of experience in pipe installations, an occupational safety and fire work card, and fluent Finnish language skills. Competitive hourly wages based on Finnish collective agreements, guaranteed timely salary payments, high-quality work clothes and equipment, and a relaxed, encouraging work community are offered. Apply through the system or email Jonna at jonna.erola@huiput.com for more information or to submit your application.",
+        "what_we_expect": [
+          "Education in the field (basic degree in the field of HVAC).",
+          "At least 3 years of previous experience in pipe installations.",
+          "Occupational safety and fire work card.",
+          "Ability to work responsibly independently and in a team.",
+          "Fluent Finnish language skills."
+        ],
+        "job_responsibilities": [
+          "Installation and replacement of boiler rooms and district heat exchangers.",
+          "Furniture installations.",
+          "Drainage and radiator installations."
+        ],
+        "what_we_offer": [
+          "Guaranteed salary payment on time.",
+          "High-quality work clothes and equipment.",
+          "A relaxed and encouraging work community.",
+          "A fair and reliable Finnish employer."
+        ],
+        "search_keywords": "plumber HVAC installation maintenance",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
+      },
+      {
+        "id": "93639e3b",
+        "job_id": "electrician-espoo-93639e3b",
+        "processed": true,
+        "title": "Electrician",
+        "company": "Huiput ei Hosu Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://huiput.likeit.fi/apply/691296",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9ba37167-005b-48fb-af9a-47a3eab06ef9/en",
+        "job_employer_email": "karita.kotamaki@huiput.com",
+        "job_employer_name": "Karita Kotamäki",
+        "job_employer_phone_no": "+358401417486",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/electrician-espoo-93639e3b",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-01 10:37:35",
+        "open_positions": 1,
+        "salary_range": "salary based on your experience * Guaranteed sa",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Huiput ei Hosu Oy as a Electrician and grow your career in Espoo. Check the job details and apply now.",
+        "description": "Huiput Oy is seeking a professional electrician to join our team in Espoo, Helsinki, or Vantaa. We are looking for someone with at least 3 years of experience in electrical installations, whether in new developments or renovations, and who can work independently and reliably. Fluency in Finnish is required, and you must hold valid electrical work and occupational safety cards. As a competitive hourly wage based on Finnish collective agreements awaits you, along with the opportunity to develop your skills and work in a supportive team environment, we encourage you to apply. Please submit your application, salary request, and CV via our system or to Jonna at jonna.erola@huiput.com. Interviews commence during the application period. Join us and become part of the Super Gang!",
+        "what_we_expect": [
+          "Electrician training.",
+          "Previous work experience in electrical work for at least 3 years.",
+          "Valid electrical work and occupational safety cards.",
+          "Independent work ethic and reliability."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Competitive salary based on your experience.",
+          "Guaranteed salary payment on time.",
+          "Occupational health care.",
+          "The opportunity to develop in your work.",
+          "High-quality work clothes and equipment."
+        ],
+        "search_keywords": "electrician installation maintenance experience reliability",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/18.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 10:37:36",
+    "jobs": [
+      {
+        "id": "f9a64520",
+        "job_id": "housekeeper-kaarina-f9a64520",
+        "processed": true,
+        "title": "Housekeeper",
+        "company": "Suomen Seniorihoiva",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Kaarina"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ura.suomenseniorihoiva.fi/jobs/8817639-kotisiivooja-kaarina/applications/new?promotion=2320862-tyomarkkinatori",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/abda6a8d-6639-4052-9765-261068156f34/en",
+        "job_employer_email": "eetu@suomenseniorihoiva.fi",
+        "job_employer_name": "Eetu Saapunki",
+        "job_employer_phone_no": "050 478 4077",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/housekeeper-kaarina-f9a64520",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-15",
+        "scraped_at": "2026-12-01 10:37:36",
+        "open_positions": 1,
+        "salary_range": "* Kilpailukykyinen palkka 14 €/h.",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Housekeeper at Suomen Seniorihoiva. Great opportunity in Kaarina — apply now.",
+        "description": "Join Suomen Seniorihoiva in Kaarina as a Housekeeper to provide essential cleaning services for elderly or disabled individuals. This part-time, permanent role offers unhurried, responsible, and meaningful work in a warm and encouraging community. You will receive comprehensive training and the flexibility to influence your work shifts. Key responsibilities include maintaining the cleanliness of clients' homes. Requirements are excellent Finnish language skills, good social skills, a positive attitude, and basic good physical condition. Apply by 15.12.2026 via the company's career page to become part of a dedicated team enriching the lives of seniors.",
+        "what_we_expect": [
+          "Excellent Finnish language skills.",
+          "Good social skills.",
+          "A positive attitude.",
+          "Basic good physical condition."
+        ],
+        "job_responsibilities": [
+          "To act as a cleaner for an elderly or disabled person and to take care of the cleanliness of their home reliably and responsibly as a housekeeper."
+        ],
+        "what_we_offer": [
+          "Unhurried, responsible and meaningful work.",
+          "A warm and encouraging work community.",
+          "The possibility to influence work shifts.",
+          "A good orientation.",
+          "Competitive salary €14/h.",
+          "Supplements according to the collective agreement of the private social service sector."
+        ],
+        "search_keywords": "housekeeper elderly cleaning part-time",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/23.png"
+      },
+      {
+        "id": "e91104c0",
+        "job_id": "construction-worker-espoo-e91104c0",
+        "processed": true,
+        "title": "Construction Worker",
+        "company": "Huiput ei Hosu Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://huiput.likeit.fi/apply/693167",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e6f2c2fb-3c8c-4faa-84a9-fdbf6d3301e8/en",
+        "job_employer_email": "karita.kotamaki@huiput.com",
+        "job_employer_name": "Karita Kotamäki",
+        "job_employer_phone_no": "+358401417486",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-worker-espoo-e91104c0",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-01 10:37:36",
+        "open_positions": 1,
+        "salary_range": "salary payment on time - a competitive salary -",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Construction Worker at Huiput ei Hosu Oy in Espoo. Check the requirements and apply today.",
+        "description": "Huiput ei Hosu Oy is seeking a Construction Worker for our growing client in the capital region, with opportunities in Espoo, Vantaa, and Kerava. This permanent, full-time role involves working on diverse construction sites, including building foundations, drainage, yard area construction, and urban infrastructure renovation. We require previous experience with piping and drainage, as well as the ability to independently use a plane or tube laser. Fluency in Finnish and the ability to communicate with machine drivers are essential. A competitive hourly wage based on Finnish collective agreements, high-quality work clothes and equipment, and occupational health care from the start are offered. Apply to jonna.erola@huiput.com or call Jonna on 041 328 0204 for more information.",
+        "what_we_expect": [
+          "Previous experience with piping.",
+          "Drainage.",
+          "Independent use of a plane or tube laser.",
+          "Ability to read pictures.",
+          "Ability to communicate in Finnish with the machine drivers.",
+          "Occupational safety card."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Guaranteed salary payment on time.",
+          "A competitive salary.",
+          "High-quality work clothes and equipment.",
+          "Occupational health care right from the beginning of the employment relationship.",
+          "A fair and reliable Finnish employer."
+        ],
+        "search_keywords": "construction worker piping drainage laser Finnish communication safety",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/1.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 10:37:37",
+    "jobs": [
+      {
+        "id": "b72b1af0",
+        "job_id": "wellness-service-provider-rovaniemi-b72b1af0",
+        "processed": true,
+        "title": "Wellness Service Provider",
+        "company": "Arctic Panorama Oy, Rovaniemi",
+        "job_category": "wellness-and-beauty-care",
+        "jobLocation": [
+          "Rovaniemi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:Tarja.Koskimaa@arcticpanoramaresort.com?subject=Application%20for%20the%20Job%20-%20Wellness%20Service%20Provider&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Wellness%20Service%20Provider.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/699990b2-7c15-4481-ac9d-cd97dee5d35e/en",
+        "job_employer_email": "Tarja.Koskimaa@arcticpanoramaresort.com",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/wellness-and-beauty-care/wellness-service-provider-rovaniemi-b72b1af0",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-01 10:37:37",
+        "open_positions": 1,
+        "salary_range": "Sopimuksen mukaan",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "A new job opportunity is available at Arctic Panorama Oy, Rovaniemi as a Wellness Service Provider in Rovaniemi. Learn more about the role and apply now.",
+        "description": "Arctic Panorama Oy, a high-class resort in Rovaniemi, is seeking wellness service providers to join our team at the upcoming Wellness Center opening in December. This role involves providing top-tier services such as massage, facial, hand, and foot therapy. The center also offers additional amenities like a salt room, infrared sauna, and yoga studio. Full-time, permanent employment with a salary agreed upon in the contract is available. Requirements include a positive attitude, reliability, professionalism, teamwork, and a willingness to learn. Fluency in English is necessary. Evening and weekend work may be required. For more information, contact Tarja Koskimaa at Tarja.Koskimaa@arcticpanoramaresort.com or phone 0442464401.",
+        "what_we_expect": [
+          "Good attitude.",
+          "Reliability.",
+          "Professionalism.",
+          "Teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [
+          "Provide wellness services such as massage, facial, hand and foot therapy."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "wellness massage therapist facial therapist hand therapist foot therapist",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      },
+      {
+        "id": "29d6e6a6",
+        "job_id": "quality-assurance-entrepreneur-turku-29d6e6a6",
+        "processed": true,
+        "title": "Quality Assurance Entrepreneur",
+        "company": "Suomen Laatutakuu Palvelut Oy",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Turku"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://web103.reachmee.com/ext/I021/1907/main?site=9&validator=2f66ed9ad5d76e85e51c822409f63b1c&lang=FI&rmpage=apply&rmjob=5918&ref=&utm_medium=talentech_publishing&utm_source=mol",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/20e9be25-e465-4a05-af3f-91afb6e11738/en",
+        "job_employer_email": "eini.helenius@laatutakuu.fi",
+        "job_employer_name": "Eini Helenius",
+        "job_employer_phone_no": "0407550733",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/quality-assurance-entrepreneur-turku-29d6e6a6",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-15",
+        "scraped_at": "2026-12-01 10:37:37",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Suomen Laatutakuu Palvelut Oy is looking for a Quality Assurance Entrepreneur in Turku. Don't miss this opportunity — apply today.",
+        "description": "Quality assurance cleaning company in Turku seeks a Quality Assurance entrepreneur to join a well-known franchise chain. The role offers a turnkey start-up with a pre-developed business model, support in the start-up phase, and a wide network of partners. Responsibilities include acquiring financing and customer targets, while a full accounting and financial management system ensures smooth operations. Ideal candidates are self-starters with a stable life situation, willing to learn, and ready to do physical work. Finnish citizenship or a permanent residence permit is required, and fluency in Finnish is necessary. The position is full-time and permanent, with applications due by 15 December 2026. For more information, contact Eini Helenius at 040 755 0733 or eini.helenius@laatutakuu.fi.",
+        "what_we_expect": [
+          "Stable life situation.",
+          "Credit information in order.",
+          "Willing to learn.",
+          "Entrepreneurial spirit.",
+          "Willing to do physical work.",
+          "Finnish citizenship or permanent residence permit."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Full accounting and financial management system.",
+          "Support in start-up phase.",
+          "Acquiring financing and customer targets.",
+          "Wide and reliable network of partners."
+        ],
+        "search_keywords": "entrepreneurship quality assurance cleaning franchise",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      },
+      {
+        "id": "b0a73be6",
+        "job_id": "forklift-driver-espoo-b0a73be6",
+        "processed": true,
+        "title": "Forklift Driver",
+        "company": "Huiput ei Hosu Oy",
+        "job_category": "general-labor-and-manual-work",
+        "jobLocation": [
+          "Espoo",
+          "Hanko",
+          "Helsinki",
+          "Hyvinkää",
+          "Inkoo",
+          "Järvenpää",
+          "Karkkila",
+          "Kauniainen",
+          "Kerava",
+          "Kirkkonummi",
+          "Lohja",
+          "Mäntsälä",
+          "Nurmijärvi",
+          "Pornainen",
+          "Raasepori",
+          "Siuntio",
+          "Tuusula",
+          "Vantaa",
+          "Vihti",
+          "Askola",
+          "Lapinjärvi",
+          "Loviisa",
+          "Myrskylä",
+          "Porvoo",
+          "Pukkila",
+          "Sipoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://huiput.likeit.fi/apply/1242079",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/72516d20-de66-455c-9aff-adca3196ed6f/en",
+        "job_employer_email": "karita.kotamaki@huiput.com",
+        "job_employer_name": "Karita Kotamäki",
+        "job_employer_phone_no": "+358401417486",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/general-labor-and-manual-work/forklift-driver-espoo-b0a73be6",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-01 10:37:37",
+        "open_positions": 1,
+        "salary_range": "Salary based on experience * Guaranteed salary",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Forklift Driver at Huiput ei Hosu Oy. Great opportunity in Espoo — apply now.",
+        "description": "We are seeking professional reach truck drivers for construction sites in Kirkkonummi and central Uusimaa and the capital region. Responsibilities include safely moving and lifting materials using a reacher. We require at least 2 years of experience as an extension worker, good Finnish language skills, and a valid occupational safety card. Accuracy and a self-initiated, responsible approach to work are essential. Salary is competitive and based on experience, with guaranteed timely payments and the possibility of permanent employment. Apply now; interviews commence during the application period.",
+        "what_we_expect": [
+          "At least 2 years of experience as an extension worker.",
+          "Good Finnish language skills.",
+          "A valid occupational safety card.",
+          "Accuracy.",
+          "Self-initiated and responsible approach to work."
+        ],
+        "job_responsibilities": [
+          "The professional use of a reacher on the construction site and the safe moving and lifting of materials."
+        ],
+        "what_we_offer": [
+          "As colleagues of our client company's professional and comfortable work team.",
+          "Salary based on experience.",
+          "Guaranteed salary payment on time.",
+          "The possibility of working for a longer period of time."
+        ],
+        "search_keywords": "forklift driver construction site materials moving safety",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/12.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 10:37:38",
+    "jobs": [
+      {
+        "id": "85ddc4d2",
+        "job_id": "construction-manager-property-manager-helsinki-85ddc4d2",
+        "processed": true,
+        "title": "Construction Manager / Property Manager",
+        "company": "Suomen Pankki",
+        "job_category": "business-and-administration",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://suomenpankki.rekrytointi.com/paikat/index.php?o=A_A&jid=1778&jbid=15",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/12a190ed-68d6-473d-a18a-456f1789adcb/en",
+        "job_employer_email": "heli.marin@bof.fi",
+        "job_employer_name": "Heli Marin",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/business-and-administration/construction-manager-property-manager-helsinki-85ddc4d2",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-17",
+        "scraped_at": "2026-12-01 10:37:38",
+        "open_positions": 1,
+        "salary_range": "salary system in demand category 16 (job-specif",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Suomen Pankki as a Construction Manager / Property Manager in Helsinki. Learn more about the role and apply now.",
+        "description": "Construction Manager / Property Manager at Suomen Pankki in Helsinki offers a unique opportunity to contribute to large-scale renovation and investment projects of office buildings. You will provide planning guidance, bid for procurements, and monitor project implementation while coordinating with various stakeholders. Join a dynamic, committed team that values reliability, continuity, and balance. Enjoy challenging and versatile tasks, comprehensive occupational health care, and generous annual holidays. Work in a flexible, family-friendly environment with opportunities for professional development and remote work. Reporting to the real estate manager, you will be part of a six-person expert team in the security and real estate office, contributing to the Bank of Finland's mission.",
+        "what_we_expect": [
+          "Reliability.",
+          "Continuity.",
+          "Balance.",
+          "A good attitude.",
+          "Teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [
+          "Prepare large-scale renovation and investment projects of office buildings.",
+          "Provide planning guidance.",
+          "Bid for procurements.",
+          "Monitor the implementation phase of projects.",
+          "Coordinate cooperation related to office space projects with user representatives, service providers and other stakeholders.",
+          "Work closely with the security organization."
+        ],
+        "what_we_offer": [
+          "Challenging and versatile tasks.",
+          "The support of an inspiring, competent and committed team.",
+          "A flexible, stable and responsible employer.",
+          "Versatile opportunities for developing competence and field of tasks.",
+          "Comprehensive occupational health care services.",
+          "Generous annual holidays."
+        ],
+        "search_keywords": "construction manager property manager office buildings renovation investment projects planning guidance bidding implementation coordination security organization team work benefits stable employer",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
+      },
+      {
+        "id": "7baf1566",
+        "job_id": "excavator-operator-espoo-7baf1566",
+        "processed": true,
+        "title": "Excavator Operator",
+        "company": "Huiput ei Hosu Oy",
+        "job_category": "general-labor-and-manual-work",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Kauniainen",
+          "Kerava",
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://huiput.likeit.fi/apply/690471",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/afcd10ba-c647-463e-a552-c938bbb690e6/en",
+        "job_employer_email": "karita.kotamaki@huiput.com",
+        "job_employer_name": "Karita Kotamäki",
+        "job_employer_phone_no": "+358401417486",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/general-labor-and-manual-work/excavator-operator-espoo-7baf1566",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-01 10:37:38",
+        "open_positions": 1,
+        "salary_range": "salary payment on time - a competitive salary -",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Excavator Operator at Huiput ei Hosu Oy in Espoo. Apply now and take the next step in your career.",
+        "description": "Huiput ei Hosu Oy is seeking a skilled excavator operator for construction sites in the capital region, including Espoo, Helsinki, Kauniainen, Kerava, and Vantaa. The ideal candidate will have experience with plane and/or tube lasers and previous involvement in making house floors. A valid occupational safety card and fluent Finnish language skills are required. This full-time, permanent position offers a competitive hourly wage based on Finnish collective agreements, guaranteed timely salary payments, high-quality work clothes and equipment, and occupational health care from the start. Apply with your CV and salary expectations by clicking \"Apply for a job\" or emailing jonna.erola@huiput.com. Interviews will commence during the application period.",
+        "what_we_expect": [
+          "Valid occupational safety card.",
+          "Fluent Finnish language skills.",
+          "Experience with plane and/or tube lasers.",
+          "Experience in making house floors."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Guaranteed salary payment on time.",
+          "A competitive salary.",
+          "High-quality work clothes and equipment.",
+          "Occupational health care right from the beginning of the employment relationship.",
+          "A fair and reliable Finnish employer."
+        ],
+        "search_keywords": "excavator operator construction worker safety skills",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/11.png"
+      },
+      {
+        "id": "cab8aa6e",
+        "job_id": "gym-shift-manager-kittilä-cab8aa6e",
+        "processed": true,
+        "title": "Gym Shift Manager",
+        "company": "YES Your Excellent Staff Oy",
+        "job_category": "hospitality-and-tourism",
+        "jobLocation": [
+          "Kittilä"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ats.talentadore.com/apply/salin-vuoropaallikoita-leville-talvikaudeksi/ZAYdqq",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f32e6583-ddd4-425e-9eda-cba1bd2a133e/en",
+        "job_employer_email": "aino@yeshr.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/hospitality-and-tourism/gym-shift-manager-kittilä-cab8aa6e",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-30",
+        "scraped_at": "2026-12-01 10:37:38",
+        "open_positions": 1,
+        "salary_range": "- Palkkaus määräytyy MARA TES:n mukaisesti, vähintään 15,16-16,45 €/h",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English",
+          "Swedish"
+        ],
+        "meta_description": "YES Your Excellent Staff Oy is looking for a Gym Shift Manager in Kittilä. Don't miss this opportunity — apply today.",
+        "description": "Gym shift managers are needed for Levi for the winter season 2026-2027. As a shift manager, you will ensure the smooth operation of the hall, maintain high-quality customer service, and provide daily guidance to the personnel. The role is suitable for someone with experience in the restaurant industry, who can handle busy situations efficiently and take initiative. You will work full-time from December 2026 or February 2027 until the end of the winter season, with a salary determined according to MARA TES, at least €15.16-16.45/h. Work in one of Finland's most famous tourist centers, develop your skills, and be part of a professional and seasonal working community. Apply now via the application form on the YES Your Excellent Staff Oy website.",
+        "what_we_expect": [
+          "You have experience in the restaurant industry and customer service work.",
+          "You can work efficiently even in busy situations.",
+          "You are responsible and take initiative in your work.",
+          "You have good interaction and cooperation skills.",
+          "You want to be involved in creating an excellent customer experience.",
+          "You have the ability to guide and support your team in their daily work."
+        ],
+        "job_responsibilities": [
+          "During your shift, you are responsible for the smooth operation of the hall.",
+          "You ensure the quality of customer service.",
+          "You provide daily guidance to the personnel."
+        ],
+        "what_we_offer": [
+          "You get to work in one of the most famous tourist centers in Finland.",
+          "You get a responsible role as part of the restaurant's daily operations.",
+          "You work full-time throughout the winter season.",
+          "You get to develop your skills in front-line positions in the restaurant industry.",
+          "You work as part of a professional and seasonal working community.",
+          "Salary is determined according to MARA TES, at least €15.16-16.45/h."
+        ],
+        "search_keywords": "gym shift manager restaurant industry customer service winter season Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/4.png"
+      },
+      {
+        "id": "3c5baea7",
+        "job_id": "restaurant-worker-helsinki-3c5baea7",
+        "processed": true,
+        "title": "Restaurant Worker",
+        "company": "Merenherkut J. Lindberg Oy, Helsinki",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:juha@merenherkut.fi?subject=Application%20for%20the%20Job%20-%20Restaurant%20Worker&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Restaurant%20Worker.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/2297bb41-1db8-4fd5-9c23-1f7a88bb4f54/en",
+        "job_employer_email": "juha@merenherkut.fi",
+        "job_employer_name": "Juha Lindberg",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/restaurant-worker-helsinki-3c5baea7",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-10",
+        "scraped_at": "2026-12-01 10:37:38",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Get started in a new job as a Restaurant Worker at Merenherkut J. Lindberg Oy, Helsinki in Helsinki. Check the requirements and apply today.",
+        "description": "Merenherkut J. Lindberg Oy in Helsinki is seeking a professional restaurant worker for its team in the Old Market Hall. Ideal candidates will have experience in the restaurant industry, particularly in handling high-quality fish products. Responsibilities include working independently in the kitchen, serving customers, and using the cash register. Fluency in both Finnish and English is required, with knowledge of additional languages being advantageous. The company values a flexible, happy, and safe workplace where well-being at work is a priority, and applicants should be able to work effectively in a small, close-knit group. Join a dynamic team in a historic setting where you can contribute to a positive and busy environment.",
+        "what_we_expect": [
+          "Can work in a small, close-knit group.",
+          "Has the ability to handle high-quality fish products.",
+          "Has well-being at work as a priority."
+        ],
+        "job_responsibilities": [
+          "Can work independently in the kitchen.",
+          "Can serve customers.",
+          "Can use the cash register."
+        ],
+        "what_we_offer": [
+          "Is a flexible, happy and safe workplace."
+        ],
+        "search_keywords": "restaurant worker kitchen staff food service",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/15.png"
+      },
+      {
+        "id": "66f6a472",
+        "job_id": "excavator-co-pilot-espoo-66f6a472",
+        "processed": true,
+        "title": "Excavator Co-Pilot",
+        "company": "Huiput ei Hosu Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Kauniainen",
+          "Kirkkonummi",
+          "Vantaa",
+          "Vihti"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://huiput.likeit.fi/apply/951556",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8e05069a-0353-41db-a5c2-d9d3674f80ca/en",
+        "job_employer_email": "karita.kotamaki@huiput.com",
+        "job_employer_name": "Karita Kotamäki",
+        "job_employer_phone_no": "+358401417486",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/excavator-co-pilot-espoo-66f6a472",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-01 10:37:38",
+        "open_positions": 1,
+        "salary_range": "salary So leave your application/CV with salary",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Huiput ei Hosu Oy is hiring a Excavator Co-Pilot in Espoo. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Huiput ei Hosu Oy is seeking an experienced excavator co-pilot for a permanent, full-time position in Espoo and surrounding areas. Applicants should have at least 7 years of experience in earthworks, particularly on road construction sites, and be proficient in piping and the use of lasers. Strong picture reading skills and fluent Finnish language skills are required. The role offers the opportunity to work on various construction sites after completing one, as well as a team of professionals, high-quality work clothes and equipment, and occupational health care from day one. Competitive hourly wages based on Finnish collective agreements are provided. Apply with your CV and salary expectations by clicking the \"Apply for a job\" button or emailing jonna.erola@huiput.com.",
+        "what_we_expect": [
+          "At least 7 years of experience in earthworks.",
+          "Previous experience on road construction sites.",
+          "Experience with piping.",
+          "Very good knowledge of using lasers.",
+          "Picture reading skills.",
+          "Fluent Finnish language skills."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "The opportunity to continue our client's work on other construction sites after a long construction site and the construction site is completed.",
+          "A team of professionals.",
+          "High-quality work clothes and equipment.",
+          "From the first day of occupational health care."
+        ],
+        "search_keywords": "excavator co-pilot construction earthworks piping lasers Finnish",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      }
+    ]
   }
 ]
