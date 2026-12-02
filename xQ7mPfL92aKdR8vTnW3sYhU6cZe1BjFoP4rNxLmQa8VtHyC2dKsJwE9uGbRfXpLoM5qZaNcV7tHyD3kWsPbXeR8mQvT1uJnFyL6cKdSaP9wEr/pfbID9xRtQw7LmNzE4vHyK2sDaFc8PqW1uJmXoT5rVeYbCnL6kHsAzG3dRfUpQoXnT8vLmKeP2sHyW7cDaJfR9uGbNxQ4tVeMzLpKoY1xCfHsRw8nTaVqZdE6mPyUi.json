@@ -503818,5 +503818,59 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/14.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:24:28",
+    "jobs": [
+      {
+        "id": "0fa0e3d3",
+        "job_id": "family-caregiver-pielavesi-0fa0e3d3",
+        "processed": true,
+        "title": "Family Caregiver",
+        "company": "ANNU Group Oy, Helsinki",
+        "job_category": "social-care-services",
+        "jobLocation": [
+          "Pielavesi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://form.hailer.com/3f15b1e63d8f4aedadf29f39321e9d9a",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6f115059-9e2e-4833-8f39-cf60debb121a/en",
+        "job_employer_email": "",
+        "job_employer_name": "Piia Toroskainen",
+        "job_employer_phone_no": "0449019224",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/social-care-services/family-caregiver-pielavesi-0fa0e3d3",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-06",
+        "scraped_at": "2026-12-01 18:24:28",
+        "open_positions": 1,
+        "salary_range": "salary payment",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join ANNU Group Oy, Helsinki as a Family Caregiver and grow your career in Pielavesi. Check the job details and apply now.",
+        "description": "ANNU Group Oy, based in Helsinki and operating in Pielavesi, is seeking a cheerful and social family caregiver to support a young client with special needs in leisure activities. The role involves flexible weekday evening and weekend work, with the opportunity to tailor working hours to family commitments. Comprehensive orientation is provided, including a paid orientation session with the first salary payment. The position is permanent and offers support from a supervisor, working within the collective agreement of the private social sector (salary category G20C). Join a company dedicated to creating the best workplace in the social sector in Finland. Apply soon to start as soon as possible.",
+        "what_we_expect": [
+          "A cheerful and social person.",
+          "Able to work independently and professionally.",
+          "Willingness to support the well-being of the customer."
+        ],
+        "job_responsibilities": [
+          "We offer a comprehensive orientation before starting the work tasks, the orientation is paid and it is paid with the first salary payment."
+        ],
+        "what_we_offer": [
+          "Flexible working hours.",
+          "Supervisor support.",
+          "Comprehensive orientation before starting work.",
+          "Paid orientation with the first salary payment.",
+          "Salary according to the collective agreement (salary category G20C)."
+        ],
+        "search_keywords": "caregiver social services home care Pielavesi Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/9.png"
+      }
+    ]
   }
 ]
