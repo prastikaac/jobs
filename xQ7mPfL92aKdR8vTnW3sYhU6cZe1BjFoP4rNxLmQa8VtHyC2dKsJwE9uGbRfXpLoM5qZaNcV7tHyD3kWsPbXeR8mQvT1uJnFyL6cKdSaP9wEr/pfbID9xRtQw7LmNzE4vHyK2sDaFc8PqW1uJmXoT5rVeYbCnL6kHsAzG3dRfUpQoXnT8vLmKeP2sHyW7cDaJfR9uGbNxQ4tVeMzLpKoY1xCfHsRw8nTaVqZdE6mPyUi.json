@@ -503987,5 +503987,64 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/13.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:27:25",
+    "jobs": [
+      {
+        "id": "352a6859",
+        "job_id": "sales-representative-turku-ja-2-muuta-352a6859",
+        "processed": true,
+        "title": "Sales Representative",
+        "company": "Sector Alarm",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Turku ja 2 muuta"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/sector-alarm-haussa-myyjia-helsinkiin-turkuun-turku-sdsuu-20773264",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/sector-alarm-haussa-myyjia-helsinkiin-turkuun-turku-sdsuu-20773264",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/sales-representative-turku-ja-2-muuta-352a6859",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-01 18:27:25",
+        "open_positions": 1,
+        "salary_range": "Palkkamalli, jossa oma aktiivisuus ja onnistuminen näkyvät suoraan ansioissasi. Palkkasi koostuu myyntikohtaisesta provisiosta sekä kuukausittaisista bonuksista. Parhaimmat myyjämme tienaavat yli 6000 € kuukaudessa, ja keskivertomyyjämme ansaitsee noin 2200 €. Tämän vuoden kovin kuukausiansio on ollut 10 250 € - voisiko seuraava huipputulos olla sinun nimissä?",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Sector Alarm as a Sales Representative in Turku ja 2 muuta. Learn more about the role and apply now.",
+        "description": "Seeking energetic, goal-oriented sales representatives for permanent full-time positions in Helsinki, Turku, and Tampere. As a Sector Alarm sales representative, you will independently contact residents, arrange home meetings, and discuss home security solutions. You will work with Finland's best-rated service-type alarm system, contributing to high customer satisfaction as evidenced by a 4.8/5 Trustpilot rating. Your work involves meeting new people, developing skills, and influencing your earnings. You will work weekdays from 13:00 to 21:00, starting at the sales office and visiting residential areas, often with a supervisor. You will take over 10,000 steps daily and meet dozens of new people.",
+        "what_we_expect": [
+          "Energetic.",
+          "Goal-oriented.",
+          "Willing to develop sales.",
+          "Reliable.",
+          "Professional.",
+          "Team-oriented."
+        ],
+        "job_responsibilities": [
+          "Independently contact residents and arrange meetings at their homes.",
+          "Meet customers at their homes to discuss home security solutions.",
+          "Take more than 10,000 steps per day."
+        ],
+        "what_we_offer": [
+          "Permanent full-time employment.",
+          "Opportunities for skill development.",
+          "Working with the best service-type alarm system in Finland.",
+          "Team review sessions at the end of the day.",
+          "High customer satisfaction as evidenced by a Trustpilot rating of 4.8/5."
+        ],
+        "search_keywords": "sales representative home security sales job",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/16.png"
+      }
+    ]
   }
 ]
