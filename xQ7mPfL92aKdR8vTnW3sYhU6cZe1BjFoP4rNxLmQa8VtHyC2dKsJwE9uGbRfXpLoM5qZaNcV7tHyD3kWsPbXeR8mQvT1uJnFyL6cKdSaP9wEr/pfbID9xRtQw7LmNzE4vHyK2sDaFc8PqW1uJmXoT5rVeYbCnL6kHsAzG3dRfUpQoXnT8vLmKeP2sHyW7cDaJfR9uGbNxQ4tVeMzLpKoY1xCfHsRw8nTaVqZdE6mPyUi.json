@@ -492132,5 +492132,1246 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/4.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-02 12:30:29",
+    "jobs": [
+      {
+        "id": "0b6b0cda",
+        "job_id": "production-operator-iisalmi-0b6b0cda",
+        "processed": true,
+        "title": "Production Operator",
+        "company": "Olvi Oyj, Iisalmi",
+        "job_category": "warehousing-and-storage",
+        "jobLocation": [
+          "Iisalmi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.olvi.fi/yhtio/olville-toihin/avoimet-tyopaikat/?rmpage=job&rmjob=p314",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9dada57c-17b5-46b0-b339-7a7fb560d0a8/en",
+        "job_employer_email": "heikki.tapaninen@olvi.fi",
+        "job_employer_name": "Heikki Tapaninen",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/warehousing-and-storage/production-operator-iisalmi-0b6b0cda",
+        "date_posted": "2026-12-02",
+        "date_expires": "2027-02-14",
+        "scraped_at": "2026-12-02 12:30:29",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Production Operator role at Olvi Oyj, Iisalmi. Join the team and build your career in Iisalmi.",
+        "description": "Production operators are needed in Iisalmi for seasonal work in Olvi Oyj, a sustainably growing, international listed company. Responsibilities include handling covering materials, receiving and storing production materials, managing material flow, and operating the automatic cell washing line. Applicants should have handling skills for electric forklifts and pallet transfer equipment, and warehouse education or experience is advantageous. The position is a three-shift, temporary role for 4-8 months, with the possibility of continuing after the summer season. Comprehensive orientation and a safe, positive work environment are provided. Olvi values local, positive, respectful, and agile cooperation, aiming to be the most desired multi-location drinking house.",
+        "what_we_expect": [
+          "Responsible and positive attitude to work.",
+          "Handling skills of electric forklift and pallet transfer equipment.",
+          "Warehouse education or work experience in warehouse work."
+        ],
+        "job_responsibilities": [
+          "Handle covering materials.",
+          "Receive and store materials used in the production of Olvi products.",
+          "Manage the production's material flow.",
+          "Use and monitor the automatic cell washing line."
+        ],
+        "what_we_offer": [
+          "Comprehensive orientation.",
+          "Encouraging colleagues.",
+          "Safe, inspiring, diverse and positive work environment.",
+          "Opportunity to continue in the position even after the summer season."
+        ],
+        "search_keywords": "production operator warehouse materials management",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/7.png"
+      },
+      {
+        "id": "b400f468",
+        "job_id": "moving-truck-driver-helsinki-b400f468",
+        "processed": true,
+        "title": "Moving Truck Driver",
+        "company": "OnDemand Finland Oy, Helsinki",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://www.kengurut.fi/rekry",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/45a3b361-4489-4b3d-ad13-3650f62df8a8/en",
+        "job_employer_email": "samu@kengurut.fi",
+        "job_employer_name": "Samuel Schildt",
+        "job_employer_phone_no": "0205014001",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/moving-truck-driver-helsinki-b400f468",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-11",
+        "scraped_at": "2026-12-02 12:30:29",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Moving Truck Driver at OnDemand Finland Oy, Helsinki. Great opportunity in Helsinki — apply now.",
+        "description": "We are seeking a C-card truck driver to join our growing team at OnDemand Finland Oy in Helsinki. Responsibilities include household and business moves, as well as kitchen and home appliance distribution within the SME region. Requirements include good behavior and customer service attitude, good physical condition, a driver's license (at least BC), a valid digital recorder card, a valid professional qualification, and sufficient Finnish language skills. We offer a great job in a professional team, a bonus system that encourages good results, thorough training for the role, and nice coworkers. Apply now at https://kengurut.fi/rekry/ to be part of the best moving service in the capital region with over 10,000 moves under our belt.",
+        "what_we_expect": [
+          "Good behavior and customer service attitude.",
+          "Good physical condition.",
+          "Driver's license (at least BC).",
+          "A valid digital recorder card.",
+          "A valid professional qualification.",
+          "Proactive and economical driving style."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "A great job in a professional team.",
+          "A bonus system that encourages good results.",
+          "Thorough training for work.",
+          "Nice coworkers."
+        ],
+        "search_keywords": "moving truck driver C-card transportation logistics",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/6.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-02 12:30:30",
+    "jobs": [
+      {
+        "id": "b51bc4b8",
+        "job_id": "cnc-machinist-seinäjoki-b51bc4b8",
+        "processed": true,
+        "title": "CNC Machinist",
+        "company": "Barona Teollisuus Oy",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Seinäjoki",
+          "Lapua",
+          "Kauhava"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.baronacareers.com/fi/en/jobs/machinist-cnc-machinist-south-ostrobothnia-wacrua",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/251c8b50-59b6-4b09-9aa7-3a52fc9cdc8a/en",
+        "job_employer_email": "taavi.rantala@barona.fi",
+        "job_employer_name": "Taavi Rantala",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/cnc-machinist-seinäjoki-b51bc4b8",
+        "date_posted": "2026-12-02",
+        "date_expires": "2027-01-31",
+        "scraped_at": "2026-12-02 12:30:30",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a CNC Machinist at Barona Teollisuus Oy. Great opportunity in Seinäjoki — apply now.",
+        "description": "Barona Teollisuus Oy is seeking a CNC Machinist to join their team in Seinäjoki, Lapua, or Kauhava. This temporary, full-time position involves setting up and operating CNC lathes and milling machines, interpreting technical drawings, and ensuring precision in the production of metal parts. Key responsibilities include loading tools and materials, performing routine maintenance, and maintaining a safe and organized work environment. Candidates should have experience in CNC machine operation or machinist work, the ability to read technical drawings, and a focus on quality and teamwork. Competitive hourly wages are offered based on Finnish collective agreements, and the role may lead to a permanent position with the client company. Apply through Barona Careers to be considered.",
+        "what_we_expect": [
+          "Experience of operating CNC machines or working as a machinist.",
+          "Ability to read technical drawings.",
+          "Accuracy, a careful approach to quality and good teamwork."
+        ],
+        "job_responsibilities": [
+          "Read and interpret technical drawings and machining specifications.",
+          "Set up and operate CNC lathes and milling machines.",
+          "Load tools, fixtures and materials, and check the machine program before production.",
+          "Measure finished parts with precision tools and document quality results.",
+          "Perform routine maintenance and tool changes on CNC machines.",
+          "Keep the work area safe, clean and organised."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "CNC Machinist, CNC, Machinist, South Ostrobothnia, Manufacturing",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/16.png"
+      },
+      {
+        "id": "0dc7e7c8",
+        "job_id": "quality-assurance-laboratory-technician-iisalmi-0dc7e7c8",
+        "processed": true,
+        "title": "Quality Assurance Laboratory Technician",
+        "company": "Olvi Oyj, Iisalmi",
+        "job_category": "research-and-development",
+        "jobLocation": [
+          "Iisalmi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.olvi.fi/yhtio/olville-toihin/avoimet-tyopaikat/?rmpage=job&rmjob=p315",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ef59132b-a526-4c30-a148-120b0199091c/en",
+        "job_employer_email": "riikka.lajunen@olvi.fi",
+        "job_employer_name": "Riikka Lajunen",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/research-and-development/quality-assurance-laboratory-technician-iisalmi-0dc7e7c8",
+        "date_posted": "2026-12-02",
+        "date_expires": "2027-02-14",
+        "scraped_at": "2026-12-02 12:30:30",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Quality Assurance Laboratory Technician at Olvi Oyj, Iisalmi in Iisalmi. Apply now and take the next step in your career.",
+        "description": "Quality assurance laboratory technicians are needed in Iisalmi for seasonal work in the quality assurance and microbiology laboratories. Responsibilities include analyzing raw material, process, and final product samples, reporting results, and maintaining equipment. Self-initiative and good problem-solving skills are essential, and education in chemistry or previous work experience in the food industry is advantageous. Temporary positions (4-9 months) starting between January and May 2027, with shifts including weekends. Olvi Oyj, a Finnish beverage group, offers a supportive team, opportunities for development, and a positive work environment. Applicants must be at least 18 years old and pass a health check and drug test.",
+        "what_we_expect": [
+          "Self-initiative.",
+          "Good problem-solving skills.",
+          "Education in the field of chemistry (laboratory technician, laboratory engineer, Food Sciences or other field of chemistry) as an advantage.",
+          "Previous work experience in the food industry."
+        ],
+        "job_responsibilities": [
+          "Analyze raw material, process and final product samples.",
+          "Report results.",
+          "Maintain equipment."
+        ],
+        "what_we_offer": [
+          "Support of a competent team.",
+          "Opportunity to develop into an expert in your field.",
+          "Versatile and responsible work environment.",
+          "Comprehensive training."
+        ],
+        "search_keywords": "quality assurance laboratory technician research-and-development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/28.png"
+      },
+      {
+        "id": "a43234e3",
+        "job_id": "office-assistant-lappeenranta-a43234e3",
+        "processed": true,
+        "title": "Office Assistant",
+        "company": "Visio Henkilöstöratkaisut Kaakko Oy",
+        "job_category": "business-and-administration",
+        "jobLocation": [
+          "Lappeenranta"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://visiohr.likeit.fi/apply/76309198",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9bb105d4-0bb7-4e07-b999-c7b5fd98ae84/en",
+        "job_employer_email": "pinja.hirsimaki@visiohr.fi",
+        "job_employer_name": "Pinja Hirsimäki",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/business-and-administration/office-assistant-lappeenranta-a43234e3",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-02 12:30:30",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Part-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Visio Henkilöstöratkaisut Kaakko Oy is looking for a Office Assistant in Lappeenranta. Don't miss this opportunity — apply today.",
+        "description": "We are seeking an office assistant in Lappeenranta for a temporary, part-time position lasting approximately one year. The role involves processing sales and purchase invoices, preparing time sheets, and handling other project and sales-related documents. Strong IT skills, particularly in MS-Office, and a good understanding of the Finnish language are essential. Good social skills and the ability to anticipate situations and make quick decisions are also valued. If you have relevant education or work experience and are fluent in Finnish, we encourage you to apply. Applications can be submitted via the attached link. For more information, contact Pinja Hirsimäki at pinja.hirsimaki(at)visiohr.fi.",
+        "what_we_expect": [
+          "Education suitable for the field or work experience in a similar job.",
+          "Good IT skills and understanding of MS-Office.",
+          "Good knowledge of the Finnish language.",
+          "Good social skills."
+        ],
+        "job_responsibilities": [
+          "Processing of sales and purchase invoices.",
+          "Preparation of time sheets.",
+          "Preparation of other documents related to projects and sales.",
+          "Reporting."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "office assistant sales purchase invoices time sheets documents reporting IT skills Finnish language social skills",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-02 12:30:31",
+    "jobs": [
+      {
+        "id": "be430561",
+        "job_id": "distributor-kemi-be430561",
+        "processed": true,
+        "title": "Distributor",
+        "company": "Suomen Suoramainonta Oy",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Kemi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://app.laura.fi/fi/suomen-suoramainonta-oy/96049937-8ea6-4343-9a87-f966dcd78b9a",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1fe75cfc-bde2-41ec-a9d1-dd47e1a557ee/en",
+        "job_employer_email": "petri.kauppila@ssm.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/distributor-kemi-be430561",
+        "date_posted": "2026-12-02",
+        "date_expires": "2027-03-02",
+        "scraped_at": "2026-12-02 12:30:31",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Distributor role at Suomen Suoramainonta Oy. Join the team and build your career in Kemi.",
+        "description": "Suomen Suoramainonta Oy, the largest private and nationwide marketing and distribution company in Finland, seeks a part-time, permanent distributor to join our team in Kemi. With over 35 years of experience, we offer distribution services and marketing planning, both locally and nationally. As a distributor, you will be responsible for delivering magazines and advertisements to more than 1.8 million households weekly. The work can be done in a few hours at a time or more, with the area chosen near your home. Knowledge of the area and the use of your own car are advantageous, but shared circuits are also available. This role is ideal for those who are brisk and precise in their work and enjoy working independently. Apply now at jakajaksi.fi to become part of our team.",
+        "what_we_expect": [
+          "Brisk and precise in work.",
+          "Willing to work independently.",
+          "Good attitude."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [],
+        "search_keywords": "distributor magazine advertisement part-time job Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      },
+      {
+        "id": "d8457e15",
+        "job_id": "construction-worker-tampere-d8457e15",
+        "processed": true,
+        "title": "Construction Worker",
+        "company": "Bolt.Works Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://q.bolt.works/application.html?advertId=2167899",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dbdf4c7e-b10e-4eb5-8f62-39ea5ca1da74/en",
+        "job_employer_email": "sara.saari@bolt.works",
+        "job_employer_name": "Sara Saari",
+        "job_employer_phone_no": "+358504065356",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-worker-tampere-d8457e15",
+        "date_posted": "2026-12-02",
+        "date_expires": "2027-01-10",
+        "scraped_at": "2026-12-02 12:30:31",
+        "open_positions": 1,
+        "salary_range": "salary commensurate with the task, your work ex",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Bolt.Works Oy is looking for a Construction Worker in Tampere. Don't miss this opportunity — apply today.",
+        "description": "Bolt.Works Oy is seeking dedicated construction workers for a renovation site in Tampere, offering a permanent, full-time position with a competitive hourly wage based on Finnish collective agreements. Responsibilities include leveling and patching, making partitions, reinforcements and castings, and various renovation and construction works according to one's skills. We value a good work attitude, reliability, and a desire to work. Bonus opportunities are available for excellent performance, and occupational health services are provided from day one. If you are ready for versatile work and are committed to the site for several months, apply today!",
+        "what_we_expect": [
+          "Good work attitude.",
+          "Reliability.",
+          "Desire to work."
+        ],
+        "job_responsibilities": [
+          "Leveling and patching.",
+          "Making partitions.",
+          "Reinforcements and castings.",
+          "Various renovation and construction works according to one's skills."
+        ],
+        "what_we_offer": [
+          "Bonus for excellent work performance.",
+          "Occupational health services from day one."
+        ],
+        "search_keywords": "construction worker renovation carpentry Tampere",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/15.png"
+      },
+      {
+        "id": "cc6d95d8",
+        "job_id": "van-driver-apprenticeship-helsinki-cc6d95d8",
+        "processed": true,
+        "title": "Van Driver (Apprenticeship)",
+        "company": "OnDemand Finland Oy, Helsinki",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kengurut.fi/rekry/",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3c45daac-af0f-4379-800d-493a0e7139b1/en",
+        "job_employer_email": "samu@kengurut.fi",
+        "job_employer_name": "Samuel Schildt",
+        "job_employer_phone_no": "+358205014001",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/van-driver-apprenticeship-helsinki-cc6d95d8",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-11",
+        "scraped_at": "2026-12-02 12:30:31",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Van Driver (Apprenticeship) at OnDemand Finland Oy, Helsinki in Helsinki. Apply now and take the next step in your career.",
+        "description": "OnDemand Finland Oy is seeking a B-card van driver to join our expanding team in Helsinki. This role involves household and business moves, as well as the distribution of kitchen and home appliances, primarily within the SME region. As part of the job, you will also participate in apprenticeship training to become a truck driver. We require good behavior and a customer service attitude, good physical condition, a driver's license (at least B), a proactive and economical driving style, and sufficient Finnish language skills. Join us for a great job in a professional team, a bonus system that encourages good results, thorough training, and the opportunity to work with nice coworkers. Apply now at https://kengurut.fi/rekry/.",
+        "what_we_expect": [
+          "Good behavior and customer service attitude.",
+          "Good physical condition.",
+          "Driver's license (at least B).",
+          "Proactive and economical driving style.",
+          "Sufficient Finnish language skills."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "A great job in a professional team.",
+          "A bonus system that encourages good results.",
+          "Thorough training for work.",
+          "Nice coworkers."
+        ],
+        "search_keywords": "van driver apprenticeship transportation logistics",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/23.png"
+      },
+      {
+        "id": "b189418f",
+        "job_id": "scale-operator-ylivieska-b189418f",
+        "processed": true,
+        "title": "Scale Operator",
+        "company": "Veloop Oy",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Ylivieska"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ats.talentadore.com/apply/vaakaoperaattori-veloop-oy/Dap0LN",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/c5c834e4-3752-41d5-8c67-0176ea27f47c/en",
+        "job_employer_email": "milana.virtanen@bondata.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/scale-operator-ylivieska-b189418f",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-12-02 12:30:31",
+        "open_positions": 1,
+        "salary_range": "Salary: €2,500/month, taking into account previo",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Scale Operator at Veloop Oy. Great opportunity in Ylivieska — apply now.",
+        "description": "Veloop Oy is seeking a scale operator for a temporary position until October 2027 in Ylivieska. The role involves weighing vehicles and loads, monitoring self-service weighings, and ensuring accurate recording of data. You will advise business customers and drivers, guide them to the correct unloading locations, and manage remote scale services. Clarifying ambiguities and reporting incidents according to agreed practices are also part of the job. You will maintain documents and reports and collaborate with other operators to develop operations. Requirements include good customer service skills, attention to detail, strong IT skills, and the ability to work independently and safely. Previous experience in similar tasks is advantageous.",
+        "what_we_expect": [
+          "Good customer service and cooperation skills and a solution-oriented approach in changing situations.",
+          "Carefulness, accuracy and an independent, responsible approach to work.",
+          "Strong IT skills and the ability to quickly adopt new systems.",
+          "Ability to commit to agreed processes, safety instructions and waste reception practices.",
+          "An understanding of the different waste fractions and their reception requirements - or a genuine enthusiasm and willingness to learn them on the job."
+        ],
+        "job_responsibilities": [
+          "Weighing vehicles and loads, monitoring self-service weighings and checking and recording weighing and load data.",
+          "Advising business customers and drivers, guiding them to the right unloading or loading location, and managing remote scale services.",
+          "Clarifying ambiguities related to loads and weighing and handling and reporting incidents according to agreed practices.",
+          "Maintenance of Vaaka-asema's documents and reports and development of operations in cooperation with other operators."
+        ],
+        "what_we_offer": [
+          "Temporary and full-time employment until October 2027.",
+          "Practical orientation to work.",
+          "Access to the Bondata Academy 24/7.",
+          "Local and personal service throughout the employment relationship."
+        ],
+        "search_keywords": "scale operator, manufacturing, production, customer service, IT skills",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/2.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-02 12:30:32",
+    "jobs": [
+      {
+        "id": "efdf6bbf",
+        "job_id": "cleaner-jyväskylä-efdf6bbf",
+        "processed": true,
+        "title": "Cleaner",
+        "company": "Bolt.Works Oy",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Jyväskylä"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://q.bolt.works/application.html?advertId=2167902",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b689a474-2543-420e-b67e-6415c796861b/en",
+        "job_employer_email": "eveliina.talvitie@bolt.works",
+        "job_employer_name": "Eveliina Talvitie",
+        "job_employer_phone_no": "+358505218985",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/cleaner-jyväskylä-efdf6bbf",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-06",
+        "scraped_at": "2026-12-02 12:30:32",
+        "open_positions": 1,
+        "salary_range": "salary commensurate with the task, your work ex",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Cleaner at Bolt.Works Oy. Great opportunity in Jyväskylä — apply now.",
+        "description": "Bolt.Works Oy is seeking self-initiated and responsible cleaners for serviced apartment buildings in Vaajakoski, Jyväskylä. Responsibilities include maintenance cleaning in serviced building sites, and previous experience in cleaning work is required. Fluency in Finnish is essential. The position is full-time and permanent, with competitive hourly wages based on Finnish collective agreements. A bonus for excellent work performance is offered, along with occupational health services from day one. Work shifts are from Monday to Friday, with hours ranging from 6:30 a.m. to 2:30 p.m. or 7 a.m. to 3 p.m., decreasing to around 6-7 hours/day after mid-December. Bolt.Works is a fair employer offering many career options and paths. Join the team and be part of the best company in Finland!",
+        "what_we_expect": [
+          "Previous experience in cleaning work.",
+          "Fluent Finnish language skills.",
+          "Self-initiated and responsible approach."
+        ],
+        "job_responsibilities": [
+          "Maintenance cleaning in serviced building sites."
+        ],
+        "what_we_offer": [
+          "Bonus for excellent work performance.",
+          "Occupational health services from day one."
+        ],
+        "search_keywords": "cleaner cleaning vaajakoski serviced apartments",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/30.png"
+      },
+      {
+        "id": "c1e371b9",
+        "job_id": "sheet-metal-welder-joensuu-c1e371b9",
+        "processed": true,
+        "title": "Sheet Metal Welder",
+        "company": "Bolt.Works Oy",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Joensuu",
+          "Kontiolahti",
+          "Liperi",
+          "Juuka"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://q.bolt.works/application.html?advertId=2167900",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/17aec4e5-0f6d-4b8b-b33c-27637deb31d9/en",
+        "job_employer_email": "arttu.kokkonen@bolt.works",
+        "job_employer_name": "Arttu Kokkonen",
+        "job_employer_phone_no": "+358505236596",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/sheet-metal-welder-joensuu-c1e371b9",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-19",
+        "scraped_at": "2026-12-02 12:30:32",
+        "open_positions": 1,
+        "salary_range": "salary based on experience + High-quality occup",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Bolt.Works Oy is looking for a Sheet Metal Welder in Joensuu. Don't miss this opportunity — apply today.",
+        "description": "Sheet metal welder needed at Bolt.Works Oy in Joensuu, Kontiolahti, Liperi, or Juuka. Kaucon Oy, a manufacturer of UN-approved IBC containers, seeks a skilled MIG and TIG welder with experience in welding tasks and a strong work ethic. Valid welding classes and occupational safety and fire work cards are preferred. Responsibilities include performing MIG and TIG welding and assembly tasks with black and bright steel and aluminum. Competitive hourly wage based on Finnish collective agreements. High-quality occupational health care, safe work clothes and equipment, and a bonus for a job well done offered. Apply electronically via the Bolt.Works application or website. Work is full-time, permanent, and follows the collective agreement of the technology industry.",
+        "what_we_expect": [
+          "Have training in the field.",
+          "Previous experience in welding tasks.",
+          "Strong work ethic.",
+          "Motivation to learn new things.",
+          "Valid welding classes.",
+          "Valid occupational safety and fire work cards."
+        ],
+        "job_responsibilities": [
+          "Perform MIG and TIG welding.",
+          "Carry out assembly tasks."
+        ],
+        "what_we_offer": [
+          "High-quality occupational health care.",
+          "Safe work clothes and equipment.",
+          "Bonus for a job well done."
+        ],
+        "search_keywords": "sheet metal welding, MIG welding, TIG welding, assembly, occupational health care",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/11.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-02 12:30:33",
+    "jobs": [
+      {
+        "id": "50bb4bb9",
+        "job_id": "pvp-installer-vantaa-50bb4bb9",
+        "processed": true,
+        "title": "PVP Installer",
+        "company": "Fimarek OY, Vantaa",
+        "job_category": "construction",
+        "jobLocation": [
+          "Vantaa",
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:marek.toht@fimarek.ee?subject=Application%20for%20the%20Job%20-%20PVP%20Installer&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20PVP%20Installer.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8f5d5734-906b-452e-bdc5-85b14a611f14/en",
+        "job_employer_email": "marek.toht@fimarek.ee",
+        "job_employer_name": "Marek Toht",
+        "job_employer_phone_no": "0505026303",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/pvp-installer-vantaa-50bb4bb9",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-02 12:30:33",
+        "open_positions": 1,
+        "salary_range": "Contract salary",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Get started in a new job as a PVP Installer at Fimarek OY, Vantaa in Vantaa. Check the requirements and apply today.",
+        "description": "Fimarek OY in Vantaa is seeking two experienced PVP installers for permanent, full-time positions. Responsibilities include installing PVP external wall elements (Ruukki SPA E, 152 mm, 175 mm, and 232 mm, totaling approximately 1,460 m²), the front structure of the PVP partition wall (VS8, 100 mm), PVP interior ceiling installation (AKR1, 97 mm, fire resistance EI60), and plastering and molding (sealing and finishing of seams). Applicants should have previous experience in PVP element installation, facade cladding, and moldings, and be able to read and interpret installation drawings. Independence and the ability to work collaboratively on the construction site are essential, along with qualifications for lifting work and fall protection.",
+        "what_we_expect": [
+          "Previous experience in the installation of PVP elements (metal-wool-metal).",
+          "Experience in the installation of facade cladding and moldings.",
+          "Ability to read and interpret installation drawings and details.",
+          "Independent work attitude.",
+          "Ability to work as part of the construction site as a whole.",
+          "Qualification for lifting work and fall protection."
+        ],
+        "job_responsibilities": [
+          "Installation of PVP external wall elements (Ruukki SPA E, thicknesses 152 mm, 175 mm and 232 mm, total approx. 1,460 m²).",
+          "Installation of the front structure of the PVP partition wall (VS8, 100 mm).",
+          "PVP interior ceiling installation (AKR1, 97 mm, fire resistance EI60).",
+          "Plastering and molding (sealing and finishing of seams)."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "PVP installer construction facade partition",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/29.png"
+      },
+      {
+        "id": "7626086a",
+        "job_id": "head-of-department-plant-manager-kouvola-7626086a",
+        "processed": true,
+        "title": "Head of Department Plant Manager",
+        "company": "KSS Energia Oy",
+        "job_category": "energy-and-utilities",
+        "jobLocation": [
+          "Kouvola"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ats.talentadore.com/apply/laitospaallikko/ZqJlPM",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/210c5722-35a4-4c47-8d81-87e96c4e0fa1/en",
+        "job_employer_email": "rekrytointi@kssenergia.fi",
+        "job_employer_name": "Kai Kuvaja",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/energy-and-utilities/head-of-department-plant-manager-kouvola-7626086a",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-22",
+        "scraped_at": "2026-12-02 12:30:33",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Head of Department Plant Manager at KSS Energia Oy in Kouvola. Check the requirements and apply today.",
+        "description": "Head of Department Plant Manager at KSS Energia Oy in Kouvola offers a key role in energy production, focusing on the safe, reliable, and efficient operation of the Hinkismäki gas turbine plant and the future electric boiler plant. Responsibilities include planning and development of plant maintenance and operations, solving technical problems, coordinating with suppliers, and ensuring high-quality facility management. This permanent, full-time position provides a chance to influence the future of energy production and work with both existing and new facilities. Requirements include a suitable university degree, good technical understanding of energy production, and the ability to take responsibility and work independently.",
+        "what_we_expect": [
+          "A suitable university degree.",
+          "Good technical understanding and interest in energy production.",
+          "The ability to take responsibility for entities and move things forward independently.",
+          "A systematic, safety-oriented and solution-oriented approach to work.",
+          "Good cooperation and interaction skills."
+        ],
+        "job_responsibilities": [
+          "Responsible for the safe, reliable and efficient operational operation of the Hinkismäki gas turbine plant and the future electric boiler plant.",
+          "Planning and development of plant maintenance and operation.",
+          "Solving technical problem situations and coordinating the necessary measures.",
+          "Acting as the customer's representative in the direction of various suppliers and partners.",
+          "Coordination of work, maintenance and procurement related to the facilities.",
+          "About the necessary reporting and documentation."
+        ],
+        "what_we_offer": [
+          "A responsible and versatile task at the core of energy production.",
+          "Working with both an existing production plant and a new electric boiler plant.",
+          "A concrete influence on how the operations of our production plants are developed in the future."
+        ],
+        "search_keywords": "plant manager energy production operations maintenance",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
+      },
+      {
+        "id": "538fc01f",
+        "job_id": "car-mechanic-jyväskylä-538fc01f",
+        "processed": true,
+        "title": "Car Mechanic",
+        "company": "Suomen Henkilöstöasiantuntijat Oy",
+        "job_category": "technical-services",
+        "jobLocation": [
+          "Jyväskylä"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://henkilostoasiantuntijat.fi/tyopaikat/?rmpage=job&rmjob=495&ref=&utm_medium=talentech_publishing&utm_source=mol",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/58fb1215-3f0c-41cc-9b5e-796353a34593/en",
+        "job_employer_email": "markus.hirsimaki@henkilostoasiantuntijat.fi",
+        "job_employer_name": "Markus Hirsimäki",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/technical-services/car-mechanic-jyväskylä-538fc01f",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-15",
+        "scraped_at": "2026-12-02 12:30:33",
+        "open_positions": 1,
+        "salary_range": "salary according to the collective agreement, i",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Suomen Henkilöstöasiantuntijat Oy as a Car Mechanic in Jyväskylä. Learn more about the role and apply now.",
+        "description": "We are seeking a motivated and experienced car mechanic to join our team in Jyväskylä. This permanent, full-time position offers the opportunity to work on both vans and cars, with a focus on maintenance and service tasks. Previous experience in basic maintenance, such as brakes and chassis work, is beneficial. The ideal candidate will have an independent approach to work, a strong desire to develop their skills, and relevant training. Knowledge of hybrid/electric vehicles is a plus. Insurance during free time, payment at least according to the collective agreement, vacation pay, and possible sick pay are provided. If you are passionate about automotive mechanics and ready to take on versatile tasks, apply now!",
+        "what_we_expect": [
+          "Car mechanic training.",
+          "Work experience in the field, especially regarding vans.",
+          "Independent approach to work.",
+          "Motivation and desire to develop one's own skills.",
+          "Reliability.",
+          "Professionalism."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Insurance during free time.",
+          "Payment at least the salary according to the collective agreement.",
+          "Vacation pay.",
+          "Possible sick pay."
+        ],
+        "search_keywords": "car mechanic vehicle mechanic maintenance service Jyväskylä",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/29.png"
+      },
+      {
+        "id": "2e51644e",
+        "job_id": "early-childhood-education-social-worker-kurikka-2e51644e",
+        "processed": true,
+        "title": "Early Childhood Education Social Worker",
+        "company": "Kurikan kaupunki",
+        "job_category": "social-care-services",
+        "jobLocation": [
+          "Kurikka"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/KUR-02-52-26/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04345cb-3bf4-4edf-bd50-06eaa3b2189e/en",
+        "job_employer_email": "jenna-maria.lehtinen@kurikka.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "0447628110",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/social-care-services/early-childhood-education-social-worker-kurikka-2e51644e",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-16",
+        "scraped_at": "2026-12-02 12:30:33",
+        "open_positions": 1,
+        "salary_range": "Salary according to KVTES",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Kurikan kaupunki is hiring a Early Childhood Education Social Worker in Kurikka. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Applications for the position of Early Childhood Education Social Worker are now open at Kurikka's civil service office. The role, starting January 1, 2027, at Kankaa daycare center, requires an early childhood education social worker qualification (540/2018 § 27) and appreciative interaction skills with children, guardians, and the work community. Strong multidisciplinary cooperation, positive pedagogy, and an innovative approach are essential. Applications, including certificates, should be submitted electronically at www.kuntarekry.fi and sent to the director of education at the address provided. The position is permanent and full-time, with a trial period of four months and a salary according to KVTES.",
+        "what_we_expect": [
+          "Appreciative and warm interaction skills with children, their guardians and the work community.",
+          "Multidisciplinary cooperation network.",
+          "Positive pedagogy.",
+          "Innovative and development-friendly approach to work.",
+          "Strong social-pedagogical and community-supporting expertise."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [],
+        "search_keywords": "early childhood education social worker, social care, daycare, pedagogy, cooperation",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-02 12:30:38",
+    "jobs": [
+      {
+        "id": "d32d4dba",
+        "job_id": "brewery-worker-filling-department-iisalmi-d32d4dba",
+        "processed": true,
+        "title": "Brewery Worker (Filling Department)",
+        "company": "Olvi Oyj, Iisalmi",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Iisalmi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.olvi.fi/yhtio/olville-toihin/avoimet-tyopaikat/?rmpage=job&rmjob=p317",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/79b5eafa-1b25-4326-8b45-11236c4804fc/en",
+        "job_employer_email": "eetu.virkkunen@olvi.fi",
+        "job_employer_name": "Eetu Virkkunen",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/brewery-worker-filling-department-iisalmi-d32d4dba",
+        "date_posted": "2026-12-02",
+        "date_expires": "2027-02-14",
+        "scraped_at": "2026-12-02 12:30:38",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Brewery Worker (Filling Department) at Olvi Oyj, Iisalmi in Iisalmi. Apply now and take the next step in your career.",
+        "description": "Brewery workers are needed for the filling department at Olvi Oyj in Iisalmi for the summer season. Responsibilities include monitoring and directing the filling and packaging process on different lines, performing washing, and other supply chain work in compliance with safety instructions. Applicants should have good interaction and teamwork skills, a self-initiated approach to work, and a good attitude. Prior education in food, electricity, technology, or automation fields, factory work experience, and hygiene knowledge in the food industry are advantageous. The employment is temporary for 3-9 months, starting between January and May, with shift work including morning, evening, and night shifts, and weekend shifts as needed. Applications should be sent to Eetu Virkkunen at eetu.",
+        "what_we_expect": [
+          "Good interaction and teamwork skills.",
+          "A self-initiated approach to work.",
+          "A good attitude.",
+          "Appropriate education in the food, electricity, technology or automation fields.",
+          "Experience in factory work.",
+          "Work experience and hygiene knowledge in the food industry."
+        ],
+        "job_responsibilities": [
+          "Monitoring and directing the filling and packaging process of the products on different filling lines.",
+          "Performing washing.",
+          "Doing other supply chain work in compliance with safety instructions."
+        ],
+        "what_we_offer": [
+          "A safe, inspiring, diverse and positive work environment.",
+          "Comprehensive training."
+        ],
+        "search_keywords": "brewery worker filling department shift work temporary employment",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/4.png"
+      },
+      {
+        "id": "de2e041a",
+        "job_id": "business-process-manager-vantaa-de2e041a",
+        "processed": true,
+        "title": "Business Process Manager",
+        "company": "Sonepar",
+        "job_category": "business-and-administration",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ats.talentadore.com/apply/business-process-manager/8VXMvB",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/98b5c63a-b0fe-47bf-b550-301a6be15e26/en",
+        "job_employer_email": "hr@sonepar.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/business-and-administration/business-process-manager-vantaa-de2e041a",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-12",
+        "scraped_at": "2026-12-02 12:30:38",
+        "open_positions": 1,
+        "salary_range": "salary request via our application form no late",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English",
+          "Finnish"
+        ],
+        "meta_description": "Sonepar is hiring a Business Process Manager in Vantaa. Explore the job responsibilities, benefits, and apply today.",
+        "description": "At Sonepar, we are seeking a Business Process Manager to drive the development and continuous improvement of our business processes, systems, and operating methods in Tuupakka, Vantaa. As a key player, you will coordinate development projects, test systems and processes, plan and implement trainings, and ensure that development measures are effectively put into practice. Working closely with various internal stakeholders, you will lead goal-oriented projects, utilize data and reporting to monitor process performance, and leverage your SAP knowledge to enhance business development. A suitable university degree, experience in process-oriented business development, and the ability to understand business dependencies are essential.",
+        "what_we_expect": [
+          "Suitable university degree.",
+          "Experience in business development from the point of view of processes, systems or operating methods.",
+          "Ability to understand business entities and dependencies between different functions.",
+          "Ability to lead development projects in a goal-oriented manner and to take things to the finish line with determination.",
+          "Analytical approach and knowledge of utilizing data and reporting.",
+          "Good systems knowledge and interest in utilizing artificial intelligence in business development, SAP knowledge is considered an advantage."
+        ],
+        "job_responsibilities": [
+          "Responsible for the development and continuous improvement of business processes, systems and operating methods.",
+          "Coordinate development projects.",
+          "Test systems and processes.",
+          "Plan and implement trainings.",
+          "Put development measures into practice.",
+          "Work in close cooperation with several different internal stakeholders."
+        ],
+        "what_we_offer": [
+          "Work follows a hybrid model, where you can work part of the week at the office."
+        ],
+        "search_keywords": "business process manager development continuous improvement systems operating methods coordination SAP knowledge",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      },
+      {
+        "id": "b5ba62e5",
+        "job_id": "construction-site-worker-jyväskylä-b5ba62e5",
+        "processed": true,
+        "title": "Construction Site Worker",
+        "company": "WorkPower Rakennus Polaris Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Jyväskylä",
+          "Jämsä",
+          "Laukaa",
+          "Muurame",
+          "Uurainen",
+          "Äänekoski"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.workpower.fi/likeit/likeit_form.php?id=214231039",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7347db1c-f643-4d11-b543-31b759cd447e/en",
+        "job_employer_email": "heidi.pulkkinen@workpower.fi",
+        "job_employer_name": "Heidi Pulkkinen",
+        "job_employer_phone_no": "045 125 2737",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-site-worker-jyväskylä-b5ba62e5",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-16",
+        "scraped_at": "2026-12-02 12:30:38",
+        "open_positions": 1,
+        "salary_range": "Tarjoamme sinulle mahdollisuuden työskennellä vaihtelevien rakennusalan työtehtävien parissa ja tutustua erilaisiin työmaihin. Saat arvokasta kokemusta ja pääset kehittämään osaamistasi monipuolisissa kohteissa. Maksamme kaikille työntekijöillemme vähintään rakennusalan työehtosopimuksen mukaisen palkan, joka on tehtävässä tyypillisesti noin 14,20–17,13 €/h, aiempi osaamisesi ja kokemuksesi huomioiden. Lisäksi saat käyttöösi laadukkaat työvarusteet, jotta työ sujuu turvallisesti ja mukavasti.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Construction Site Worker at WorkPower Rakennus Polaris Oy. Great opportunity in Jyväskylä — apply now.",
+        "description": "WorkPower Rakennus Polaris Oy is seeking experienced construction site workers for various tasks in Central Finland, including Jyväskylä, Jämsä, Laukaa, Muurame, Uurainen, and Äänekoski. Ideal candidates will have experience in construction, be able to work independently, and possess initiative and punctuality. Tasks include pickling, protection, grinding, carrying, and clearing work, as well as assisting in casting and reinforcement work based on experience and interest. You will have the opportunity to work on both new and renovation sites, with flexible working hours mainly on weekdays between 7:00 a.m. and 3:30 p.m. The position is permanent and offers a salary of at least €14.20–17.13/h, considering previous skills and experience.",
+        "what_we_expect": [
+          "Initiative.",
+          "Diligence.",
+          "Punctuality."
+        ],
+        "job_responsibilities": [
+          "Can do pickling, protection, grinding, carrying and clearing work.",
+          "Can assist in different work phases such as casting and reinforcement work according to experience and interest."
+        ],
+        "what_we_offer": [
+          "Opportunity to work on varied tasks in the construction industry.",
+          "Opportunity to get to know different construction sites.",
+          "Opportunity to gain valuable experience and develop skills in diverse areas.",
+          "Payment at least the salary according to the collective agreement in the construction industry, typically around €14.20–17.13/h for the position, taking into account previous skills and experience.",
+          "Access to high-quality work equipment so that the work goes safely and comfortably."
+        ],
+        "search_keywords": "construction site worker construction industry experience initiative diligence punctuality",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/16.png"
+      },
+      {
+        "id": "8ea0bf9e",
+        "job_id": "operator-hämeenlinna-8ea0bf9e",
+        "processed": true,
+        "title": "Operator",
+        "company": "SSAB Europe Oy, Hämeenlinna",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Hämeenlinna"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://iaacwm.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/SSAB/jobs/preview/3755/?sortBy=POSTING_DATES_DESC",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/2ff8e185-d96d-4c20-a4bf-419fc9d9d917/en",
+        "job_employer_email": "",
+        "job_employer_name": "Tommi Virtanen",
+        "job_employer_phone_no": "0401905758",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/operator-hämeenlinna-8ea0bf9e",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-02 12:30:38",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Operator at SSAB Europe Oy, Hämeenlinna in Hämeenlinna. Apply now and take the next step in your career.",
+        "description": "We are seeking operators for temporary employment from January 4, 2024, to April 1, 2027, at SSAB Europe Oy's cutting-shipping department in Hämeenlinna. Responsibilities include working independently and as part of a team on tasks such as cutting lines, packing coils and sheets, and transport tasks for rolling stock and dispatch functions. Basic technical training and production experience are advantageous, along with good collaboration skills and a willingness to learn. Safe and responsible working practices are essential. Employees receive incentive reward programs, expanded occupational health care, and recreation benefits. Apply and participate in interviews, assessments, and a health check to join our team. For more information, contact Tommi Virtanen at 0401905758.",
+        "what_we_expect": [
+          "Basic technical training and experience in production work is considered an advantage.",
+          "Good collaboration skills and a desire to learn new things.",
+          "Safe and responsible way of working."
+        ],
+        "job_responsibilities": [
+          "Work in production tasks independently and as part of a team.",
+          "Perform tasks such as working on cutting lines, packing coils and sheets, transport tasks for rolling stock and dispatch functions."
+        ],
+        "what_we_offer": [
+          "Incentive reward programs.",
+          "Expanded occupational health care.",
+          "Recreation benefits."
+        ],
+        "search_keywords": "operator production manufacturing Hämeenlinna cutting-shipping",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/18.png"
+      },
+      {
+        "id": "f07f8fc3",
+        "job_id": "brewery-operator-iisalmi-f07f8fc3",
+        "processed": true,
+        "title": "Brewery Operator",
+        "company": "Olvi Oyj, Iisalmi",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Iisalmi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.olvi.fi/yhtio/olville-toihin/avoimet-tyopaikat/?rmpage=job&rmjob=p316",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3c02e613-5c8b-44fc-a6a4-82063bc7a963/en",
+        "job_employer_email": "mika.tuomola@olvi.fi",
+        "job_employer_name": "Mika Tuomola",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/brewery-operator-iisalmi-f07f8fc3",
+        "date_posted": "2026-12-02",
+        "date_expires": "2027-02-14",
+        "scraped_at": "2026-12-02 12:30:38",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Summer job",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Brewery Operator at Olvi Oyj, Iisalmi in Iisalmi. Check the requirements and apply today.",
+        "description": "Brewery operators are needed for temporary summer work assignments in Iisalmi at Olvi Oyj, a sustainably growing, international listed company. Responsibilities include manufacturing products according to the recipe, process control, production reporting, and ensuring process hygiene and product safety. Shift work, including weekends, is required. Applicants must be at least 18 years old and have good teamwork and interaction skills and initiative. Comprehensive training and a safe, inspiring, diverse, and positive work environment are offered. Applications should be sent quickly, with the process ending no later than February 14, 2027. For more information, contact Mika Tuomola at mika.tuomola@olvi.fi.",
+        "what_we_expect": [
+          "Good teamwork and interaction skills.",
+          "Initiative.",
+          "At least 18 years old."
+        ],
+        "job_responsibilities": [
+          "Manufacturing products according to the recipe.",
+          "Process control.",
+          "Production reporting.",
+          "Taking care of process hygiene and product safety."
+        ],
+        "what_we_offer": [
+          "Comprehensive training.",
+          "A safe, inspiring, diverse and positive work environment."
+        ],
+        "search_keywords": "brewery operator manufacturing production shift work",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/12.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-02 12:30:40",
+    "jobs": [
+      {
+        "id": "9382d71f",
+        "job_id": "axeman-kokkola-9382d71f",
+        "processed": true,
+        "title": "Axeman",
+        "company": "TEPJO Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Kokkola"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://tepjo.likeit.fi/apply/12325537",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9a1e3975-7975-4964-b6d3-b2a916778a7c/en",
+        "job_employer_email": "sonja@tepjo.fi",
+        "job_employer_name": "Sonja Tilus",
+        "job_employer_phone_no": "+358504775212",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/axeman-kokkola-9382d71f",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-02 12:30:40",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "TEPJO Oy is hiring a Axeman in Kokkola. Explore the job responsibilities, benefits, and apply today.",
+        "description": "TEPJO Oy is seeking skilled carpenters for a new construction site in Kokkola, offering a competitive hourly wage based on Finnish collective agreements. The role involves versatile carpenter tasks, and we require previous experience in carpentry work, professional and self-initiated work experience, good physical condition, and a willingness to start work as soon as possible. The work starts immediately and may last 1-3 months, with longer-term employment also possible. We provide high-quality work clothes and protective equipment. Apply via the link provided and we will be in touch.",
+        "what_we_expect": [
+          "Previous experience in carpentry work.",
+          "Professional and self-initiated work experience.",
+          "Good physical condition.",
+          "Willingness to start work as soon as possible."
+        ],
+        "job_responsibilities": [
+          "Versatile carpenter tasks."
+        ],
+        "what_we_offer": [
+          "The possibility to start quickly.",
+          "High-quality work clothes and protective equipment."
+        ],
+        "search_keywords": "carpenter construction experience Kokkola",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      },
+      {
+        "id": "46e1a95b",
+        "job_id": "chef-kouvola-46e1a95b",
+        "processed": true,
+        "title": "Chef",
+        "company": "Eezy Henkilöstöpalvelut Oy",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Kouvola"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://tyopaikat.eezy.fi/tyopaikat/dVlIP5v2JyUeNGLEc7427g",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/83c2ffb0-3a62-40f2-b753-5cadf015b18d/en",
+        "job_employer_email": "ira.mattinen@eezy.fi",
+        "job_employer_name": "Ira Mattinen",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/chef-kouvola-46e1a95b",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-20",
+        "scraped_at": "2026-12-02 12:30:40",
+        "open_positions": 1,
+        "salary_range": "- Palkan työehtosopimuksen mukaisesti, 13,70-15,04 €/h tai sopimuksen mukaan",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Eezy Henkilöstöpalvelut Oy as a Chef in Kouvola. Learn more about the role and apply now.",
+        "description": "Eezy Henkilöstöpalvelut Oy is seeking skilled chefs for various customer locations in Kouvola. Ideal candidates will have previous experience in preparing food for larger numbers of customers, work efficiently even in a rush, possess a hygiene passport, and be able to work both independently and as part of a team. Versatile work tasks and the opportunity to gain experience in different restaurant and kitchen environments are offered. Salary is according to the collective agreement, €13.70-15.04/h. Apply via the \"apply for a position\" button on the job advertisement or create an Eezy Osaajat profile for easy application. Follow us on social media for new job opportunities. Eezy aims to build a diverse and equal work environment.",
+        "what_we_expect": [
+          "Previous experience as a chef.",
+          "Prepared food for larger numbers of customers.",
+          "Work efficiently even in a rush.",
+          "Have a hygiene passport.",
+          "Take initiative.",
+          "Work both independently and as part of a team."
+        ],
+        "job_responsibilities": [
+          "Versatile work tasks at different customer sites."
+        ],
+        "what_we_offer": [
+          "Versatile work tasks at different customer sites.",
+          "Flexible gig work according to customers' needs.",
+          "The opportunity to gain experience in different restaurant and kitchen environments.",
+          "Salary according to the collective agreement, €13.70-15.04/h."
+        ],
+        "search_keywords": "chef kitchen restaurant experience",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/29.png"
+      },
+      {
+        "id": "97546860",
+        "job_id": "full-time-lesson-teacher-tampere-97546860",
+        "processed": true,
+        "title": "Full-time Lesson Teacher",
+        "company": "Tampereen steinerkoulun kannatusyhdistys ry, Tampere",
+        "job_category": "education",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:maija.blom@tampereensteinerkoulu.fi?subject=Application%20for%20the%20Job%20-%20Full-time%20Lesson%20Teacher&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Full-time%20Lesson%20Teacher.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/73a4f330-d675-453b-83b4-90b6eacec256/en",
+        "job_employer_email": "maija.blom@tampereensteinerkoulu.fi",
+        "job_employer_name": "Jari Hildén",
+        "job_employer_phone_no": "0451243662",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/full-time-lesson-teacher-tampere-97546860",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-09",
+        "scraped_at": "2026-12-02 12:30:40",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Full-time Lesson Teacher at Tampereen steinerkoulun kannatusyhdistys ry, Tampere in Tampere.",
+        "description": "We are seeking a full-time, permanent classroom teacher for Tampere's Steinerkoulu, a private school in Muotiala, valid until January 7, 2027. The position requires a class teacher's qualification and a Steiner pedagogic qualification, as stipulated by OPH. For more information, contact headmaster Jari Hildén at 045 124 3662. Applications and CVs should be sent to maija.blom@tampereensteinerkoulu.fi by 9 December 2026. Founded in 1971, Tampere Steinerkoulu offers preschool, elementary, and high school education in modern premises completed in 2007, serving approximately 650 children and young people.",
+        "what_we_expect": [
+          "Steiner pedagogic qualification.",
+          "Class teacher's qualification."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [],
+        "search_keywords": "full-time lesson teacher steiner school class teacher qualification",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/14.png"
+      },
+      {
+        "id": "028b54af",
+        "job_id": "school-guidance-counselor-lahti-028b54af",
+        "processed": true,
+        "title": "School Guidance Counselor",
+        "company": "Lahden kaupunki",
+        "job_category": "education",
+        "jobLocation": [
+          "Lahti"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/LAHTI-02-771-26/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0b24cd12-82d4-485a-a1c0-924ff88aa3a7/en",
+        "job_employer_email": "riikka.makelainen@lahti.fi",
+        "job_employer_name": "Riikka Mäkeläinen",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/school-guidance-counselor-lahti-028b54af",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-07",
+        "scraped_at": "2026-12-02 12:30:40",
+        "open_positions": 1,
+        "salary_range": "KVTES: palkka 2 593,25 €/kk, josta maksetaan työaikaprosentin 83,66 % mukainen osuus",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Lahden kaupunki as a School Guidance Counselor in Lahti. Learn more about the role and apply now.",
+        "description": "We are seeking a School Guidance Counselor to support students in Lahti at Renkomäki school, where we value interaction and cooperation. The role involves guiding and assisting students aged 5-9 in learning, communication, and daily activities. The class, part of the new multipurpose building Aura, includes six students with a team of a teacher and five guidance counselors. A suitable secondary school degree or specialized vocational qualification is required, along with strong interaction skills and a willingness to work in a shared space. A criminal background check and drug test certificate may be requested, and the position is subject to a 2-month trial period. Applications are due by December 7, 2026, at 12:00 via the Kuntarekry.fi system.",
+        "what_we_expect": [
+          "At least a suitable secondary school degree or a specialized vocational qualification of a school attendance counselor.",
+          "Desire and ability to cooperate and work in shared spaces.",
+          "Interaction skills, flexibility and suitability to the work community."
+        ],
+        "job_responsibilities": [
+          "Guiding and helping students during the school day in learning, communicating and everyday activities."
+        ],
+        "what_we_offer": [
+          "Criminal background check required by Act 504/2002.",
+          "Drug test certificate may be requested.",
+          "2-month trial period."
+        ],
+        "search_keywords": "guidance counselor education autism spectrum developmental disabilities communication skills",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/23.png"
+      },
+      {
+        "id": "2aab2c38",
+        "job_id": "welder-turku-2aab2c38",
+        "processed": true,
+        "title": "Welder",
+        "company": "Carrot Varsinais-Suomi Oy",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Turku"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://carrot.likeit.fi/apply/92532608",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/de78f891-7579-4e87-ad51-e8815b614825/en",
+        "job_employer_email": "",
+        "job_employer_name": "Johanna",
+        "job_employer_phone_no": "040 8094999",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/welder-turku-2aab2c38",
+        "date_posted": "2026-12-02",
+        "date_expires": "2026-12-09",
+        "scraped_at": "2026-12-02 12:30:40",
+        "open_positions": 1,
+        "salary_range": "salary of the collective agreement, but we are",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Welder at Carrot Varsinais-Suomi Oy in Turku. Check the requirements and apply today.",
+        "description": "We are seeking a variety of welders for our client companies in the Turku area, including sheet metal welders, pipe welders, Mig/Mag/Tig welders, aluminum welders, and operators of welding robots. Experience in similar jobs, the ability to read pictures, and proficiency in Finnish are required. A brisk and motivated approach to work is appreciated. Apply via the attached link or update your previous application to join us in creating a good working life. Carrot Varsinais-Suomi Oy offers good personnel benefits and various training opportunities. We are interested in hearing your salary wishes and matching you with a job that aligns with your skills and aspirations.",
+        "what_we_expect": [
+          "Some experience in similar jobs.",
+          "Can read pictures.",
+          "Can handle the Finnish language.",
+          "A brisk and motivated approach to work."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Good personnel benefits.",
+          "Various training opportunities.",
+          "Lifelong career paths."
+        ],
+        "search_keywords": "welder Turku Finland experience motivation",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/14.png"
+      }
+    ]
   }
 ]
