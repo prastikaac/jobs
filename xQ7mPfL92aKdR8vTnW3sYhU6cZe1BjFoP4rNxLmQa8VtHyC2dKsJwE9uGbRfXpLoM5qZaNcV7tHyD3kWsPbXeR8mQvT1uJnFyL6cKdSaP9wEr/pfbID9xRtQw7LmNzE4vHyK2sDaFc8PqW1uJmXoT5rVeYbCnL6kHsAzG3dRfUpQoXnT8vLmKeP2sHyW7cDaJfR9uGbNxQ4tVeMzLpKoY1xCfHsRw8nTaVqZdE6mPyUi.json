@@ -503872,5 +503872,61 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/9.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:24:52",
+    "jobs": [
+      {
+        "id": "5facd8e2",
+        "job_id": "cleaner-kittilä-5facd8e2",
+        "processed": true,
+        "title": "Cleaner",
+        "company": "Wirestaff Pohjois-Pohjanmaa",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Kittilä"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wirestaff.likeit.fi/apply/38937856",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/57e059f8-9e91-47b9-8777-ddbb12b26988/en",
+        "job_employer_email": "harri.hautamaki@wirestaff.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/cleaner-kittilä-5facd8e2",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-20",
+        "scraped_at": "2026-12-01 18:24:52",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Cleaner role at Wirestaff Pohjois-Pohjanmaa. Join the team and build your career in Kittilä.",
+        "description": "Wirestaff Pohjois-Pohjanmaa is seeking cleaners for an exciting opportunity in the Levi area, offering a permanent, full-time position with a competitive hourly wage based on Finnish collective agreements. Ideal candidates will have a hard-working attitude, experience in cleaning tasks, a genuine desire to develop and work in a team, a B driver's license, good physical condition, and fluent Finnish language skills. The role involves versatile and interesting cleaning tasks at various locations, with a contract period from October to April. Join a professional and friendly work community and take advantage of employment advice and an apartment opportunity. Apply today and include your photo resume.",
+        "what_we_expect": [
+          "Hard-working attitude!",
+          "Experience in cleaning tasks.",
+          "Genuine desire to work, develop oneself and work in a team.",
+          "B driver's license and the possibility of using your own car.",
+          "Good physical condition.",
+          "Fluent Finnish language skills."
+        ],
+        "job_responsibilities": [
+          "Experience in cleaning tasks."
+        ],
+        "what_we_offer": [
+          "The opportunity to participate in versatile and interesting work.",
+          "In a team of a nice and professional work community.",
+          "Advises on employment matters.",
+          "Apartment opportunity."
+        ],
+        "search_keywords": "cleaner cleaning facility services",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
+      }
+    ]
   }
 ]
