@@ -504046,5 +504046,109 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/16.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:27:43",
+    "jobs": [
+      {
+        "id": "2bccb4c8",
+        "job_id": "cio-vantaa-2bccb4c8",
+        "processed": true,
+        "title": "Cio",
+        "company": "Vantaan ja Keravan hyvinvointialue",
+        "job_category": "management-and-leadership",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/tietohallintojohtaja-svsan-20770045",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/tietohallintojohtaja-svsan-20770045",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/management-and-leadership/cio-vantaa-2bccb4c8",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-01 18:27:43",
+        "open_positions": 1,
+        "salary_range": "salary: Total salary 9442",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "Swedish"
+        ],
+        "meta_description": "A new job opportunity is available at Vantaan ja Keravan hyvinvointialue as a CIO in Vantaa. Learn more about the role and apply now.",
+        "description": "CIO Are you a visionary leader with the ability to get results? We are now looking for an information management director for the Vantaa and Kerava welfare region to pilot the development of our operations and the utilization of technology. The coming decade will fundamentally change social, health and rescue services, and we intend to be at the forefront of the change. Our goal is for the residents of our area to receive their services faster and more smoothly, and for our professionals to free up more time for customer work. Our goal is tough: we want to be the best welfare region in Finland. It requires that we also be a \"steady pioneer\" in technology and digitalization in accordance with our strategy: we innovate boldly and at the same time ensure the reliability of critical services.",
+        "what_we_expect": [
+          "Good attitude and reliability.",
+          "Professionalism and teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Proof of a successful renovation: you have implemented the renovations and are able to demonstrate the benefits they produce in the daily life of users."
+        ],
+        "search_keywords": "CIO Vantaan ja Keravan hyvinvointialue Vantaa management-and-leadership",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:28:16",
+    "jobs": [
+      {
+        "id": "2676ea3e",
+        "job_id": "electricalautomation-fitter-hanko-2676ea3e",
+        "processed": true,
+        "title": "Electrical/Automation Fitter",
+        "company": "FORCIT Finland",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Hanko"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/forcit-defence-sahko-automaatioinsinoori-hanko-sdsuu-20770472",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/forcit-defence-sahko-automaatioinsinoori-hanko-sdsuu-20770472",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/electricalautomation-fitter-hanko-2676ea3e",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-01 18:28:16",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "FORCIT Finland is looking for a Electrical/Automation Fitter in Hanko. Don't miss this opportunity — apply today.",
+        "description": "Join FORCIT Finland as an Electrical/Automation Fitter in Hanko, where you can contribute to the development of high-quality defense technology. This full-time, permanent position offers responsible and engaging work within a skilled and dedicated team. Your key responsibilities will include maintaining, repairing, and performing comprehensive and advanced maintenance on production machines and equipment. Essential requirements include a safety-oriented mindset, vocational training in electricity or automation, and relevant industrial maintenance experience. You should also possess the ability to read technical documents, work in shifts and on call, and demonstrate self-initiative, problem-solving skills, and effective communication.",
+        "what_we_expect": [
+          "Safety-oriented thinking and attitude.",
+          "Vocational training in the field of electricity and/or automation and work experience in the maintenance of electrical or automation equipment in an industrial environment.",
+          "Ability to read technical documents.",
+          "Ability to work in shifts and on call.",
+          "Self-initiative, result- and solution-oriented, and good communication skills.",
+          "Knowledge of maintenance systems and automation systems."
+        ],
+        "job_responsibilities": [
+          "Maintain, repair and maintain production machines.",
+          "Develop and perform comprehensive maintenance and advance maintenance of equipment."
+        ],
+        "what_we_offer": [
+          "Responsible and interesting work.",
+          "A place in a team that consists of the best in the field and is a suitable mix of know-how, enthusiasm and rock-hard professionalism."
+        ],
+        "search_keywords": "Electrical Automation Fitter Maintenance Production",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/12.png"
+      }
+    ]
   }
 ]
