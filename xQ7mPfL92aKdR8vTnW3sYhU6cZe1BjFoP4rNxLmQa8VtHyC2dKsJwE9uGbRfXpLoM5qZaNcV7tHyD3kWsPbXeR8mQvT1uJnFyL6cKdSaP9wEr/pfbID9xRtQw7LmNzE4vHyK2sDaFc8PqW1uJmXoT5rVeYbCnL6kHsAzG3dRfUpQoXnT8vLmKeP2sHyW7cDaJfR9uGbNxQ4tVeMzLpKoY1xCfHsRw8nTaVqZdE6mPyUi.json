@@ -506738,5 +506738,66 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-02 12:33:09",
+    "jobs": [
+      {
+        "id": "509beaa4",
+        "job_id": "kitchen-assistant-oulu-509beaa4",
+        "processed": true,
+        "title": "Kitchen Assistant",
+        "company": "Services Netto Oy, Helsinki",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Oulu",
+          "Ii",
+          "Muhos"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://servicesnetto.com/rekry/#tyonhakulomake",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f719a081-5e76-46ca-a541-6efd291ec93d/en",
+        "job_employer_email": "tyohakemukset@servicesnetto.com",
+        "job_employer_name": "Anne Kouvonen",
+        "job_employer_phone_no": "+358451166064",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/kitchen-assistant-oulu-509beaa4",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-15",
+        "scraped_at": "2026-12-02 12:33:09",
+        "open_positions": 1,
+        "salary_range": "Tuntipalkka 12,49 €/h",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Discover a new job opportunity as a Kitchen Assistant at Services Netto Oy, Helsinki in Oulu. Apply now and take the next step in your career.",
+        "description": "Kitchen assistant positions are available at Services Netto Oy in Oulu, Ii, and Muhos. Responsibilities include food preparation, salad preparation, dish maintenance, food packaging, dining room work, and customer service. The role requires flexibility, initiative, and experience in nutrition, along with the ability to work independently and professionally. Education requirements include a bachelor's degree in catering or nutrition or equivalent training and experience. A valid hygiene passport is necessary. Wages are paid according to TES and compliance with KIPA's collective agreement. Job interviews are conducted remotely via WhatsApp, and employment contracts are signed electronically. Apply through the provided form or send a free-form application and CV to tyohamkemet@servicesnetto.",
+        "what_we_expect": [
+          "Flexibility.",
+          "Initiative.",
+          "Experience in the field of nutrition.",
+          "Ability to work independently.",
+          "Ability to work professionally after the job orientation."
+        ],
+        "job_responsibilities": [
+          "Assisting in food preparation.",
+          "Salad preparation.",
+          "Dish maintenance.",
+          "Food packaging.",
+          "Working in the dining room.",
+          "Customer service."
+        ],
+        "what_we_offer": [
+          "Wages according to TES.",
+          "Compliance with KIPA's collective agreement."
+        ],
+        "search_keywords": "kitchen assistant food preparation customer service gig job",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/17.png"
+      }
+    ]
   }
 ]
