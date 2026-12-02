@@ -504615,5 +504615,68 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/13.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:35:21",
+    "jobs": [
+      {
+        "id": "9e8c6418",
+        "job_id": "procurement-manager-oulu-9e8c6418",
+        "processed": true,
+        "title": "Procurement Manager",
+        "company": "Lujatalo Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Oulu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/lujatalo-hankintapaallikko-ouluun-sdsuu-20773276",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/lujatalo-hankintapaallikko-ouluun-sdsuu-20773276",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/procurement-manager-oulu-9e8c6418",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-01 18:35:21",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Procurement Manager role at Lujatalo Oy. Join the team and build your career in Oulu.",
+        "description": "Lujatalo Oy is seeking a Procurement Manager to join our team in Oulu. As a Procurement Manager, you will be responsible for the planning and execution of procurement processes, ensuring timely and cost-effective solutions that support project goals. You will negotiate with subcontractors, draw up contracts, and monitor financial and scheduled execution in collaboration with the construction site. Develop procurement activities and build long-term partnerships, working closely with various stakeholders. A suitable university degree in construction, experience in procurement tasks, and knowledge of the construction industry are required. Apply by sending your resume and application letter no later than December 13, 2026.",
+        "what_we_expect": [
+          "Suitable university degree in construction.",
+          "Experience in procurement tasks in the construction industry.",
+          "Know the needs of construction and the construction site, as well as the area's supplier and contractor field.",
+          "Know how to compete for purchases, negotiate contracts and find cost-effective solutions.",
+          "Know the key contract practices and terms of the construction industry.",
+          "Work in a planned and cost-conscious manner."
+        ],
+        "job_responsibilities": [
+          "Responsible for the entirety and planning of procurement processes for projects.",
+          "Make sure that procurements proceed on schedule and according to goals.",
+          "Responsible for tender requests and negotiate with subcontractors, aiming for cost-effective and high-quality solutions.",
+          "Draw up contracts and take care of their documentation.",
+          "Monitor the financial and scheduled execution of procurements in cooperation with the construction site.",
+          "Develop procurement activities and build long-term partnerships."
+        ],
+        "what_we_offer": [
+          "Modern operating environment.",
+          "Agile company culture.",
+          "Versatile and responsible tasks in various project forms.",
+          "Professional and development-friendly work community.",
+          "Opportunities for professional development with various trainings and career opportunities.",
+          "Employee benefits that support well-being."
+        ],
+        "search_keywords": "procurement manager construction Oulu",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/1.png"
+      }
+    ]
   }
 ]
