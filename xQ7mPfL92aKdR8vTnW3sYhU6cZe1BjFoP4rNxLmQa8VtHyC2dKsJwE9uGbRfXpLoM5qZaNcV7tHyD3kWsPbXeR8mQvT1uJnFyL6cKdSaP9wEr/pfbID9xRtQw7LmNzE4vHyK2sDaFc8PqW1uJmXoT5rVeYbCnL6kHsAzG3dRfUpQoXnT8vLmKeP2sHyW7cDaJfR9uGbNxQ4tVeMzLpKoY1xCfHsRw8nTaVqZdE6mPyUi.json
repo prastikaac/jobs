@@ -503928,5 +503928,64 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-01 18:26:30",
+    "jobs": [
+      {
+        "id": "ec3bd23a",
+        "job_id": "logistics-manager-tuusula-ec3bd23a",
+        "processed": true,
+        "title": "Logistics Manager",
+        "company": "3200 Meira Nova Oy",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Tuusula"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://sok.wd502.myworkdayjobs.com/S-ryhman-avoimet-tyopaikat/job/MEIRA-NOVA-LOGISTIIKKAKESKUS/Vuoroesihenkil_R-40240-1",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87bfab75-54f7-4186-a38c-408df0136360/en",
+        "job_employer_email": "petri.kanerva@meiranova.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/logistics-manager-tuusula-ec3bd23a",
+        "date_posted": "2026-11-30",
+        "date_expires": "2026-12-21",
+        "scraped_at": "2026-12-01 18:26:30",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Logistics Manager at 3200 MEIRA NOVA OY in Tuusula. Check the requirements and apply today.",
+        "description": "We are seeking an inspiring and competent logistics manager to lead our food warehouse in Tuusula. As a supervisor, you will manage daily work with a clear and appreciative approach, develop operations in cooperation with internal and external stakeholders, and ensure occupational safety and well-being. Key responsibilities include personnel management, planning human resources, and monitoring the quality and efficiency of operations. You should have solid experience in front-line logistics tasks, particularly in food reception, and possess excellent communication and organizational skills. A solution-oriented approach and a continuous development attitude are essential. Knowledge of warehouse management systems, such as Astro WMS, is advantageous.",
+        "what_we_expect": [
+          "Solid experience in front-line logistics tasks over several years.",
+          "Expertise in food reception or other logistics reception functions.",
+          "Excellent communication and organizational skills.",
+          "Solution-oriented approach.",
+          "Continuous development attitude.",
+          "Active promotion of a safe working environment."
+        ],
+        "job_responsibilities": [
+          "Manage daily work with a clear and appreciative approach.",
+          "Develop operations in cooperation with internal and external stakeholders.",
+          "Daily personnel management and directing operations.",
+          "Planning the use of human resources.",
+          "Ensure occupational safety and well-being.",
+          "Monitor and develop the quality and efficiency of operations."
+        ],
+        "what_we_offer": [
+          "Versatile employee benefits available through S Group.",
+          "Opportunity to make an impact in a results-oriented environment."
+        ],
+        "search_keywords": "logistics manager warehouse management food reception solution-oriented",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/13.png"
+      }
+    ]
   }
 ]
