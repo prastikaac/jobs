@@ -504040,5 +504040,58 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/15.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-03 07:27:37",
+    "jobs": [
+      {
+        "id": "b1a945c4",
+        "job_id": "cnc-machinist-pirkkala-b1a945c4",
+        "processed": true,
+        "title": "CNC Machinist",
+        "company": "Wulff Works Oy",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Pirkkala"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/31698090",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9e7ecefd-78d7-4830-a5b9-b4505c97b568/en",
+        "job_employer_email": "tiikka.erkko@wulff.fi",
+        "job_employer_name": "Tiikka Erkko",
+        "job_employer_phone_no": "0504779092",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/cnc-machinist-pirkkala-b1a945c4",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-07",
+        "scraped_at": "2026-12-03 07:27:37",
+        "open_positions": 1,
+        "salary_range": "Palkkaus määräytyy osaamisesi mukaan, asettuen 14 - 19 €/h välille. Työsuhteessa noudatetaan Teknologiateollisuuden työehtosopimusta.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a CNC Machinist role at Wulff Works Oy. Join the team and build your career in Pirkkala.",
+        "description": "Wulff Works Oy is seeking a CNC Machinist with a positive attitude and manual skills for our client in Pirkkala. Experience in CNC machining, particularly with Fanuc or Wincam, is advantageous, though tasks will be organized according to your skills. The role involves CNC machining with varying sets, and some machinists operate one or two machines. You will use measuring tools and work carefully, with the opportunity to influence your job description based on your skills. The work includes soft metals like bronze, with piece sizes ranging from small to large. We offer versatile work, a pleasant working community, and clear processes. The salary is determined by your experience, between 14 and 19 €/h, and the collective agreement of the Technology Industry is observed.",
+        "what_we_expect": [
+          "Experience in CNC machining (turning or milling).",
+          "Ability to use measuring tools and work carefully.",
+          "Programming skills (Fanuc, Wincam).",
+          "A brisk work ethic and desire to learn new things."
+        ],
+        "job_responsibilities": [
+          "CNC machining with varying sets."
+        ],
+        "what_we_offer": [
+          "Versatile work on varied pieces.",
+          "The opportunity to influence your own job description according to your skills.",
+          "A pleasant working community and clear work processes."
+        ],
+        "search_keywords": "CNC Machinist machining programming skills",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/23.png"
+      }
+    ]
   }
 ]
