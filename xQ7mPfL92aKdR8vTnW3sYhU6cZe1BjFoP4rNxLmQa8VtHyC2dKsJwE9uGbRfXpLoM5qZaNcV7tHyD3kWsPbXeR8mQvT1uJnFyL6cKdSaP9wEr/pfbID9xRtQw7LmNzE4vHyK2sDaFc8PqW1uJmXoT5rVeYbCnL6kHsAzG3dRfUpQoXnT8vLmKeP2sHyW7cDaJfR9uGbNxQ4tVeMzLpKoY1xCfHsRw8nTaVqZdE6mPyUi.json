@@ -507542,5 +507542,66 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-02 12:46:04",
+    "jobs": [
+      {
+        "id": "f1703091",
+        "job_id": "information-systems-specialist-laitila-f1703091",
+        "processed": true,
+        "title": "Information Systems Specialist",
+        "company": "Vakka-Suomen Voima Oy",
+        "job_category": "consulting-and-coaching",
+        "jobLocation": [
+          "Laitila"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/vakka-suomen-voima-tietojarjestelmaasiantuntija-sdsuu-20777043",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/vakka-suomen-voima-tietojarjestelmaasiantuntija-sdsuu-20777043",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/consulting-and-coaching/information-systems-specialist-laitila-f1703091",
+        "date_posted": "2026-12-02",
+        "date_expires": "2027-01-01",
+        "scraped_at": "2026-12-02 12:46:04",
+        "open_positions": 1,
+        "salary_range": "salary expectations as soon as possible, becaus",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Vakka-Suomen Voima Oy is looking for a Information Systems Specialist in Laitila. Don't miss this opportunity — apply today.",
+        "description": "Information systems specialist position at Vakka-Suomen Voima Oy, a part of the VSV Group, offers full-time permanent employment in Laitila, Finland. Key responsibilities include maintaining Windows and Microsoft 365 environments, lifecycle services for workstations and mobile devices, managing Microsoft 365 user access, telecommunications maintenance, problem-solving, and providing 2nd level IT support. Requirements include relevant training, experience in Microsoft Windows and Microsoft 365, understanding of workstation and telecommunications environments, independent problem-solving skills, a service-oriented attitude, and the ability to work with users and external IT partners. The role also involves coordinating and monitoring outsourced IT services.",
+        "what_we_expect": [
+          "Suitable training in the field.",
+          "Experience in maintaining Microsoft Windows and Microsoft 365 environments.",
+          "Good understanding of workstation, mobile device and telecommunications environments.",
+          "Ability to solve technical problems independently and systematically.",
+          "A service-oriented and cooperative attitude.",
+          "Ability to work with both users and external IT service partners."
+        ],
+        "job_responsibilities": [
+          "Maintenance of Windows and Microsoft 365 environments.",
+          "Lifecycle services for workstations and mobile devices.",
+          "Microsoft 365 user and access management.",
+          "Maintenance of the telecommunications environment.",
+          "Investigating and solving problems.",
+          "2nd level IT support for users."
+        ],
+        "what_we_offer": [
+          "Extensive occupational health care.",
+          "Flexible working hours.",
+          "The possibility of partial remote work.",
+          "Epass's lunch and wellness benefit."
+        ],
+        "search_keywords": "information systems specialist IT maintenance Microsoft Windows telecommunications",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/23.png"
+      }
+    ]
   }
 ]
