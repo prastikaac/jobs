@@ -506799,5 +506799,110 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/17.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-02 12:37:21",
+    "jobs": [
+      {
+        "id": "04354e15",
+        "job_id": "summer-production-worker-kotka-04354e15",
+        "processed": true,
+        "title": "Summer Production Worker",
+        "company": "MM Kotkamills",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Kotka"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/mm-kotkamills-kesatoihin-mm-kotkamillsille-2027-sdsuu-20776800",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/mm-kotkamills-kesatoihin-mm-kotkamillsille-2027-sdsuu-20776800",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/summer-production-worker-kotka-04354e15",
+        "date_posted": "2026-12-02",
+        "date_expires": "2027-01-01",
+        "scraped_at": "2026-12-02 12:37:21",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Summer job",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Summer Production Worker at MM Kotkamills. Great opportunity in Kotka — apply now.",
+        "description": "Summer Production Worker at MM Kotkamills in Kotka offers a unique opportunity to combine production and maintenance tasks with office duties. Ideal candidates should be reliable, willing to learn, and capable of teamwork. The role involves working in shifts and ensuring smooth production processes. Applicants must be at least 18 years old and fluent in Finnish. The position is full-time and lasts from April to September 2027. Apply by January 11, 2027, for a chance to join the sustainable industry of the future.",
+        "what_we_expect": [
+          "Reliable.",
+          "Willing to learn.",
+          "Teamwork."
+        ],
+        "job_responsibilities": [
+          "Do you want to combine production/maintenance and office tasks? This role brings both worlds together."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "summer production worker manufacturing paper cardboard Kotkamills Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-02 12:37:24",
+    "jobs": [
+      {
+        "id": "ec2b762c",
+        "job_id": "car-salesman-espoo-ec2b762c",
+        "processed": true,
+        "title": "Car Salesman",
+        "company": "Bilar99",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/bilar99e-automyyjaksi-bilarille-espoo-sdsuu-20773896",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/bilar99e-automyyjaksi-bilarille-espoo-sdsuu-20773896",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/car-salesman-espoo-ec2b762c",
+        "date_posted": "2026-12-01",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-02 12:37:24",
+        "open_positions": 1,
+        "salary_range": "Meillä onnistuminen näkyy myös palkkapussissa! Suurin osa ansioistasi muodostuu omista myyntituloksistasi eli provisioista. Niiden lisäksi palkkaasi kuuluu 700 euron kuukausittainen pohjapalkka sekä bonusjärjestelmä (0-900 €/kk).",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Car Salesman at Bilar99 in Espoo. Apply now and take the next step in your career.",
+        "description": "Join Bilar99 in Espoo as a car salesman where you can challenge yourself, develop your skills, and influence your earnings. Work in a goal-oriented, friendly environment where success is celebrated together. As part of our ambitious team, you'll meet customers in-store, by phone, and online, check and price trade-in cars, and collaborate with various partners. Success requires responsibility, initiative, and a positive attitude. Earn a monthly base salary of 700 euros and a bonus system (0-900 €/month) based on your sales performance. At Bilar99, we offer a versatile, fast-paced, and goal-oriented work environment where you can grow and advance in your career.",
+        "what_we_expect": [
+          "Responsibility.",
+          "Initiative.",
+          "Desire to move things forward.",
+          "Perseverance.",
+          "Positive attitude.",
+          "Ability to keep going even in challenging situations."
+        ],
+        "job_responsibilities": [
+          "Meet customers in the store, by phone and in digital channels.",
+          "Check and price trade-in cars.",
+          "Cooperate with various partners."
+        ],
+        "what_we_offer": [
+          "Opportunity to earn well.",
+          "Monthly base salary of 700 euros.",
+          "Bonus system (0-900 €/mon)."
+        ],
+        "search_keywords": "car salesman sales marketing used cars electric cars hybrid cars",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/3.png"
+      }
+    ]
   }
 ]
