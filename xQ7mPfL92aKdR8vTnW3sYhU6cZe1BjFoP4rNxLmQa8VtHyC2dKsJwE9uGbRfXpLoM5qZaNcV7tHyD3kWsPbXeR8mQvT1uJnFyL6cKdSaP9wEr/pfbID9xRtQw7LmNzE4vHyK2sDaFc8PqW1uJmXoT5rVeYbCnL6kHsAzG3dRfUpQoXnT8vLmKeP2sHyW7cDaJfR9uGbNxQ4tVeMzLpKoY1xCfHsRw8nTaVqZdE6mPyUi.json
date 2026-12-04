@@ -511324,5 +511324,124 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/12.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:32:59",
+    "jobs": [
+      {
+        "id": "bc80871b",
+        "job_id": "electrical-and-automation-installer-varkaus-bc80871b",
+        "processed": true,
+        "title": "Electrical and Automation Installer",
+        "company": "Stora Enso Oyj",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Varkaus"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/stora-enso-sahko-ja-automaatioasentajia-oppisopimuskoulutukseen-varkaus-sdsuu-20780478",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/stora-enso-sahko-ja-automaatioasentajia-oppisopimuskoulutukseen-varkaus-sdsuu-20780478",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/electrical-and-automation-installer-varkaus-bc80871b",
+        "date_posted": "2026-12-03",
+        "date_expires": "2027-01-02",
+        "scraped_at": "2026-12-04 02:32:59",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Stora Enso Oyj as a Electrical and Automation Installer and grow your career in Varkaus. Check the job details and apply now.",
+        "description": "Stora Enso Oyj is seeking two electrical and automation installers for apprenticeship training at our Varkaus packaging board factory, starting in March 2027. As part of the maintenance team, you will learn to keep the factory's electrical equipment and machine control systems in working order, performing advance maintenance, resolving faults, and recording work done. You will work carefully, follow safety instructions, and cooperate with colleagues. This position is ideal for those interested in electrical equipment and automation, willing to commit to apprenticeship training, and ready to take on challenges with a bold and adaptable approach. Join our stimulating and international work community, where you can develop your career and enjoy a supportive environment.",
+        "what_we_expect": [
+          "Work carefully and follow safety instructions.",
+          "Cooperate with colleagues.",
+          "Are ready to commit to apprenticeship training.",
+          "Set your goals high and take things forward boldly.",
+          "Adapt to changing situations and learn quickly.",
+          "Use information in problem solving and decision making."
+        ],
+        "job_responsibilities": [
+          "Perform advance maintenance of electrical equipment and automation systems.",
+          "Resolve faults and participate in repair work.",
+          "Record the work done in the maintenance system."
+        ],
+        "what_we_offer": [
+          "Become part of a stimulating and international work community.",
+          "Learn, develop and build your own unique career.",
+          "Provide an environment where you can succeed in your work and feel good in your free time.",
+          "Offer a versatile remuneration package.",
+          "Support both your physical and mental well-being.",
+          "Offer a wide range of employee benefits."
+        ],
+        "search_keywords": "apprenticeship electrical automation maintenance",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:33:04",
+    "jobs": [
+      {
+        "id": "00fc9c1a",
+        "job_id": "payroll-coordinator-helsinki-00fc9c1a",
+        "processed": true,
+        "title": "Payroll Coordinator",
+        "company": "Azets Insight Oy",
+        "job_category": "accounting-and-finance",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/azets-insight-payroll-coordinator-sdsuu-20780286",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/azets-insight-payroll-coordinator-sdsuu-20780286",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/accounting-and-finance/payroll-coordinator-helsinki-00fc9c1a",
+        "date_posted": "2026-12-03",
+        "date_expires": "2027-01-02",
+        "scraped_at": "2026-12-04 02:33:04",
+        "open_positions": 1,
+        "salary_range": "salary process between the employer and payroll",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "Start your next job as a Payroll Coordinator at Azets Insight Oy. Great opportunity in Helsinki — apply now.",
+        "description": "Azets Insight Oy is seeking a Payroll Coordinator to maintain personnel employment and working time information in accounting and working time programs, advise on working time and other questions, ensure correct data for payroll, coordinate monthly salary processes, produce payroll-related reports, and support other financial management tasks. Strong practical experience in payroll administration, ability to check and ensure the quality of salary data, fluent use of Finnish and English, customer service skills, and experience with automation are required. Apply by December 14, 2026, for a permanent, full-time position with flexible working arrangements.",
+        "what_we_expect": [
+          "Strong practical experience (at least 2-3 years) in payroll administration and the entire payroll process.",
+          "Experience in checking the correctness of salary data, investigating deviations and ensuring the quality of the salary process.",
+          "Fluent use of Finnish and English as a working language (oral and written).",
+          "Tes interpretation skills.",
+          "Customer service aptitude and the ability to independently solve various questions related to salary, working hours, absences and other information affecting salary.",
+          "Experience using automation to make HR/payroll processes more efficient."
+        ],
+        "job_responsibilities": [
+          "Maintains personnel employment and working time information in the accounting program and the working time program.",
+          "Advise personnel and supervisors on various working time and other questions.",
+          "Ensures that the integrations produce the correct data for payroll.",
+          "Responsible for the coordination of the monthly salary process between the employer and payroll and the quality of the salary data.",
+          "Produces reporting related to payroll.",
+          "Takes care of other financial management support tasks."
+        ],
+        "what_we_offer": [
+          "A flexible working routine.",
+          "Good opportunities for hybrid work."
+        ],
+        "search_keywords": "payroll coordinator accounting finance experience automation",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/27.png"
+      }
+    ]
   }
 ]
