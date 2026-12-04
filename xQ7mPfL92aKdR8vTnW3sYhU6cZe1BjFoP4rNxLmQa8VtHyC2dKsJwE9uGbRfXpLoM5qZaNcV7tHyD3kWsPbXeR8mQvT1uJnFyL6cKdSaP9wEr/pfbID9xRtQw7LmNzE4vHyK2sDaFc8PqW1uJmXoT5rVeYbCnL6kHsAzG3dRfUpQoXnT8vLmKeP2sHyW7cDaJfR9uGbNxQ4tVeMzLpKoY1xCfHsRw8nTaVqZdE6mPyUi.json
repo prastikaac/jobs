@@ -511267,5 +511267,62 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:32:17",
+    "jobs": [
+      {
+        "id": "aa9f1ad0",
+        "job_id": "electrical-design-engineer-espoo-aa9f1ad0",
+        "processed": true,
+        "title": "Electrical Design Engineer",
+        "company": "Steady Technologies Oy",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/electrical-design-engineer-sdsuu-20780464",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/electrical-design-engineer-sdsuu-20780464",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/electrical-design-engineer-espoo-aa9f1ad0",
+        "date_posted": "2026-12-03",
+        "date_expires": "2027-01-02",
+        "scraped_at": "2026-12-04 02:32:17",
+        "open_positions": 1,
+        "salary_range": "5 000–6 000 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Discover a new job opportunity as a Electrical Design Engineer at Steady Technologies Oy in Espoo. Apply now and take the next step in your career.",
+        "description": "Steady Technologies Oy is seeking an Electrical Design Engineer to join our innovative team working on heat-only small modular reactor projects. This role involves defining electrical design requirements, designing power distribution systems, preparing technical specifications, and coordinating with multidisciplinary teams. Requirements include a MSc or BSc in Electrical Engineering, at least 5 years of experience in industrial electrification, and familiarity with SFS and IEC standards. Proficiency in AutoCAD or EPLAN is essential, and fluency in Finnish and English is required. If you are passionate about sustainable energy solutions and eager to contribute to cutting-edge technology, apply now for this permanent, full-time position.",
+        "what_we_expect": [
+          "MSc or BSc in Electrical Engineering.",
+          "At least 5 years of experience in process electrification for industrial projects in the energy, process, nuclear, or a similar industry.",
+          "Experience with medium-voltage and/or low-voltage power distribution systems.",
+          "Experience preparing technical specifications and engineering documentation.",
+          "Familiarity with SFS 6000, SFS 6001, and SFS 6002, as well as IEC or EN standards or equivalent electrical codes.",
+          "Experience with electrical engineering design tools such as AutoCAD, EPLAN, or similar."
+        ],
+        "job_responsibilities": [
+          "Define electrical design requirements based on plant design criteria, safety requirements, and applicable electrical and nuclear codes and standards.",
+          "Design electrical power distribution systems for industrial facilities.",
+          "Prepare and review electrical design documentation, including design criteria, single-line diagrams, electrical load lists, typical drawings, and system descriptions.",
+          "Develop technical specifications for project execution.",
+          "Specify and select electrical equipment, including transformers, switchgear, motor control centres (MCCs), drives, batteries, uninterruptible power supply (UPS) systems, and cabling.",
+          "Coordinate electrical interfaces with automation, instrumentation, layout, mechanical, and process engineering teams."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "Electrical Design Engineer, Electrical Engineering, Nuclear Reactors, Industrial Projects, Power Distribution",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/12.png"
+      }
+    ]
   }
 ]
