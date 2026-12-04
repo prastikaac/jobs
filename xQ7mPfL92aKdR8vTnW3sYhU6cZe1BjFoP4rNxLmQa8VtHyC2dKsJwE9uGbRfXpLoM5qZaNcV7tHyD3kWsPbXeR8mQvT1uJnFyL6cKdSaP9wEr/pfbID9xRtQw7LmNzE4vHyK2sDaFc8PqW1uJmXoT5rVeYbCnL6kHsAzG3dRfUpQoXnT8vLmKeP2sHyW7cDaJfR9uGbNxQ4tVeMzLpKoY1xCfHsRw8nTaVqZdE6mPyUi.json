@@ -504449,5 +504449,63 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/16.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-03 07:37:50",
+    "jobs": [
+      {
+        "id": "28c5d236",
+        "job_id": "production-manager-vantaa-ja-1-muu-28c5d236",
+        "processed": true,
+        "title": "Production Manager",
+        "company": "Etra Oy",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Vantaa ja 1 muu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/etra-tuotantojohtaja-sdsuu-20777365",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/etra-tuotantojohtaja-sdsuu-20777365",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/production-manager-vantaa-ja-1-muu-28c5d236",
+        "date_posted": "2026-12-02",
+        "date_expires": "2027-01-01",
+        "scraped_at": "2026-12-03 07:37:50",
+        "open_positions": 1,
+        "salary_range": "salary expectations via the Apply for a job but",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Etra Oy as a Production Manager and grow your career in Vantaa ja 1 muu. Check the job details and apply now.",
+        "description": "We are seeking a Production Manager to lead and develop Etra Oy's production organization in Vantaa and other locations, supporting the growth and success of our entire business. As a key figure, you will be responsible for personnel, operations, development, and financial results, driving modern, efficient, and competitive production. You will lead development projects and investments, leveraging new technology, automation, and digitalization. With strong experience in managing people and production, a good business understanding, and a track record of successful organizational development, you will ensure production profitability, productivity, quality, occupational safety, and operational reliability.",
+        "what_we_expect": [
+          "Strong experience in managing people and production.",
+          "Good business understanding.",
+          "Evidence of successful organizational development.",
+          "People-oriented, goal-oriented and determined leadership.",
+          "Ability to inspire people, take responsibility, make decisions and consistently take things to the finish line.",
+          "Education suitable for the position, such as an engineering or master's degree."
+        ],
+        "job_responsibilities": [
+          "Develop production in a modern, efficient and competitive direction.",
+          "Support the growth and success of Etra's entire business.",
+          "Lead development projects and investments.",
+          "Take advantage of opportunities offered by new technology, automation and digitalization.",
+          "Ensure production profitability, productivity, quality, occupational safety and operational reliability."
+        ],
+        "what_we_offer": [
+          "Responsible and impressive management position.",
+          "Competent organization."
+        ],
+        "search_keywords": "production manager manufacturing management leadership development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/14.png"
+      }
+    ]
   }
 ]
