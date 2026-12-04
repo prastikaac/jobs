@@ -501789,5 +501789,1358 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/4.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:27:47",
+    "jobs": [
+      {
+        "id": "cb8c8b5c",
+        "job_id": "beginner-electrician-espoo-cb8c8b5c",
+        "processed": true,
+        "title": "Beginner Electrician",
+        "company": "Visio Sähkö Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Järvenpää",
+          "Kauniainen",
+          "Kerava",
+          "Kirkkonummi",
+          "Pornainen",
+          "Tuusula",
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://visiohr.likeit.fi/apply/76438551",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6890b7da-202a-4551-97ca-5bef548bddd7/en",
+        "job_employer_email": "perttu.ikonen@visiohr.fi",
+        "job_employer_name": "Perttu Ikonen",
+        "job_employer_phone_no": "+358505771042",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/beginner-electrician-espoo-cb8c8b5c",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-12-04 02:27:47",
+        "open_positions": 1,
+        "salary_range": "salary determined according to your skills",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Visio Sähkö Oy is looking for a Beginner Electrician in Espoo. Don't miss this opportunity — apply today.",
+        "description": "Visio Sähkö Oy is seeking a beginner electrician in the Helsinki area to develop into a professional in the field. Responsibilities include cabling and routing, installation of sockets, switches, and lighting. Requirements are a bachelor's degree in electricity and automation, experience in electrician work, a Class B driver's license, and fluent Finnish language skills. Valid professional cards are necessary, and obtaining them must be arranged before starting work. The position is full-time and permanent, offering a competitive hourly wage based on Finnish collective agreements. Benefits include orientation to work, suitable work equipment, round-the-clock support, and opportunities for skill development. Apply via the attached link and include a CV to increase your chances of selection.",
+        "what_we_expect": [
+          "Bachelor's degree in electricity and automation.",
+          "Experience in electrician work - e.g. Internship.",
+          "Desire to learn and develop in the field.",
+          "Class B driver's license.",
+          "Fluent Finnish language skills.",
+          "Valid professional cards (work safety card and electrical work safety card) - if you don't have one, then the matter must be taken care of before starting work."
+        ],
+        "job_responsibilities": [
+          "Cabling and routing: Cable routing, protective piping and installation of cable shelves according to the drawings.",
+          "Installation of basic furniture: Installation of sockets, switches and lighting."
+        ],
+        "what_we_offer": [
+          "Orientation to work.",
+          "Work equipment suitable for each job.",
+          "Round-the-clock support in work matters.",
+          "The opportunity to develop your skills and advance to more demanding positions."
+        ],
+        "search_keywords": "beginner electrician, electrician, installation, maintenance, Helsinki",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/29.png"
+      },
+      {
+        "id": "dc6768a9",
+        "job_id": "senior-full-stack-developer-helsinki-dc6768a9",
+        "processed": true,
+        "title": "Senior Full-Stack Developer",
+        "company": "K-ryhmä",
+        "job_category": "information-technology",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://emp.jobylon.com/applications/jobs/401059/create/?utm_source=molfi&utm_medium=promotionserializer",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/73569cc4-b396-4eec-89c1-ca5a588cdddc/en",
+        "job_employer_email": "juha.hakala@kesko.fi",
+        "job_employer_name": "Juha Hakala",
+        "job_employer_phone_no": "+358407648252",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/information-technology/senior-full-stack-developer-helsinki-dc6768a9",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-04 02:27:47",
+        "open_positions": 1,
+        "salary_range": "salary expectations no later than 18",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Senior Full-Stack Developer role at K-ryhmä. Join the team and build your career in Helsinki.",
+        "description": "K-ryhmä is seeking a Senior Full-Stack Developer to join our team in Helsinki and contribute to the development of new digital growth services for Kesko. As a Senior Developer, you will build a new digital service that transforms the way K-grocery stores and suppliers plan and implement joint commercial activities. You will design and implement solutions, take technical ownership of API interfaces, data models, and integrations, and help the team create a secure, reliable, and easy-to-develop service. This role offers the opportunity to influence the technical direction and development methods of the product, work in a small and experienced team, and see the impact of your work on a large scale. Requirements include strong experience in modern full-stack development, especially Node.",
+        "what_we_expect": [
+          "Strong experience in modern full-stack development, especially Node.js and TypeScript-based backend services, API interfaces and relational databases.",
+          "Experience of owning a technical entity.",
+          "Strong integration skills.",
+          "Experience with Azure and infrastructure automation (e.g. Terraform).",
+          "Ability to make reasoned choices, challenge solutions constructively and help other developers succeed.",
+          "Smooth working in Finnish and English."
+        ],
+        "job_responsibilities": [
+          "Build the service end-to-end and influence its technical solutions at a stage where many significant choices are still ahead.",
+          "Design solutions and build them yourself.",
+          "Take technical ownership of API interfaces, data models and integrations.",
+          "Help the team to build a service that is secure, reliable and easy to develop."
+        ],
+        "what_we_offer": [
+          "The opportunity to build a new digital business on Kesko's scale and see the impact of your work in practice.",
+          "A genuine opportunity to influence the product's technical direction, architecture and development methods.",
+          "A small and experienced development team, where you work closely with Kesko's own developers and those of our partners.",
+          "An opportunity to strengthen Kesko's own technical know-how and way of building software.",
+          "Hybrid work, modern workspaces at K-Kampus in Kalasatama."
+        ],
+        "search_keywords": "senior full-stack developer backend development integration azure development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/14.png"
+      },
+      {
+        "id": "66b216a9",
+        "job_id": "cleaners-espoo-66b216a9",
+        "processed": true,
+        "title": "Cleaners",
+        "company": "YES Your Excellent Staff Oy",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Kirkkonummi",
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ats.talentadore.com/apply/siivoojia-paakaupunkiseutu/DGyVBx",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f2e141b3-93f5-4df9-bfc0-a02f975f66fe/en",
+        "job_employer_email": "leila@yeshr.fi",
+        "job_employer_name": "Leila Legliti",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/cleaners-espoo-66b216a9",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-05",
+        "scraped_at": "2026-12-04 02:27:47",
+        "open_positions": 1,
+        "salary_range": "- Palkan 12,59–15,92 €/h tehtävän ja osaamisesi mukaan",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English",
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Cleaners role at YES Your Excellent Staff Oy. Join the team and build your career in Espoo.",
+        "description": "Cleaners at YES Your Excellent Staff Oy are needed for versatile tasks in the capital region, including offices, stairwells, hotels, schools, shopping centers, and construction sites. Previous experience in cleaning work is advantageous, and excellent Finnish language skills are required. You should be reliable, work carefully, and be able to work independently. Customer service mentality and flexibility are beneficial. Various employment options, including full-time, part-time, and gig work, are available. Salary is according to the collective agreement of the real estate service industry, ranging from 12.59 to 15.92 €/h. Apply by sharing your previous work experience and preferences for working hours and locations. Start your new career today with YES Your Excellent Staff Oy.",
+        "what_we_expect": [
+          "Previous experience in cleaning work.",
+          "Excellent Finnish language skills.",
+          "You work carefully and on your own initiative.",
+          "You are reliable and can also work independently.",
+          "Customer service mentality and flexibility.",
+          "Previous experience in maintenance, office, hotel, stair, building or final cleaning."
+        ],
+        "job_responsibilities": [
+          "Varied tasks in the cleaning industry in various locations."
+        ],
+        "what_we_offer": [
+          "Varied tasks in the cleaning industry in various locations.",
+          "The opportunity to utilize your previous skills or gain more experience.",
+          "Various employment options depending on your life situation.",
+          "Possibility of full-time, part-time or gig work.",
+          "Job sites in different parts of the capital region.",
+          "Salary according to the collective agreement of the real estate service industry."
+        ],
+        "search_keywords": "cleaners cleaning industry capital region Helsinki Espoo Vantaa",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/30.png"
+      },
+      {
+        "id": "d10ea1fb",
+        "job_id": "solution-expert-vantaa-d10ea1fb",
+        "processed": true,
+        "title": "Solution Expert",
+        "company": "aTalent Recruiting Oy, Helsinki",
+        "job_category": "accounting-and-finance",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://emp.jobylon.com/applications/jobs/401289/create/",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/5874e5c4-afa9-41cd-baa9-09e758409f19/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/accounting-and-finance/solution-expert-vantaa-d10ea1fb",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-16",
+        "scraped_at": "2026-12-04 02:27:47",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Solution Expert at aTalent Recruiting Oy, Helsinki in Vantaa. Check the requirements and apply today.",
+        "description": "Veho is seeking a Solution Expert to ensure and develop the IT services of an international group. As a Solution Expert, you will process, prioritize, and resolve support requests related to devices, applications, and access rights using the ServiceNow system. You will support users in questions related to the Microsoft 365 environment, workstations, and mobile devices, and manage and renew software licenses, device orders, and telecom services. Your role will also involve ensuring the functionality of conference room or contact center solutions in cooperation with Solution Managers and external partners.",
+        "what_we_expect": [
+          "At least a few years of experience in IT support, workstation services or other similar and versatile IT specialist tasks.",
+          "Knowledge of the Microsoft environment, especially Microsoft 365, Active Directory and Entra ID.",
+          "Experience in using ITSM systems and knowledge of ITIL operating models.",
+          "Understanding of software license management, IT ordering processes and mobile and operator services.",
+          "Strong service spirit, end-user orientation, initiative and adaptability.",
+          "Good knowledge of Finnish and English."
+        ],
+        "job_responsibilities": [
+          "Process, prioritize and resolve support requests related to devices, applications and access rights using the ServiceNow system.",
+          "Support users in questions related to the Microsoft 365 environment, workstations and mobile devices.",
+          "Manage and renew software licenses, device orders and telecom services.",
+          "Ensure the functionality of conference room or contact center solutions in cooperation with Solution Managers and external partners."
+        ],
+        "what_we_offer": [
+          "Veho offers you."
+        ],
+        "search_keywords": "Solution Expert IT Support Microsoft 365 ITIL",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/6.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:27:48",
+    "jobs": [
+      {
+        "id": "d581ebd3",
+        "job_id": "electrician-espoo-d581ebd3",
+        "processed": true,
+        "title": "Electrician",
+        "company": "Visio Sähkö Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Järvenpää",
+          "Kauniainen",
+          "Kerava",
+          "Kirkkonummi",
+          "Pornainen",
+          "Tuusula",
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://visiohr.likeit.fi/apply/76438138",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/20eb2e14-4357-4150-bf20-df9254d491c4/en",
+        "job_employer_email": "perttu.ikonen@visiohr.fi",
+        "job_employer_name": "Perttu Ikonen",
+        "job_employer_phone_no": "+358505771042",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/electrician-espoo-d581ebd3",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-12-04 02:27:48",
+        "open_positions": 1,
+        "salary_range": "salary determined according to your skills",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Electrician role at Visio Sähkö Oy. Join the team and build your career in Espoo.",
+        "description": "We are seeking an experienced electrician for a full-time, permanent position in the Vantaa area. Responsibilities include independent electrical installations and basic wiring according to plans, with support available for more complex tasks. Applicants must have a relevant education, experience in electrical work, valid professional cards, and a good command of Finnish. The role offers a competitive hourly wage, twice-monthly salary payments, comprehensive orientation, suitable work equipment, round-the-clock support, and opportunities for skill development and advancement. Apply via the provided link to Perttu Ikonen at Visio Sähkö Oy.",
+        "what_we_expect": [
+          "Education in the electrical field.",
+          "Experience in electrical work.",
+          "Valid professional cards (work safety card and electrical work safety card).",
+          "Good knowledge of the Finnish language.",
+          "High work ethic."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "TES of the salary determined according to your skills.",
+          "Salary payment twice a month.",
+          "Orientation to work.",
+          "Work equipment suitable for each job.",
+          "Round-the-clock support in work matters.",
+          "The opportunity to develop your skills and advance to more demanding positions."
+        ],
+        "search_keywords": "electrician installation maintenance Vantaa Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/14.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:27:49",
+    "jobs": [
+      {
+        "id": "5a5b6d83",
+        "job_id": "experienced-electrician-forssa-5a5b6d83",
+        "processed": true,
+        "title": "Experienced Electrician",
+        "company": "Henkilöstöpalvelut Duuri-tiimi Oy",
+        "job_category": "technical-services",
+        "jobLocation": [
+          "Forssa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://duuritiimi.likeit.fi/apply/6690913",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/262e8a94-bcbc-4565-94ac-128c21914baa/en",
+        "job_employer_email": "konttori@duuritiimi.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/technical-services/experienced-electrician-forssa-5a5b6d83",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-12-04 02:27:49",
+        "open_positions": 1,
+        "salary_range": "Tässä tehtävässä noudatetaan Sähköistys- ja sähköasennusalan työehtosopimusta. Palkka on 16-20 € / h, riippuen kokemuksestasi.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Henkilöstöpalvelut Duuri-tiimi Oy is looking for a Experienced Electrician in Forssa. Don't miss this opportunity — apply today.",
+        "description": "Experienced electricians are needed for permanent, full-time roles with Henkilöstöpalvelut Duuri-tiimi Oy in Forssa. Responsibilities include installing and maintaining electric car charging stations, solar power systems, home batteries, and smart controls. The salary is 16-20 €/h, depending on experience, and the work may require travel to neighboring regions. Duuri offers Epassi as a benefit to its employees. If you are reliable, professional, and willing to learn, apply now. Interviews will start immediately. For more information or questions, contact Sanna at 044 909 3647 via WhatsApp or text.",
+        "what_we_expect": [
+          "Reliability.",
+          "Professionalism.",
+          "Teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [
+          "Installation and maintenance of electric car charging stations.",
+          "Installation and maintenance of solar power systems.",
+          "Installation and maintenance of home batteries.",
+          "Installation and maintenance of smart controls (e.g. Shelly)."
+        ],
+        "what_we_offer": [
+          "Epassi."
+        ],
+        "search_keywords": "electrician installation maintenance solar systems",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/6.png"
+      },
+      {
+        "id": "ce5db9f9",
+        "job_id": "bim-coordinator-tampere-ce5db9f9",
+        "processed": true,
+        "title": "BIM Coordinator",
+        "company": "Hitachi Energy Finland Oy, Hitachi Energy, Vaasa Virtaviiva",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Tampere",
+          "Vaasa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.hitachienergy.com/careers/open-jobs/details/JID3-230146",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6a78c878-bc93-4c52-9af0-70aaaec7c4ee/en",
+        "job_employer_email": "markus.kotisaari@hitachienergy.com",
+        "job_employer_name": "Markus Kotisaari",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/bim-coordinator-tampere-ce5db9f9",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-20",
+        "scraped_at": "2026-12-04 02:27:49",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Get started in a new job as a BIM Coordinator at Hitachi Energy Finland Oy, Hitachi Energy, Vaasa Virtaviiva in Tampere. Check the requirements and apply today.",
+        "description": "Hitachi Energy Finland Oy, a leading technology company in the energy transition, seeks a BIM Coordinator to join our dynamic team in Vaasa or Tampere, Finland. As a BIM Coordinator, you will manage project Common Data Environment, train the team, prepare federated models, and conduct model coordination meetings. You will also create 3D renderings, animations, and 4D simulations, implement BIM tools, and support budget preparation. With a bachelor's degree in construction or design, experience in Autodesk tools, and fluency in Finnish and English, you will drive innovation in Building Information Modeling within our international project environment. Join us in shaping the future of energy solutions.",
+        "what_we_expect": [
+          "Minimum of a bachelor's degree within a related field in construction or design.",
+          "Good knowledge of BIM cloud platforms specifically BIM360/Autodesk Construction Cloud/Forma.",
+          "3 years of experience from Autodesk tools Revit and Navisworks.",
+          "Knowledge of BIM requirements and standards in Finland.",
+          "Experience in working mid to large-scale projects and working in multiple projects at the same time.",
+          "Fluent verbal and written skills in Finnish. Good verbal and written skills in English. Other Nordic language skills (Swedish and Danish) are considered as an advantage."
+        ],
+        "job_responsibilities": [
+          "Manage project Common Data Environment and train the whole project team to use it.",
+          "Prepare federated models, perform clash detection and conduct model coordination meetings.",
+          "Prepare BIM Execution Plan (BEP) from internal and contract requirements and manage BIM model development.",
+          "Create 3D renderings, animations, 4D simulations and other model based use cases.",
+          "Implement BIM tools for site use in projects.",
+          "Support the preparation and revisions of project budgets and estimates."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "BIM Coordinator BIM Cloud Platforms Autodesk Revit Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
+      },
+      {
+        "id": "750801cf",
+        "job_id": "early-childhood-nanny-rovaniemi-750801cf",
+        "processed": true,
+        "title": "Early Childhood Nanny",
+        "company": "Rovaniemen kaupunki",
+        "job_category": "education",
+        "jobLocation": [
+          "Rovaniemi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/ROI-03-151-26/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f7b51c4-2112-44d4-8ac8-02b950544d50/en",
+        "job_employer_email": "paula.sieppi@rovaniemi.fi",
+        "job_employer_name": "Paula Sieppi",
+        "job_employer_phone_no": "0505970397",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/early-childhood-nanny-rovaniemi-750801cf",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-04 02:27:49",
+        "open_positions": 1,
+        "salary_range": "Palkkaus KVTES:n mukainen (peruspalkka 2575,00 €/kk).",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Rovaniemen kaupunki is looking for a Early Childhood Nanny in Rovaniemi. Don't miss this opportunity — apply today.",
+        "description": "We are seeking a professional early childhood nanny for a temporary position (January 18, 2027 - May 31, 2027) at Häkinvaara daycare center in Rovaniemi, focusing on the care and development of 1-2 year old children. As a nanny, you will plan, implement, and evaluate daily activities in collaboration with other professionals, fostering a positive and encouraging environment. You will work closely with parents and stakeholders to promote the best outcomes for the child, participate in pedagogical planning, and support individual development. We offer the chance to be part of developing early childhood education in Rovaniemi, professional development opportunities, and a supportive work community.",
+        "what_we_expect": [
+          "A sensitive approach to work and a desire to develop our common operating culture.",
+          "Ability to work independently and in cooperation with the educational community.",
+          "Strong commitment to promoting the best of the child and supporting development.",
+          "Good cooperation, interaction and work community skills as well as a flexible approach to work."
+        ],
+        "job_responsibilities": [
+          "Plan, implement and evaluate children's daily activities in cooperation with other professionals.",
+          "Create and maintain a positive and encouraging atmosphere.",
+          "Work closely with parents and other stakeholders to promote the best for the child.",
+          "Actively participate in pedagogical planning and team development activities.",
+          "Support the child's individual development and well-being."
+        ],
+        "what_we_offer": [
+          "The opportunity to be involved in developing exciting early childhood education in Rovaniemi.",
+          "The opportunity to develop professionally and participate in industry training.",
+          "Interesting and challenging tasks.",
+          "A work community that values your skills and supports your professional development.",
+          "Competitive salary and comprehensive employment benefits."
+        ],
+        "search_keywords": "early childhood nanny daycare center education professional development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/18.png"
+      },
+      {
+        "id": "6e2048ec",
+        "job_id": "warehouse-worker-hyvinkää-6e2048ec",
+        "processed": true,
+        "title": "Warehouse Worker",
+        "company": "Wulff Works Keski-Uusimaa Oy",
+        "job_category": "retail-and-wholesale",
+        "jobLocation": [
+          "Hyvinkää"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/66281627",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/5e3541a2-45ae-47c5-b684-e626f525d2ab/en",
+        "job_employer_email": "sami.suominen@wulff.fi",
+        "job_employer_name": "Sami Suominen",
+        "job_employer_phone_no": "0456366363",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/retail-and-wholesale/warehouse-worker-hyvinkää-6e2048ec",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-11",
+        "scraped_at": "2026-12-04 02:27:49",
+        "open_positions": 1,
+        "salary_range": "Salary according to the collective agreement an",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Wulff Works Keski-Uusimaa Oy is hiring a Warehouse Worker in Hyvinkää. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Warehouse workers are needed at a large and modern logistics center for technical wholesale, handling HVAC, electrical, and industrial products for installers and professionals across Finland. Key responsibilities include collecting and verifying orders, receiving and shelving goods, packing and preparing shipments, and operating forklifts and other warehouse machinery. Successful candidates will work carefully, take initiative, adapt to shifts, and have sufficient Finnish or English language skills. Long-term, stable employment is offered in a large logistics center, with a competitive hourly wage based on Finnish collective agreements and shift allowances. Proper orientation and clear practices are provided. Apply through the provided link.",
+        "what_we_expect": [
+          "Work carefully and don't rush, even if the pace gets tighter.",
+          "Start work on your own initiative and play together with the team.",
+          "Adapt to shift work.",
+          "Speak enough Finnish or English to understand the instructions and safety issues."
+        ],
+        "job_responsibilities": [
+          "Collect orders and ensure the right goods go to the right place.",
+          "Receive goods, unload loads and shelve.",
+          "Pack and prepare shipments.",
+          "Drive a forklift and other warehouse machines as needed.",
+          "Keep your own area clean and safe."
+        ],
+        "what_we_offer": [
+          "Long-term work in a large and stable logistics center.",
+          "Salary according to the collective agreement and shift allowances.",
+          "Proper orientation and clear practices."
+        ],
+        "search_keywords": "warehouse worker logistics technical wholesale HVAC electrical industrial products Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/25.png"
+      },
+      {
+        "id": "558c00ba",
+        "job_id": "early-childhood-education-teacher-rovaniemi-558c00ba",
+        "processed": true,
+        "title": "Early Childhood Education Teacher",
+        "company": "Rovaniemen kaupunki",
+        "job_category": "education",
+        "jobLocation": [
+          "Rovaniemi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/ROI-03-150-26/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f38ea782-0071-4147-a478-9c02869fd1c1/en",
+        "job_employer_email": "paula.sieppi@rovaniemi.fi",
+        "job_employer_name": "Paula Sieppi",
+        "job_employer_phone_no": "0505970397",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/early-childhood-education-teacher-rovaniemi-558c00ba",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-04 02:27:49",
+        "open_positions": 1,
+        "salary_range": "OVTES:n mukainen (peruspalkka 3027,26 €/kk). Lisäksi tiimivastaavuus (58,57 €) ja",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Early Childhood Education Teacher at Rovaniemen kaupunki in Rovaniemi. Check the requirements and apply today.",
+        "description": "We are seeking a temporary Early Childhood Education Teacher for the Häkinvaara daycare center in Rovaniemi, focusing on the 1-2-year-old group. This role involves promoting children's growth, development, and learning in collaboration with your team and guardians, as well as developing pedagogical activities in line with the Early Childhood Education Act and Plan. You will work in a committed community of professionals dedicated to the development of early childhood education. The opportunity to be involved in exciting early childhood education, develop professionally, and participate in industry training is offered. We value a sensitive approach, strong pedagogical skills, and the ability to work independently and cooperatively.",
+        "what_we_expect": [
+          "A sensitive approach to work and a desire to develop our common operating culture.",
+          "Ability to work independently and in cooperation with the educational community.",
+          "Strong pedagogical skills.",
+          "Good cooperation, interaction and work community skills as well as a flexible approach to work."
+        ],
+        "job_responsibilities": [
+          "Promote children's growth, development and learning in cooperation with your own team and guardians.",
+          "Raise and teach children and promote their well-being.",
+          "Develop pedagogical activities in accordance with the principles of the Early Childhood Education Act and Plan."
+        ],
+        "what_we_offer": [
+          "The opportunity to be involved in developing exciting early childhood education in Rovaniemi.",
+          "The opportunity to develop professionally and participate in industry training.",
+          "Interesting and challenging tasks.",
+          "A work community that values your skills and supports your professional development."
+        ],
+        "search_keywords": "early childhood education teacher daycare center Rovaniemi professional development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/26.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:27:54",
+    "jobs": [
+      {
+        "id": "14b4a3a9",
+        "job_id": "beginner-electrician-espoo-14b4a3a9",
+        "processed": true,
+        "title": "Beginner Electrician",
+        "company": "Visio Sähkö Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Järvenpää",
+          "Kauniainen",
+          "Kerava",
+          "Kirkkonummi",
+          "Pornainen",
+          "Tuusula",
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://visiohr.likeit.fi/apply/76437968",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/86fefb57-6ae7-40be-9fb8-9187068635a7/en",
+        "job_employer_email": "perttu.ikonen@visiohr.fi",
+        "job_employer_name": "Perttu Ikonen",
+        "job_employer_phone_no": "+358505771042",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/beginner-electrician-espoo-14b4a3a9",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-26",
+        "scraped_at": "2026-12-04 02:27:54",
+        "open_positions": 1,
+        "salary_range": "salary determined according to your skills",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Beginner Electrician at Visio Sähkö Oy in Espoo. Check the requirements and apply today.",
+        "description": "We are seeking a beginner electrician in Vantaa to join Visio Sähkö Oy and develop into a professional in the field. Responsibilities include cabling and routing, installation of sockets, switches, and lighting. Requirements are a bachelor's degree in electricity and automation, experience in electrician work, a Class B driver's license, and fluent Finnish language skills. Valid professional cards are necessary, and obtaining them is a condition of employment. As a member of our team, you will receive orientation, work equipment, round-the-clock support, and opportunities for skill development. Apply now via the attached link to start your journey with us.",
+        "what_we_expect": [
+          "Bachelor's degree in electricity and automation.",
+          "Experience in electrician work - e.g. Internship.",
+          "Desire to learn and develop in the field.",
+          "Class B driver's license.",
+          "Fluent Finnish language skills.",
+          "Valid professional cards (work safety card and electrical work safety card) - if you don't have one, then the matter must be taken care of before starting work."
+        ],
+        "job_responsibilities": [
+          "Cabling and routing: Cable routing, protective piping and installation of cable shelves according to the drawings.",
+          "Installation of basic furniture: Installation of sockets, switches and lighting."
+        ],
+        "what_we_offer": [
+          "Orientation to work.",
+          "Work equipment suitable for each job.",
+          "Round-the-clock support in work matters.",
+          "The opportunity to develop your skills and advance to more demanding positions."
+        ],
+        "search_keywords": "beginner electrician, Vantaa, installation, maintenance, electrician",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/11.png"
+      },
+      {
+        "id": "c29f3a60",
+        "job_id": "diamond-drill-operator-tampere-c29f3a60",
+        "processed": true,
+        "title": "Diamond Drill Operator",
+        "company": "Wulff Works Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/45220220",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3c7d0053-d74e-441b-a12a-e18fd609394b/en",
+        "job_employer_email": "juha.leimu@wulff.fi",
+        "job_employer_name": "Juha Leimu",
+        "job_employer_phone_no": "0400411665",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/diamond-drill-operator-tampere-c29f3a60",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-10",
+        "scraped_at": "2026-12-04 02:27:54",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä rakennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 15,55-19,93 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Diamond Drill Operator at Wulff Works Oy in Tampere. Check the requirements and apply today.",
+        "description": "Wulff Works Oy is seeking a Diamond Drill Operator for versatile construction and renovation projects in Tampere. This full-time, permanent position offers the opportunity for long-term employment and professional development. Key responsibilities include drilling and sawing concrete, stone, and brick, with tasks ranging from small installation holes to larger openings. Previous experience in diamond drilling or similar tasks is required, along with a careful and self-initiated approach to work, good physical condition, and the ability to work independently and move between job sites. A B driver's license is necessary. The salary is determined according to the TES of the construction industry, with a range of €15.55-19.93/h based on the employee's skills.",
+        "what_we_expect": [
+          "Previous experience in diamond drilling or similar tasks in the construction industry.",
+          "A careful and self-initiated approach to work.",
+          "The ability to work independently.",
+          "Good physical condition.",
+          "The readiness to move between different job sites.",
+          "A B driver's license."
+        ],
+        "job_responsibilities": [
+          "Drilling and sawing concrete, stone and brick."
+        ],
+        "what_we_offer": [
+          "The opportunity for a long-term employment relationship.",
+          "Varied tasks.",
+          "The opportunity to develop professional skills in the field.",
+          "A competent and nice team to support you."
+        ],
+        "search_keywords": "diamond drill operator construction drilling sawing",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
+      },
+      {
+        "id": "00e6ceab",
+        "job_id": "early-childhood-education-teacher-askola-00e6ceab",
+        "processed": true,
+        "title": "Early Childhood Education Teacher",
+        "company": "Askolan kunta",
+        "job_category": "education",
+        "jobLocation": [
+          "Askola"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/755865/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/d1751785-a700-4880-8a3b-93ffa0deeb92/en",
+        "job_employer_email": "eija.luhanko@askola.fi",
+        "job_employer_name": "Eija Luhanko",
+        "job_employer_phone_no": "0407760937",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/early-childhood-education-teacher-askola-00e6ceab",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-17",
+        "scraped_at": "2026-12-04 02:27:54",
+        "open_positions": 1,
+        "salary_range": "Palkkaus ja muut palvelussuhteen ehdot määräytyvät kunta-alan opetushenkilöstön virka- ja työehtosopimuksen (OVTES) mukaan. Työaika on 38,25 h/vk. Hinnoittelutunnuksen mukainen tehtäväkohtainen palkka 1.10.2026 alkaen on 3 109,33 €/kk. Tehtävän täytössä noudatetaan kuuden (6) kuukauden koeaikaa.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Askolan kunta as a Early Childhood Education Teacher in Askola. Learn more about the role and apply now.",
+        "description": "The municipality of Askola is looking for an early childhood education teacher for Sateenkaari kindergarten (https://www.google.com/goto?url=CAESiwEBxCJF17nJXBADS1_hxM6J6f2NAV9jMJ-O5MkVTcwB6zSSIKZzLgH4KsgPtVHVV5rZg8JJZVzc 9shjn-ZCRgMrYFbyZ46iJR31KsW-n3bLevioeTwvor7oOmiBpue-nUeq-LejK1eOTyyCccwaCXVAvNmUCeAc7B0JiFtK7ICN4QQNLSQ8U9alhHRq) for an employment relationship valid until 11 January 2027 or according to the agreement. Do you have the desire and enthusiasm to develop your own work and yourself as a professional in the field of education? If you answered yes, come to our colleague Askola to support and implement early childhood education and pre-school education that enables children's participation. The work of an early childhood education teacher in Askola is versatile and inspiring.",
+        "what_we_expect": [
+          "Qualification of an early childhood education teacher according to § 26 of the Early Childhood Education Act (540/2018).",
+          "Excellent cooperation, interaction and team skills.",
+          "Positive attitude and a solution-oriented approach to work.",
+          "Flexibility, adaptability to work and the work community.",
+          "Commendable oral and written Finnish language skills."
+        ],
+        "job_responsibilities": [
+          "Responsible for the construction of the operating culture and learning environment of the children's group.",
+          "Planning, implementing and evaluating pedagogically focused care, education and teaching.",
+          "Cooperation with children, guardians and staff."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "early childhood education teacher municipality askola kindergarten education",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/4.png"
+      },
+      {
+        "id": "2935510e",
+        "job_id": "electrician-tampere-2935510e",
+        "processed": true,
+        "title": "Electrician",
+        "company": "Wulff Works Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/59336362",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/2e9cc59f-83b6-4ee6-934d-f382d3c087ee/en",
+        "job_employer_email": "juha.leimu@wulff.fi",
+        "job_employer_name": "Juha Leimu",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/electrician-tampere-2935510e",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-10",
+        "scraped_at": "2026-12-04 02:27:54",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä sähköistys- ja sähköasennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 15,90-21,91 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Wulff Works Oy as a Electrician and grow your career in Tampere. Check the job details and apply now.",
+        "description": "Electricians are sought for various new construction and renovation sites in the Pirkanmaa area. Responsibilities include installing and connecting sockets, lights, switches, and electrical centers, as well as handling various cabling and repairing electrical faults. Candidates should have electrical training, practical experience, be independent and careful, able to interpret electrical drawings, and possess good physical condition. Fluent Finnish is required, along with the ability to work in different environments. The salary is determined based on the TES of the electrification and electrical installation industry, ranging from €15.90-21.91/h. High-quality work clothes and necessary protective equipment are provided. Apply through the job application link on the Wulff Works website.",
+        "what_we_expect": [
+          "Have electrical training.",
+          "Have practical experience in electrical installations.",
+          "Be independent and careful.",
+          "Be able to interpret electrical drawings.",
+          "Have good physical condition.",
+          "Be ready to work in different work environments."
+        ],
+        "job_responsibilities": [
+          "Install and connect sockets, lights, switches and electrical centers.",
+          "Handle various cabling.",
+          "Locate and repair electrical faults."
+        ],
+        "what_we_offer": [
+          "Opportunity to increase skills in various tasks in the electrical industry.",
+          "Use high-quality work clothes and necessary protective equipment."
+        ],
+        "search_keywords": "electrician installation maintenance Pirkanmaa",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/15.png"
+      },
+      {
+        "id": "48d9a2d0",
+        "job_id": "morning-delivery-driver-kalajoki-48d9a2d0",
+        "processed": true,
+        "title": "Morning Delivery Driver",
+        "company": "Hilla Media Oy",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Kalajoki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://hillagroup.rekrytointi.com/paikat/index.php?o=A_A&jid=229&jbid=15",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9ac8943c-8b8d-47b8-b344-611bed31cfd7/en",
+        "job_employer_email": "harri.lahti@hillagroup.fi",
+        "job_employer_name": "Harri Lahti",
+        "job_employer_phone_no": "050 511 1066",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/morning-delivery-driver-kalajoki-48d9a2d0",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-13",
+        "scraped_at": "2026-12-04 02:27:54",
+        "open_positions": 1,
+        "salary_range": "Salary for the position is determined in accord",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Join Hilla Media Oy as a Morning Delivery Driver and grow your career in Kalajoki. Check the job details and apply now.",
+        "description": "Hilla Media Oy is seeking an enthusiastic and hardworking morning delivery driver for Kalajoki to deliver freshly baked magazines and other publications. The role involves working flexible hours from 3:00 AM, with a competitive hourly wage based on Finnish collective agreements. Comprehensive training is provided, and you'll have the opportunity for additional earnings and mobile work without prior experience. The position is permanent and includes a tax-free mileage allowance. Apply by 13 December 2026 through our recruitment system. Contact Harri Lahti for more information.",
+        "what_we_expect": [
+          "Enthusiastic and hardworking.",
+          "Able to adapt to night work."
+        ],
+        "job_responsibilities": [
+          "Deliver a freshly baked magazine to the customer."
+        ],
+        "what_we_offer": [
+          "Interesting work.",
+          "Comprehensive training.",
+          "Additional earnings for hourly work.",
+          "Mobile work without previous work experience.",
+          "Opportunity to do distribution with an entrepreneur contract."
+        ],
+        "search_keywords": "delivery driver magazine night work training",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/3.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:27:55",
+    "jobs": [
+      {
+        "id": "ae51bc23",
+        "job_id": "construction-worker-tampere-ae51bc23",
+        "processed": true,
+        "title": "Construction Worker",
+        "company": "Wulff Works Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/63637761",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/44b70967-3872-484e-917a-f4c573cd3870/en",
+        "job_employer_email": "juha.leimu@wulff.fi",
+        "job_employer_name": "Juha Leimu",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-worker-tampere-ae51bc23",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-10",
+        "scraped_at": "2026-12-04 02:27:55",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä rakennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 14,19-17,12 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Wulff Works Oy as a Construction Worker and grow your career in Tampere. Check the job details and apply now.",
+        "description": "Wulff Works Oy is seeking a construction worker for diverse tasks at various construction sites in Tampere. Responsibilities include construction and demolition work, and occasional customer service. We value independent working style and teamwork skills. Requirements include industry training, ability to read construction drawings, good physical condition, customer service mentality, and a valid occupational safety card. Opportunities for skill development and long-term employment are available. Salary is determined by the employee's skills within the TES range of €14.19-17.12/h. Apply now for a chance to join our team and enjoy a varied and interesting work environment.",
+        "what_we_expect": [
+          "Industry training.",
+          "Ability to read construction drawings.",
+          "Good physical condition.",
+          "Customer service mentality.",
+          "Good interaction skills.",
+          "Valid occupational safety card."
+        ],
+        "job_responsibilities": [
+          "Construction and demolition work.",
+          "Customer service."
+        ],
+        "what_we_offer": [
+          "Opportunity to develop in the field and increase your skills.",
+          "Varied work environment and interesting destinations.",
+          "Possibility of a long-term employment relationship."
+        ],
+        "search_keywords": "construction worker demolition customer service training",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/23.png"
+      },
+      {
+        "id": "b9976454",
+        "job_id": "building-cleaner-tampere-b9976454",
+        "processed": true,
+        "title": "Building Cleaner",
+        "company": "Wulff Works Oy",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/63786678",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/06992622-12d2-4c89-94ce-431d294304e9/en",
+        "job_employer_email": "juha.leimu@wulff.fi",
+        "job_employer_name": "Juha Leimu",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/building-cleaner-tampere-b9976454",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-10",
+        "scraped_at": "2026-12-04 02:27:55",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä rakennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 12,59-17,12 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Wulff Works Oy is hiring a Building Cleaner in Tampere. Explore the job responsibilities, benefits, and apply today.",
+        "description": "We are seeking hardworking and energetic building cleaners for our team in the Pirkanmaa area. Responsibilities include cleaning and sanitation of construction sites, removal of dust and waste, and cleaning floors, walls, and other surfaces. Previous experience in cleaning work, especially on construction sites, is beneficial. We value candidates who can work both independently and as part of a team, possess good physical condition and endurance, and have a careful and precise working style. A valid occupational safety card is advantageous. You will have the opportunity to develop professionally, work in changing environments, and enjoy interesting destinations. The salary is determined according to the TES of the construction industry, ranging from €12.59-17.",
+        "what_we_expect": [
+          "Previous experience in cleaning work, especially on construction sites.",
+          "Ability to work both independently and as part of a team.",
+          "Good physical condition and endurance.",
+          "Careful and precise working style.",
+          "A valid occupational safety card."
+        ],
+        "job_responsibilities": [
+          "Cleaning and sanitation of construction sites.",
+          "Removal of dust and waste from construction sites.",
+          "Cleaning floors, walls and other surfaces.",
+          "Assisting in other tasks at the construction site."
+        ],
+        "what_we_offer": [
+          "The opportunity to develop as a professional in the field.",
+          "Changing work environments and interesting destinations.",
+          "The possibility of a long-term employment relationship."
+        ],
+        "search_keywords": "cleaner construction site cleaning work",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
+      },
+      {
+        "id": "2a38a862",
+        "job_id": "construction-assistant-nokia-2a38a862",
+        "processed": true,
+        "title": "Construction Assistant",
+        "company": "Wulff Works Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Nokia",
+          "Pirkkala",
+          "Tampere",
+          "Ylöjärvi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/34214249",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8f32a0b2-233d-4ab2-9469-a59ff71e989a/en",
+        "job_employer_email": "juha.leimu@wulff.fi",
+        "job_employer_name": "Juha Leimu",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-assistant-nokia-2a38a862",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-10",
+        "scraped_at": "2026-12-04 02:27:55",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä rakennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 12,59-14,19 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Construction Assistant at Wulff Works Oy. Great opportunity in Nokia — apply now.",
+        "description": "We are seeking a dynamic construction assistant to join our team in Nokia, Pirkkala, Tampere, or Ylöjärvi. Your responsibilities will include moving and storing construction materials, maintaining tools and machines, performing simple construction and demolition work, and cleaning the construction site. We value candidates with previous experience, good physical condition, excellent social skills, and initiative. A B driver's license is preferred, and an occupational safety card is advantageous. At Wulff Works, you will receive necessary work equipment and the opportunity to develop into a professional in the construction industry. Enjoy varied and versatile tasks in a supportive work environment. Apply now through our AI assistant or by clicking the search button. Juha Leimu at juha.",
+        "what_we_expect": [
+          "Previous experience in similar tasks.",
+          "Good physical condition.",
+          "Good social skills and initiative.",
+          "B driver's license (your own car is a plus).",
+          "An occupational safety card is considered an advantage."
+        ],
+        "job_responsibilities": [
+          "Moving and storing construction materials.",
+          "Maintaining tools and machines.",
+          "Simple construction and demolition work.",
+          "Cleaning the construction site."
+        ],
+        "what_we_offer": [
+          "Necessary work equipment.",
+          "The opportunity to develop into a professional in the construction industry.",
+          "Varied and versatile tasks.",
+          "A good work atmosphere and the support of a competent team."
+        ],
+        "search_keywords": "construction assistant materials maintenance demolition cleaning",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/25.png"
+      },
+      {
+        "id": "a08c5521",
+        "job_id": "logistics-worker-vantaa-a08c5521",
+        "processed": true,
+        "title": "Logistics Worker",
+        "company": "WorkPower Palvelut Oy",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.workpower.fi/likeit/likeit_form.php?id=214313346",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ca133d2-c18c-4991-b0c0-fa7479be3102/en",
+        "job_employer_email": "petri.rasanen@workpower.fi",
+        "job_employer_name": "Petri Räsänen",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/logistics-worker-vantaa-a08c5521",
+        "date_posted": "2026-12-03",
+        "date_expires": "2027-01-04",
+        "scraped_at": "2026-12-04 02:27:55",
+        "open_positions": 1,
+        "salary_range": "salary and versatile employee benefits * The op",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Logistics Worker at WorkPower Palvelut Oy in Vantaa. Apply now and take the next step in your career.",
+        "description": "WorkPower Palvelut Oy is seeking reliable logistics workers in Vantaa, offering a permanent, full-time position with a competitive hourly wage based on Finnish collective agreements. Join WorkPower's Logistics Exchange to apply for multiple job opportunities in the capital region with one application. Enjoy flexible work options, high-quality equipment, and safe working conditions. This platform provides access to a wide network of employers, job offers tailored to your skills and preferences, and the chance to influence your career path. Apply by providing a face photo, name, place of residence, vehicle or driver's license details, and a brief work history. For more information, contact HR consultant Petri Räsänen at petri.rasanen@workpower.fi.",
+        "what_we_expect": [
+          "Reliable.",
+          "Willing to learn."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Opportunity to reach a wide network of employers in the logistics industry.",
+          "Job offers that match your skills and wishes.",
+          "Flexible work opportunities.",
+          "High-quality work equipment and safe working conditions.",
+          "Good salary and versatile employee benefits.",
+          "The opportunity to influence your own working time and career path."
+        ],
+        "search_keywords": "warehouse logistics forklift picking sorting package warehouse worker capital region package sorting Uusimaa terminal terminal worker",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/2.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:27:56",
+    "jobs": [
+      {
+        "id": "4451a887",
+        "job_id": "site-manager-espoo-4451a887",
+        "processed": true,
+        "title": "Site Manager",
+        "company": "Academic Work Finland Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Vantaa",
+          "Kauniainen",
+          "Hyvinkää",
+          "Kerava",
+          "Kirkkonummi",
+          "Loviisa",
+          "Mäntsälä",
+          "Nurmijärvi",
+          "Sipoo",
+          "Siuntio",
+          "Tuusula",
+          "Vihti"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.academicwork.fi/avoimet-tyopaikat/p/tyomarkkinatori/TC3OB1",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/07e239f6-afbb-4aaf-a57b-b5624e7f051d/en",
+        "job_employer_email": "info@academicwork.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/site-manager-espoo-4451a887",
+        "date_posted": "2026-12-03",
+        "date_expires": "2027-06-01",
+        "scraped_at": "2026-12-04 02:27:56",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English",
+          "Finnish",
+          "Swedish"
+        ],
+        "meta_description": "Apply now for a Site Manager role at Academic Work Finland Oy. Join the team and build your career in Espoo.",
+        "description": "Site Manager – Delta Solutions (Finland) Oy, Espoo and surrounding areas, you will oversee all on-site activities and daily operations for Delta's data center projects, ensuring projects are completed safely, within budget, and on schedule. You will lead, coordinate, and direct on-site stakeholders, plan and monitor site activities, and enforce quality and Health & Safety regulations. With a Bachelor's degree in electrical or electronic engineering, a Technical Diploma, or practical background in mission-critical facilities, and 2–4 years of hands-on experience in construction or site supervision, you will manage site documentation, track spare parts, and report critical variations to the Project Manager.",
+        "what_we_expect": [
+          "A Bachelor's degree in electrical or electronic engineering, a Technical Diploma, or a strong practical background in mission-critical facilities.",
+          "2–4 years of hands-on experience in construction or site supervision.",
+          "A valid local site safety management certification (allowing full authority to manage site compliance and access).",
+          "Strong leadership, organizational, and practical problem-solving skills with high attention to detail.",
+          "Excellent communication skills in English (both written and verbal).",
+          "Fluency in Finnish and/or Swedish is appreciated."
+        ],
+        "job_responsibilities": [
+          "Lead, coordinate, and direct all on-site stakeholders, acting as the primary link between the Delta Project Manager, subcontractors, and clients.",
+          "Plan, monitor, and report on site activities, resources, and milestones against the project schedule and budget.",
+          "Oversee on-site material handling, installation, and commissioning activities in compliance with project specifications.",
+          "Enforce quality and H&S regulations on site, conduct routine inspections, and maintain compliance and site access.",
+          "Manage and file all technical, H&S, commissioning, and administrative site documentation throughout the project lifecycle.",
+          "Track spare part availability and documentation, and ensure proper handling of defective components for root-cause analysis."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "site manager construction data center project management safety engineering",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:27:57",
+    "jobs": [
+      {
+        "id": "7058c5bf",
+        "job_id": "plumber-tampere-7058c5bf",
+        "processed": true,
+        "title": "Plumber",
+        "company": "Wulff Works Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/59335961",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b7f38d48-0b00-4bc3-8fd2-ebd32b81028b/en",
+        "job_employer_email": "juha.leimu@wulff.fi",
+        "job_employer_name": "Juha Leimu",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/plumber-tampere-7058c5bf",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-10",
+        "scraped_at": "2026-12-04 02:27:57",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä talotekniikan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 15,22-19,97 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Wulff Works Oy is hiring a Plumber in Tampere. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Wulff Works Oy is seeking professional plumbers for various jobs in Tampere. Responsibilities include installation of pipelines, maintenance and repair work, and other tasks as needed. The role requires good technical skills, the ability to work independently, and customer service skills. Fluency in Finnish is essential. You will receive necessary equipment and high-quality work clothes, as well as opportunities for skill development and career advancement in a supportive work environment. Versatile work is offered, and the salary is determined based on your skills and experience within the TES for building technology. Apply through the provided link for easy application.",
+        "what_we_expect": [
+          "Good technical skills.",
+          "Initiative.",
+          "The ability to plan and implement work tasks independently.",
+          "Good collaboration.",
+          "Customer service skills.",
+          "Fluent Finnish language skills."
+        ],
+        "job_responsibilities": [
+          "Installation of pipelines.",
+          "Maintenance and repair work.",
+          "Other tasks that change according to the needs of the site."
+        ],
+        "what_we_offer": [
+          "Versatile work.",
+          "The necessary work equipment.",
+          "High-quality work clothes.",
+          "The opportunity to develop your skills and advance in your career.",
+          "An encouraging work community.",
+          "Smooth cooperation."
+        ],
+        "search_keywords": "plumber installation maintenance repair",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/1.png"
+      },
+      {
+        "id": "ccebc09c",
+        "job_id": "combination-vehicle-driver-oulu-ccebc09c",
+        "processed": true,
+        "title": "Combination Vehicle Driver",
+        "company": "Kuljetusliike Kinnunen Oy, Oulu",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Oulu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://www.kuljetuskinnunen.fi",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/74825fc9-29f9-4011-ab6c-099aac973e67/en",
+        "job_employer_email": "hanna.kinnunen@kuljetuskinnunen.fi",
+        "job_employer_name": "Hanna Kinnunen",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/combination-vehicle-driver-oulu-ccebc09c",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-23",
+        "scraped_at": "2026-12-04 02:27:57",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Kuljetusliike Kinnunen Oy, Oulu is looking for a Combination Vehicle Driver in Oulu. Don't miss this opportunity — apply today.",
+        "description": "We are seeking combination vehicle drivers for a solid, 75-year-old family business based in Oulu, Finland. Our routes cover Finland, Sweden, and Norway, involving both permanent and project-based transports, including HCT, B-link, and semi-trailer combinations, with a focus on sideloaders. The role requires a valid driving and professional qualification, a container ADR driver's license, and more than a year of experience. A Finnish passport is mandatory, and English language skills are advantageous. You should have a proactive attitude and the ability to work independently. Applications are accepted via email.",
+        "what_we_expect": [
+          "Valid driving, professional qualification and driver's licenses.",
+          "Container adr driver's license.",
+          "More than a year of experience.",
+          "A Finnish passport is required for the job.",
+          "English language skills are considered an advantage.",
+          "You take initiative and are able to work independently."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [],
+        "search_keywords": "combination vehicle driver transportation logistics Finland Sweden Norway Oulu",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/28.png"
+      },
+      {
+        "id": "42189c35",
+        "job_id": "regional-manager-espoo-42189c35",
+        "processed": true,
+        "title": "Regional Manager",
+        "company": "Finn-Rent Oy, Autovuokraamo Espoo",
+        "job_category": "management-and-leadership",
+        "jobLocation": [
+          "Espoo",
+          "Vantaa",
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:rekrytointi@finnrent.fi?subject=Application%20for%20the%20Job%20-%20Regional%20Manager&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Regional%20Manager.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/c6223c2f-c776-48c1-bcc5-02761e77617c/en",
+        "job_employer_email": "rekrytointi@finnrent.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/management-and-leadership/regional-manager-espoo-42189c35",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-17",
+        "scraped_at": "2026-12-04 02:27:57",
+        "open_positions": 1,
+        "salary_range": "Salary commensurate with the responsibility of",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Discover a new job opportunity as a Regional Manager at Finn-Rent Oy, Autovuokraamo Espoo in Espoo. Apply now and take the next step in your career.",
+        "description": "Finn-Rent Oy, Autovuokraamo Espoo, seeks a Regional Manager to lead operations in Espoo, Vantaa, and Helsinki. As a practical and determined leader, you will manage and develop personnel, ensure high-quality customer service, and drive operational efficiency. With a determined, consistent management style and strong organizational skills, you will implement joint procedures and make independent decisions. Previous experience in front-line positions is beneficial. This permanent role offers the chance to influence the region's development and implement your leadership skills. Send your application, resume, and salary expectations to rekrytointi@finnrent.fi.",
+        "what_we_expect": [
+          "Previous experience in front-line positions.",
+          "Determined, consistent and fair management style.",
+          "Good interaction and organizational skills.",
+          "Commercial mindset and results orientation.",
+          "Ability to make independent decisions and handle even challenging situations.",
+          "Willingness to move between offices in the capital region."
+        ],
+        "job_responsibilities": [
+          "Management, motivation and development of personnel.",
+          "Management and development of operational activities.",
+          "Effective planning and utilization of personnel resources.",
+          "Development of profitability and operational efficiency.",
+          "Ensuring the quality of customer service.",
+          "Implementation of joint procedures and monitoring of their compliance."
+        ],
+        "what_we_offer": [
+          "A permanent and responsible position in a national Finnish company.",
+          "The opportunity to truly influence the operation of the area and its development.",
+          "An independent role and the opportunity to implement your own leadership skills.",
+          "Comprehensive orientation and company management support."
+        ],
+        "search_keywords": "Regional Manager car rental management leadership development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/11.png"
+      },
+      {
+        "id": "5d63c913",
+        "job_id": "carpenter-tampere-5d63c913",
+        "processed": true,
+        "title": "Carpenter",
+        "company": "Wulff Works Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/63637680",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/79624000-dbf0-4ae5-940f-ab79e6330788/en",
+        "job_employer_email": "juha.leimu@wulff.fi",
+        "job_employer_name": "Juha Leimu",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/carpenter-tampere-5d63c913",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-10",
+        "scraped_at": "2026-12-04 02:27:57",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä rakennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 17,12-19,93 €/h €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Carpenter role at Wulff Works Oy. Join the team and build your career in Tampere.",
+        "description": "Wulff Works Oy is seeking a skilled and experienced carpenter for versatile construction projects in Tampere. As a carpenter, you will work on varied construction sites, including new sites and renovations, alongside experienced colleagues to achieve high-quality results. Responsibilities include constructing foundations, walls, and roofs, repairing and renewing roof structures, installing windows and doors, and performing various carpentry tasks and structure manufacturing. We require experience in carpentry, the ability to read construction drawings, good physical condition, accuracy, initiative, problem-solving skills, teamwork, and a customer-oriented attitude. A valid occupational safety card is a plus.",
+        "what_we_expect": [
+          "Experience as a carpenter and training in the construction industry or similar experience.",
+          "Ability to read construction drawings.",
+          "Good physical condition and readiness to work in varying conditions.",
+          "Accuracy, initiative and problem-solving ability.",
+          "Teamwork skills and a customer-oriented attitude.",
+          "A valid occupational safety card is a plus."
+        ],
+        "job_responsibilities": [
+          "Construction of foundations, walls and roofs.",
+          "Repair and renewal of roof structures.",
+          "Installation of windows and doors.",
+          "Furniture installations and finishing works.",
+          "Different types of carpentry work and manufacturing of structures."
+        ],
+        "what_we_offer": [
+          "The opportunity to develop your skills in versatile and interesting projects.",
+          "The support of a nice and encouraging work community.",
+          "Necessary tools and work clothes."
+        ],
+        "search_keywords": "carpenter construction foundation roof installation",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/7.png"
+      },
+      {
+        "id": "fd1828ec",
+        "job_id": "specialist-in-lung-diseases-oulu-fd1828ec",
+        "processed": true,
+        "title": "Specialist in Lung Diseases",
+        "company": "Pohjois-Pohjanmaan hyvinvointialue",
+        "job_category": "healthcare",
+        "jobLocation": [
+          "Oulu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/754542/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/06c78fc9-9011-48d9-898e-6999968be7aa/en",
+        "job_employer_email": "rekrytointi@pohde.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/healthcare/specialist-in-lung-diseases-oulu-fd1828ec",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-17",
+        "scraped_at": "2026-12-04 02:27:57",
+        "open_positions": 1,
+        "salary_range": "Salary range 6486.60-7239.24 eur/month",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Specialist in Lung Diseases at Pohjois-Pohjanmaan hyvinvointialue in Oulu. Apply now and take the next step in your career.",
+        "description": "Pohjois-Pohjanmaan hyvinvointialue is seeking a Specialist in Lung Diseases to join the multidisciplinary expertise and training center at the Oulu University Hospital's Internal Medicine Center in Oulu. Key responsibilities include clinical patient work, participation in multidisciplinary expert groups, performing procedures such as bronchoscopies and pleural punctures, and training and supervising specialized doctors. The position is full-time and permanent, offering a salary range of 6486.60-7239.24 euros per month, and includes on-call duty. Requirements include clinical experience, interest in severe asthma, multi-professional cooperation, and the ability to coordinate one's area of disease responsibility.",
+        "what_we_expect": [
+          "Clinical experience in patient care.",
+          "Interest in the diagnosis and treatment of severe asthma.",
+          "Development of one's own specialty.",
+          "Multi-professional cooperation.",
+          "Ability to understand and coordinate the entities of one's own area of disease responsibility.",
+          "Good cooperation skills."
+        ],
+        "job_responsibilities": [
+          "Clinical patient work including diagnostics, treatment, and monitoring of outpatients, inpatient departments, and monitoring patients.",
+          "Participation in multidisciplinary expert groups as a pulmonologist.",
+          "Performing procedures such as bronchoscopies and pleural punctures.",
+          "Diagnostics and treatment of sleep-disordered breathing and acute and chronic respiratory failure.",
+          "Training and supervision of specialized doctors.",
+          "Development of training."
+        ],
+        "what_we_offer": [
+          "On-call duty."
+        ],
+        "search_keywords": "specialist lung diseases internal medicine training supervision",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/6.png"
+      }
+    ]
   }
 ]
