@@ -511738,5 +511738,175 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/13.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:39:45",
+    "jobs": [
+      {
+        "id": "25029503",
+        "job_id": "infrastructure-intern-helsinki-ja-2-muuta-25029503",
+        "processed": true,
+        "title": "Infrastructure Intern",
+        "company": "Tieluiska Oy",
+        "job_category": "management-and-leadership",
+        "jobLocation": [
+          "Helsinki ja 2 muuta"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/hyvinkaan-tieluiska-infra-alan-harjoittelupaikka-2027-sdsuu-20697399",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/hyvinkaan-tieluiska-infra-alan-harjoittelupaikka-2027-sdsuu-20697399",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/management-and-leadership/infrastructure-intern-helsinki-ja-2-muuta-25029503",
+        "date_posted": "2026-11-02",
+        "date_expires": "2026-12-02",
+        "scraped_at": "2026-12-04 02:39:45",
+        "open_positions": 1,
+        "salary_range": "salary recommendations based on the number of c",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Tieluiska Oy is looking for a Infrastructure Intern in Helsinki ja 2 muuta. Don't miss this opportunity — apply today.",
+        "description": "Join Tieluiska Oy as an Infrastructure Intern in Helsinki and surrounding areas for the summer of 2027. As a first-, second-, or third-year student, you will gain practical experience in infrastructure projects alongside experienced professionals. Tailored tasks will align with your studies and interests, and the possibility of a thesis awaits. With a positive attitude and the ability to stay calm under pressure, you will be an integral part of our team. Apply now for a unique opportunity to build your career in a 50-year-old, versatile company that values individuality and growth.",
+        "what_we_expect": [
+          "A good attitude.",
+          "The ability to keep a cool head.",
+          "A genuine interest in the field.",
+          "A desire to learn."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Real projects with experienced professionals.",
+          "Tasks tailored according to your studies and skills.",
+          "The possibility of a thesis.",
+          "A long career.",
+          "Compensation is paid for training."
+        ],
+        "search_keywords": "internship infrastructure management skills projects",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/26.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:40:01",
+    "jobs": [
+      {
+        "id": "e5599a5e",
+        "job_id": "process-manager-material-management-riihimäki-e5599a5e",
+        "processed": true,
+        "title": "Process Manager, Material Management",
+        "company": "NG Nordic Finland",
+        "job_category": "management-and-leadership",
+        "jobLocation": [
+          "Riihimäki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/ng-nordic-finland-prosessinhoitaja-materiaalihallinta-riihimaki-sdsuu-20777476",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/ng-nordic-finland-prosessinhoitaja-materiaalihallinta-riihimaki-sdsuu-20777476",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/management-and-leadership/process-manager-material-management-riihimäki-e5599a5e",
+        "date_posted": "2026-12-03",
+        "date_expires": "2027-01-02",
+        "scraped_at": "2026-12-04 02:40:01",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Discover a new job opportunity as a Process Manager, Material Management at NG Nordic Finland in Riihimäki. Apply now and take the next step in your career.",
+        "description": "Process Manager, Material Management at NG Nordic Finland in Riihimäki seeks a skilled professional with at least 3 years of experience in the process industry. Responsibilities include managing waste flows, operating a pre-treatment crusher, filling the barrel track, packaging waste, and emptying containers. The role offers a varied and responsible position within a professional team, contributing to the circular economy and environmental responsibility. Applicants should have Finnish language skills, knowledge of English is advantageous, and experience in chemistry or working with gas cylinders is preferred. Self-initiative, flexibility, and a safe work ethic are essential. Apply by 20/12/2026 through the recruitment system.",
+        "what_we_expect": [
+          "At least 3 years of experience in the process industry.",
+          "Technical training, e.g. Process manager.",
+          "Self-initiative, diligence, responsibility, flexibility and a safe work ethic.",
+          "Willingness and interest to learn new things.",
+          "Ability to work as part of a team.",
+          "An open and cooperative attitude."
+        ],
+        "job_responsibilities": [
+          "Take care of receiving, identifying, sorting and pre-processing waste.",
+          "Manage waste flows on a daily basis using the warehouse accounting system.",
+          "Operate a pre-treatment crusher.",
+          "Take care of filling the barrel track.",
+          "Package waste.",
+          "Empty waste containers."
+        ],
+        "what_we_offer": [
+          "A responsible and varied position as part of a professional team.",
+          "An environment where you influence the implementation of the circular economy and environmental responsibility."
+        ],
+        "search_keywords": "process manager material management waste pre-processing warehouse accounting system",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/18.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 02:40:04",
+    "jobs": [
+      {
+        "id": "cdf425e0",
+        "job_id": "maintenance-manager-jyväskylä-cdf425e0",
+        "processed": true,
+        "title": "Maintenance Manager",
+        "company": "Valio Oy",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Jyväskylä"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/valio-kunnossapitovastaava-jyvaskyla-sdsuu-20780243",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/valio-kunnossapitovastaava-jyvaskyla-sdsuu-20780243",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/maintenance-manager-jyväskylä-cdf425e0",
+        "date_posted": "2026-12-03",
+        "date_expires": "2027-01-02",
+        "scraped_at": "2026-12-04 02:40:04",
+        "open_positions": 1,
+        "salary_range": "Salary: MVL contract salary",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Valio Oy is hiring a Maintenance Manager in Jyväskylä. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Maintenance Manager, Jyväskylä, Valio Oy seeks a skilled professional to manage and coordinate daily maintenance, prioritize work and resources, and act as a training supervisor for maintenance personnel. The role involves ensuring smooth production processes and equipment reliability, developing maintenance operating models, and monitoring the realization of goals and costs. Suitable candidates should have a technical background, experience in industrial maintenance, and a coaching approach. Fluency in Finnish and English is required, along with the ability to organize tasks and promote a cooperative work environment. Join us to contribute to safer and more reliable production in a permanent, full-time position.",
+        "what_we_expect": [
+          "Suitable technical education, for example technician or engineer background.",
+          "Experience in industrial maintenance and understanding of industrial mechanics and electrical engineering.",
+          "Experience in front-line work or a strong willingness to take responsibility for managing people.",
+          "A coaching and practical management approach - you are present in everyday life, listen to the staff, and give feedback.",
+          "The ability to organize and prioritize tasks and to complete agreed matters.",
+          "Initiative, responsibility, and the desire to develop operations."
+        ],
+        "job_responsibilities": [
+          "Manage and coordinate daily maintenance and prioritize work and resources.",
+          "Act as a training supervisor for the maintenance personnel and develop their skills.",
+          "Take care of the conditions for the team's work and remove obstacles to smooth work.",
+          "Ensure the smoothness of production processes and the operational reliability of equipment together with production.",
+          "Develop advance maintenance, maintenance operating models, and the technical performance of machines and equipment.",
+          "Monitor the realization of the goals, activities, and costs of the own area of responsibility."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "maintenance manager industrial production management technical skills",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/21.png"
+      }
+    ]
   }
 ]
