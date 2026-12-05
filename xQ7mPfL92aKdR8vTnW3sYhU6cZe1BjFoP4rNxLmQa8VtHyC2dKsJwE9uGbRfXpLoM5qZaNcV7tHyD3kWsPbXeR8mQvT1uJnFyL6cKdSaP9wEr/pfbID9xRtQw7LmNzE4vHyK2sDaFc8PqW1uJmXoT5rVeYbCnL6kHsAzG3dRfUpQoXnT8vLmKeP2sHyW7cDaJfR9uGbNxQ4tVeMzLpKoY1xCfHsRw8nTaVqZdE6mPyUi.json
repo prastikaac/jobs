@@ -549599,5 +549599,60 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/13.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-04 21:37:05",
+    "jobs": [
+      {
+        "id": "57d5b1e5",
+        "job_id": "home-cleaner-nurmijärvi-57d5b1e5",
+        "processed": true,
+        "title": "Home Cleaner",
+        "company": "Omenasiivous Oy, Espoo",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Nurmijärvi",
+          "Hyvinkää",
+          "Mäntsälä",
+          "Tuusula",
+          "Järvenpää"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:rekry@omenasiivous.fi?subject=Application%20for%20the%20Job%20-%20Home%20Cleaner&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Home%20Cleaner.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7c6a31cb-5218-4f7b-8705-46c2f086f6d1/en",
+        "job_employer_email": "rekry@omenasiivous.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/home-cleaner-nurmijärvi-57d5b1e5",
+        "date_posted": "2026-12-03",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-04 21:37:05",
+        "open_positions": 1,
+        "salary_range": "Salary or freelance opportunity - We clean both",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English",
+          "Finnish"
+        ],
+        "meta_description": "Omenasiivous Oy, Espoo is looking for a Home Cleaner in Nurmijärvi. Don't miss this opportunity — apply today.",
+        "description": "Join Omenasiivous Oy, a dynamic and forward-thinking cleaning company based in Espoo, as a Home Cleaner in Nurmijärvi, Hyvinkää, Mäntsälä, Tuusula, or Järvenpää. As a skilled cleaner with experience in Finland, you will contribute to our growing team, cleaning homes, offices, commercial premises, and construction sites. This part-time, permanent position offers a competitive hourly wage and the opportunity for advancement. We value a great attitude and attention to detail, and a driver's license is a plus. Be part of a modern, digitally advanced company that prioritizes both customer and employee satisfaction. Send your application to rekry@omenasiivous.fi and build a rewarding career with us.",
+        "what_we_expect": [
+          "Cleaning experience is a prerequisite.",
+          "Great attitude.",
+          "Attention to detail."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Advancement opportunities.",
+          "Opportunity to be part of a modern, digitally advanced cleaning company.",
+          "Rewards for good and active employees."
+        ],
+        "search_keywords": "home cleaner cleaning experience attitude detail",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/3.png"
+      }
+    ]
   }
 ]
