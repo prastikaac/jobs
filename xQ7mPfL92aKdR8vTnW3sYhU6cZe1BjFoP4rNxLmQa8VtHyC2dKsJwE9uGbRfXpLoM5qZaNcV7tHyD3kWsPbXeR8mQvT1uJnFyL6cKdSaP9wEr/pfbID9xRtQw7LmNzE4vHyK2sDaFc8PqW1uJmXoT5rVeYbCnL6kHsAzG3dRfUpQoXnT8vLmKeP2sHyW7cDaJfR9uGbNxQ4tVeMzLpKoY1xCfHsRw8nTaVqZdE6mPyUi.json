@@ -528843,5 +528843,60 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/7.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-05 16:15:02",
+    "jobs": [
+      {
+        "id": "a1bd437f",
+        "job_id": "barber-hairdresser-riihimäki-a1bd437f",
+        "processed": true,
+        "title": "Barber-Hairdresser",
+        "company": "Kesfin Oy, Tampere",
+        "job_category": "wellness-and-beauty-care",
+        "jobLocation": [
+          "Riihimäki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.hiustalo.fi/rekrytointi",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/99433ee9-e431-47cc-bd6c-b25890330c2b/en",
+        "job_employer_email": "riihimaki@hiustalo.fi",
+        "job_employer_name": "Prink Karibow",
+        "job_employer_phone_no": "019722100",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/wellness-and-beauty-care/barber-hairdresser-riihimäki-a1bd437f",
+        "date_posted": "2026-12-04",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-12-05 16:15:02",
+        "open_positions": 1,
+        "salary_range": "salary and an encouraging commission model for",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Kesfin Oy, Tampere as a Barber-Hairdresser and grow your career in Riihimäki. Check the job details and apply now.",
+        "description": "Join CM Hiustalo OY in Riihimäki as a Barber-Hairdresser and become part of a growing national chain in the hair industry. With a focus on high-quality customer service and a supportive work environment, we offer a safe monthly salary, an encouraging commission model, working time allowances, and flexible working hours. Cheerful and customer-oriented, with good cooperation and interaction skills, you will thrive in our community. Develop your professional skills with regular training and enjoy the support of your team and supervisor. Apply by filling out the application form at https://www.hiustalo.fi/rekrytointi or send your free-form application to riihimaki@hiustalo.fi.",
+        "what_we_expect": [
+          "Barber-hairdresser degree.",
+          "Cheerful and customer-oriented approach to work.",
+          "Good cooperation and interaction skills.",
+          "Self-motivation and the desire to develop your professional skills.",
+          "Good Finnish language skills, at least level B2."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "A safe monthly salary and an encouraging commission model for service and product sales.",
+          "The opportunity to influence your own earnings with your own activity and expertise.",
+          "Working time allowances and personnel benefits, such as Epassi, tax allowance and annual bonuses.",
+          "Flexible working hours and the possibility to take advantage of flexible working hours.",
+          "I have a ready customer base and a working service concept.",
+          "The support of my own team, supervisor and the entire Hiustalo."
+        ],
+        "search_keywords": "barber hairdresser Riihimäki Hiustalo Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/29.png"
+      }
+    ]
   }
 ]
