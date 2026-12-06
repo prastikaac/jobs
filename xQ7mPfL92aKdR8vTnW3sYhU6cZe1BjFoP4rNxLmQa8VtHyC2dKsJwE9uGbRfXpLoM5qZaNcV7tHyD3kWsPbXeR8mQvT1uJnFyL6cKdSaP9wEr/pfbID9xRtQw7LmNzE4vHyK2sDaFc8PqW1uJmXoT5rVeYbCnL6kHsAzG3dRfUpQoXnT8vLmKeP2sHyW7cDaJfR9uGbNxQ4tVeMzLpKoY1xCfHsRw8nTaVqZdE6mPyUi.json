@@ -528898,5 +528898,66 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/29.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-05 16:19:55",
+    "jobs": [
+      {
+        "id": "8ea81b5f",
+        "job_id": "electrical-foreman-helsinki-8ea81b5f",
+        "processed": true,
+        "title": "Electrical Foreman",
+        "company": "Aro Systems Oy",
+        "job_category": "business-and-administration",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/aro-systems-sahkon-tyonjohtaja-talotekniikkapalvelut-sdsuu-20783488",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/aro-systems-sahkon-tyonjohtaja-talotekniikkapalvelut-sdsuu-20783488",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/business-and-administration/electrical-foreman-helsinki-8ea81b5f",
+        "date_posted": "2026-12-04",
+        "date_expires": "2027-01-03",
+        "scraped_at": "2026-12-05 16:19:55",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Electrical Foreman at Aro Systems Oy. Great opportunity in Helsinki — apply now.",
+        "description": "Aro Systems Oy is seeking an experienced Electrical Foreman to lead a professional installation team in Helsinki, ensuring high-quality, safe, and customer-satisfying services. As a key member of our growing service business, you will manage installers, handle invoicing, and work directly with customers to understand their needs and develop offers. With a can-do attitude and a commitment to continuous improvement, you will contribute to our mission of making homes and work environments more energy efficient and responsible. We offer a challenging and versatile role in a safety-conscious, Aroan atmosphere, where you will receive comprehensive orientation and work with high-quality tools.",
+        "what_we_expect": [
+          "Have electrical training and experience in the field.",
+          "Have a can-do attitude.",
+          "Have the drive to develop our operations together with the rest of the organization.",
+          "Have experience in work management and/or front-line positions.",
+          "Work customer-oriented and with a solution-oriented approach.",
+          "Have good interaction and cooperation skills."
+        ],
+        "job_responsibilities": [
+          "Make sure that our customers' orders are handled in a high-quality, safe and agreed-upon manner.",
+          "Instruct installers and invoicing.",
+          "Manage a professional installation team.",
+          "Work in the customer interface and understand the customer's needs.",
+          "Calculate offers and sales."
+        ],
+        "what_we_offer": [
+          "Work on challenging and versatile tasks.",
+          "Help make homes and work environments even more energy efficient and responsible.",
+          "Work in an Aroan atmosphere that cherishes safety.",
+          "Receive a comprehensive orientation.",
+          "Work with high-quality and safe work tools."
+        ],
+        "search_keywords": "electrical foreman service business maintenance customer satisfaction growth",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      }
+    ]
   }
 ]
