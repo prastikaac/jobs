@@ -529747,5 +529747,61 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/17.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-05 16:28:38",
+    "jobs": [
+      {
+        "id": "5797a4f9",
+        "job_id": "commercial-vehicle-mechanic-forssa-5797a4f9",
+        "processed": true,
+        "title": "Commercial Vehicle Mechanic",
+        "company": "Volvo Finland Ab",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Forssa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/volvo-finland-ab-hyotyajoneuvomekaanikko-forssa-sdsuu-20786889",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/volvo-finland-ab-hyotyajoneuvomekaanikko-forssa-sdsuu-20786889",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/commercial-vehicle-mechanic-forssa-5797a4f9",
+        "date_posted": "2026-12-05",
+        "date_expires": "2027-01-04",
+        "scraped_at": "2026-12-05 16:28:38",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Commercial Vehicle Mechanic role at Volvo Finland Ab. Join the team and build your career in Forssa.",
+        "description": "We are seeking a passionate and skilled Commercial Vehicle Mechanic to join our competent team at the Volvo Truck Center in Forssa. As a key member of our small but dynamic repair shop, you will perform various maintenance and repair tasks on new Volvo and Renault Trucks. With a genuine passion for service and a strong background in commercial vehicles, you will contribute to our mission of innovation and excellence. We offer a permanent employment relationship, comprehensive training, and opportunities for professional development. Join us in shaping the future of the transportation industry while enjoying the support and security of a leading organization. If you are ready to bring your expertise and positive energy to our team, we would love to hear from you.",
+        "what_we_expect": [
+          "Passion for offering the best possible service to customers.",
+          "Versatile expertise in commercial vehicles.",
+          "Basic technical training and previous experience in equipping cars.",
+          "A genuine passion for work and a desire to do better than well.",
+          "Positive energy and a good spirit."
+        ],
+        "job_responsibilities": [
+          "Perform various maintenance and repair work on new Volvo Trucks and Renault Trucks trucks and vans."
+        ],
+        "what_we_offer": [
+          "Permanent employment relationship.",
+          "Support and security of a big organization.",
+          "Opportunities for development and success as an expert.",
+          "Investment in the well-being of employees.",
+          "Financial support for driving a C driver's license."
+        ],
+        "search_keywords": "commercial vehicle mechanic truck repair maintenance",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      }
+    ]
   }
 ]
