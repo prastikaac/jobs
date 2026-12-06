@@ -528732,5 +528732,116 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/19.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-05 16:11:38",
+    "jobs": [
+      {
+        "id": "54bf6fa7",
+        "job_id": "entrepreneur-for-roberts-coffee-lahti-54bf6fa7",
+        "processed": true,
+        "title": "Entrepreneur for Roberts Coffee",
+        "company": "Ketjufi Yrittäjärekrytointipalvelut Oy, Helsinki",
+        "job_category": "management-and-leadership",
+        "jobLocation": [
+          "Lahti"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ketju.fi/ketjut/robertscoffee/",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9cb33107-e8bd-4f28-a13d-597ced79132a/en",
+        "job_employer_email": "info@ketju.fi",
+        "job_employer_name": "Katja Makkonen",
+        "job_employer_phone_no": "+358207307490",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/management-and-leadership/entrepreneur-for-roberts-coffee-lahti-54bf6fa7",
+        "date_posted": "2026-12-04",
+        "date_expires": "2027-01-03",
+        "scraped_at": "2026-12-05 16:11:38",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Entrepreneur for Roberts Coffee role at Ketjufi Yrittäjärekrytointipalvelut Oy, Helsinki. Join the team and build your career in Lahti.",
+        "description": "We are seeking an entrepreneur to join the Roberts Coffee coffee shop chain in Lahti, Finland. As an entrepreneur for Roberts Coffee, you will leverage a well-known brand and a ready-made, continuously developing business concept to establish and run your own café. You will be responsible for day-to-day operations, personnel management, customer service, and ensuring a profitable business. The role combines people management, sales, and practical café work, with support from the chain in areas such as training, marketing, and procurement. Previous experience in the café or restaurant industry is advantageous, but the most important qualities are an entrepreneurial spirit, a desire to learn, and strong motivation.",
+        "what_we_expect": [
+          "Active, service-oriented and goal-oriented business developer.",
+          "Good capabilities for personnel management.",
+          "Sales and financial management.",
+          "Desire to offer customers an excellent coffee shop experience.",
+          "Cooperative.",
+          "Ability and desire to do local networking."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Well-known brand.",
+          "Ready-made and constantly developing coffee shop concept.",
+          "High-quality products.",
+          "Centralized procurement solutions.",
+          "Comprehensive orientation and training.",
+          "Continuous support for business management."
+        ],
+        "search_keywords": "entrepreneurship coffee shop management business development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/10.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-05 16:11:47",
+    "jobs": [
+      {
+        "id": "b67bf076",
+        "job_id": "cafe-entrepreneur-espoo-b67bf076",
+        "processed": true,
+        "title": "Cafe Entrepreneur",
+        "company": "Ketjufi Yrittäjärekrytointipalvelut Oy, Helsinki",
+        "job_category": "retail-and-wholesale",
+        "jobLocation": [
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ketju.fi/ketjut/arnolds-bakery-coffee-shop/",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/c126c289-ef2f-44be-9ff2-2dff5cd1cd62/en",
+        "job_employer_email": "info@ketju.fi",
+        "job_employer_name": "Katja Makkonen",
+        "job_employer_phone_no": "+358207307490",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/retail-and-wholesale/cafe-entrepreneur-espoo-b67bf076",
+        "date_posted": "2026-12-04",
+        "date_expires": "2027-01-03",
+        "scraped_at": "2026-12-05 16:11:47",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Cafe Entrepreneur at Ketjufi Yrittäjärekrytointipalvelut Oy, Helsinki in Espoo.",
+        "description": "Seeking an entrepreneurial spirit to join the Arnolds cafe chain in Espoo, specifically at Ison Omena in Matinkylä. As an Arnolds entrepreneur, you will benefit from access to an office, delicious products, and the support of a well-known brand, including comprehensive training and initial marketing support. Financially capable of investing €100,000-€150,000 with a self-financing portion of 20-30%, you will have the opportunity to create small, joyful moments for customers through treats and excellent service. A genuine interest in the coffee shop industry and possible restaurant experience are advantageous, but the most important qualities are your desire to embody the Arnolds concept and your entrepreneurial spirit.",
+        "what_we_expect": [
+          "Financial ability to invest in entrepreneurship.",
+          "Desire and ability to act according to the concept as part of the Arnolds family.",
+          "Genuine interest in the coffee shop industry.",
+          "Possible experience in the restaurant industry.",
+          "Willingness to create small happy moments in people's day in the form of treats and good service."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Access to an office.",
+          "Delicious products.",
+          "Benefits of a well-known brand and chain.",
+          "Comprehensive support for building success.",
+          "Training for all work tasks.",
+          "Initial training."
+        ],
+        "search_keywords": "entrepreneur cafe retail franchise",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/7.png"
+      }
+    ]
   }
 ]
