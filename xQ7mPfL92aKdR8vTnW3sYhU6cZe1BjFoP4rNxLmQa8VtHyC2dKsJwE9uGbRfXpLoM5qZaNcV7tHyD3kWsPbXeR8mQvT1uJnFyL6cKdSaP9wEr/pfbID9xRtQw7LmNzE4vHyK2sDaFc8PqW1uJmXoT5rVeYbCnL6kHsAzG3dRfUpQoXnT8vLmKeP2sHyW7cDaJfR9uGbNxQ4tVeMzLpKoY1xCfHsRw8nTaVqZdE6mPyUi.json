@@ -525172,5 +525172,63 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/17.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-06 21:20:19",
+    "jobs": [
+      {
+        "id": "951d204c",
+        "job_id": "esg-data-specialist-helsinki-951d204c",
+        "processed": true,
+        "title": "ESG Data Specialist",
+        "company": "Valio",
+        "job_category": "business-and-administration",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/esg-data-specialist-helsinki-svsal-20777570",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/esg-data-specialist-helsinki-svsal-20777570",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/business-and-administration/esg-data-specialist-helsinki-951d204c",
+        "date_posted": "2026-12-05",
+        "date_expires": "2027-01-04",
+        "scraped_at": "2026-12-06 21:20:19",
+        "open_positions": 1,
+        "salary_range": "Salary commensurate with the demands of the tas",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "A new job opportunity is available at Valio as a ESG Data Specialist in Helsinki. Learn more about the role and apply now.",
+        "description": "Valio is seeking an ESG Data Specialist for a permanent, full-time role based in Helsinki. As the main user of SUSTI (IBM Envizi) ESG data management system, you will develop system use and functionalities, manage the collection, calculation, and quality of ESG data, particularly environmental information, consumables, and emissions. You will also maintain and develop ESG data structures, calculation models, and integrations, and create ESG data-related Power BI reports. Working closely with factories and the ESG Reporting Manager, you will compile and develop numerical data, processes, and controls for statutory responsibility reporting.",
+        "what_we_expect": [
+          "Strong interest in ESG data, environmental data and emissions calculation.",
+          "Good knowledge of data and systems, for example integrations, data reserves, databases, Excel, Power BI and calculation models.",
+          "Long-term, logical, analytical and precise approach to work and the ability to visualize wholes.",
+          "A self-initiated and solution-oriented approach and the ability to quickly adopt new systems and methods of operation.",
+          "Ability to understand and prioritize business and user needs and turn them into functional data and system solutions.",
+          "Good collaboration skills and the ability to communicate clearly, train users and support change."
+        ],
+        "job_responsibilities": [
+          "Main user of SUSTI (IBM Envizi) ESG data management system and development of system use and functionalities.",
+          "Development of the collection, calculation, quality and management of ESG data, especially with regard to environmental information, consumables and emissions calculation.",
+          "Maintenance and development of ESG data structures, calculation models and integrations.",
+          "Development of ESG data-related Power BI reports and data utilization.",
+          "Compilation and development of numerical data, processes and controls for statutory responsibility reporting together with the ESG Reporting Manager.",
+          "SUSTI system user support, instructions and training, and identification and prioritization of ESG data and system development needs together with users and other experts."
+        ],
+        "what_we_offer": [
+          "The opportunity to develop solutions that combine responsibility and data management."
+        ],
+        "search_keywords": "ESG data specialist environmental data emissions calculation data management reporting",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/1.png"
+      }
+    ]
   }
 ]
