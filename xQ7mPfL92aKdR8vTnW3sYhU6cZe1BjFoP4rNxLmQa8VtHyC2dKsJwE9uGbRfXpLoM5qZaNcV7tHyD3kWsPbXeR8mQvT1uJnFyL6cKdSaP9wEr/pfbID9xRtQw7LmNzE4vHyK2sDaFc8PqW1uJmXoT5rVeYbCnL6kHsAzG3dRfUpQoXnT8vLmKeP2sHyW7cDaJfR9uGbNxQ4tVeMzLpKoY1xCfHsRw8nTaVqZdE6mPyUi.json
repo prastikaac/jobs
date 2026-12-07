@@ -524942,5 +524942,57 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/19.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-06 21:05:13",
+    "jobs": [
+      {
+        "id": "56f83884",
+        "job_id": "entrepreneur-for-pancho-villa-restaurant-chain-espoo-56f83884",
+        "processed": true,
+        "title": "Entrepreneur for Pancho Villa Restaurant Chain",
+        "company": "Ketjufi Yrittäjärekrytointipalvelut Oy, Helsinki",
+        "job_category": "management-and-leadership",
+        "jobLocation": [
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ketju.fi/ketjut/pancho-villa-franchisingyrittaja/",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a306a6d8-61e2-46be-8916-2e94f6e35dab/en",
+        "job_employer_email": "info@ketju.fi",
+        "job_employer_name": "Katja Makkonen",
+        "job_employer_phone_no": "+358207307490",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/management-and-leadership/entrepreneur-for-pancho-villa-restaurant-chain-espoo-56f83884",
+        "date_posted": "2026-12-04",
+        "date_expires": "2027-01-03",
+        "scraped_at": "2026-12-06 21:05:13",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Entrepreneur for Pancho Villa Restaurant Chain at Ketjufi Yrittäjärekrytointipalvelut Oy, Helsinki.",
+        "description": "We are seeking an entrepreneur for the Pancho Villa restaurant chain in Matinkylä, Espoo, Finland. This role offers access to a tested, fresh Mexican Twist restaurant concept and the support of a well-established chain. Successful candidates must be willing and able to finance the initial investment of €100,000-€150,000, with a self-financing portion of 20-30%. Good knowledge of the Finnish language, a suitable living situation, and an understanding of franchising entrepreneurship are essential. As an entrepreneur, you will be an operative and visible leader, working shifts yourself. For more information or to apply, visit https://ketju.fi/ketjut/pancho-villa-franchisingyrittaja/ or contact Katja Makkonen at rekrytointi@ketju.fi, 020 730 7490.",
+        "what_we_expect": [
+          "Willingness and ability to finance the investment required to start a business.",
+          "Good knowledge of the Finnish language.",
+          "A good health condition that enables restaurant work and does not prevent working with the products to be sold.",
+          "A suitable living situation, i.e. Time and the opportunity to invest fully in the Pancho Villa business.",
+          "Understanding of the ideology and requirements of franchising entrepreneurship."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Access to a ready-made, tested fresh Mexican Twist restaurant concept.",
+          "Support of the chain.",
+          "Opportunities to be an operative and visible leader in the unit and work shifts."
+        ],
+        "search_keywords": "entrepreneurship franchise restaurant management",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
+      }
+    ]
   }
 ]
