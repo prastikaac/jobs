@@ -524994,5 +524994,60 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-06 21:08:18",
+    "jobs": [
+      {
+        "id": "0cca655e",
+        "job_id": "full-time-teacher-in-restaurant-and-catering-industry-vantaa-0cca655e",
+        "processed": true,
+        "title": "Full-Time Teacher in Restaurant and Catering Industry",
+        "company": "Vantaan kaupunki",
+        "job_category": "education",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://vantaa.rekrytointi.com/paikat/index.php?o=A_A&jid=18871&jbid=15",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cd935279-c7e2-4b26-9f80-705477b4356c/en",
+        "job_employer_email": "sirja.rytkonen@vantaa.fi",
+        "job_employer_name": "Sirja Suomela",
+        "job_employer_phone_no": "0406312207",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/full-time-teacher-in-restaurant-and-catering-industry-vantaa-0cca655e",
+        "date_posted": "2026-12-04",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-06 21:08:18",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Part-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Full-Time Teacher in Restaurant and Catering Industry at Vantaan kaupunki in Vantaa. Check the requirements and apply today.",
+        "description": "Full-time teacher needed at Vantaa Vocational College Varia for the restaurant and catering industry, focusing on vocational studies and basic degree programs. Teach and guide both young people and adults, providing practical and theoretical instruction at the educational institution and in the field. Solid professional knowledge of food preparation, theoretical expertise in food hygiene and sustainable development, and the ability to work in digital environments are required. Flexibility and good teamwork skills are essential. Temporary contract from January 1, 2027, to July 31, 2027, with a competitive hourly wage based on Finnish collective agreements. Apply now to join the top teaching team at Vantaa Vocational College Varia!",
+        "what_we_expect": [
+          "Solid professional knowledge of food preparation.",
+          "Theoretical knowledge, e.g. For food hygiene and sustainable development.",
+          "Natural work in digital environments.",
+          "Flexibility as a teacher.",
+          "Good teamwork skills."
+        ],
+        "job_responsibilities": [
+          "Teach and guide both young people and adults.",
+          "Provide practical and theoretical teaching and guidance at the educational institution and at workplaces in the field."
+        ],
+        "what_we_offer": [
+          "Versatile personnel benefits, such as sports, wellness and culture benefits.",
+          "Lunch benefits.",
+          "Commuting benefits for using public transport."
+        ],
+        "search_keywords": "teacher restaurant catering Vantaa vocational college",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/19.png"
+      }
+    ]
   }
 ]
