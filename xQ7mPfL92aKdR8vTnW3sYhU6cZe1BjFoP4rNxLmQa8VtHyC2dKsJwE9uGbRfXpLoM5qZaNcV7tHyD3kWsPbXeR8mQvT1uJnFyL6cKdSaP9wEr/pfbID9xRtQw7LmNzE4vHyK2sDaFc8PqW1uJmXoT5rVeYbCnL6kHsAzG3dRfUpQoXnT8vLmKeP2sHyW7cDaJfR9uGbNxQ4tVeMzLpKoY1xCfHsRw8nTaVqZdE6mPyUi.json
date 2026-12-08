@@ -452882,5 +452882,1307 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/25.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:30:38",
+    "jobs": [
+      {
+        "id": "81d25bcc",
+        "job_id": "fullstack-developer-espoo-81d25bcc",
+        "processed": true,
+        "title": "Fullstack Developer",
+        "company": "Academic Work Finland Oy",
+        "job_category": "information-technology",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Vantaa",
+          "Kauniainen",
+          "Hyvinkää",
+          "Kerava",
+          "Kirkkonummi",
+          "Loviisa",
+          "Mäntsälä",
+          "Nurmijärvi",
+          "Sipoo",
+          "Siuntio",
+          "Tuusula",
+          "Vihti"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.academicwork.fi/avoimet-tyopaikat/p/tyomarkkinatori/SKHOR9",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0e5d9329-32dd-4ea9-9ab2-443eaed3428c/en",
+        "job_employer_email": "krs01@academicwork.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/information-technology/fullstack-developer-espoo-81d25bcc",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-09",
+        "scraped_at": "2026-12-08 01:30:38",
+        "open_positions": 1,
+        "salary_range": "Tehtävän palkkahaitari senioritason kehittäjälle on noin 5 000–5 500 €/kk. Mikäli löydämme kokeneemman tekijän rinnalle myös motivoituneen junioritason kehittäjän, palkka on osaamisesta riippuen vähintään 3 400 €/kk.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English",
+          "Finnish"
+        ],
+        "meta_description": "Academic Work Finland Oy is looking for a Fullstack Developer in Espoo. Don't miss this opportunity — apply today.",
+        "description": "Join Academic Work Finland Oy as a Fullstack Developer in Espoo or Helsinki, contributing to the development of MinduuPro, a patient information system for psychotherapists. You will implement new features, integrate interfaces, enhance user experience, and maintain CI/CD policies. Work in a small, experienced team with a shared understanding of the system, and participate in architecture decisions and development processes. Requirements include strong React (TypeScript) and Python skills, experience with PostgreSQL, Linux, and CI/CD practices, and fluent Finnish. The position offers a social mission, stability, and a flexible hybrid work model. Salary ranges from €3,400 to €5,500/month based on experience.",
+        "what_we_expect": [
+          "Strong knowledge of React (TypeScript) and Python development.",
+          "Experience with relational databases (PostgreSQL).",
+          "Understanding of Linux server environments and command line.",
+          "Experience with software development team practices such as version control, code reviews and CI/CD practices.",
+          "Fluent Finnish language skills for documentation and cooperation with authorities."
+        ],
+        "job_responsibilities": [
+          "Development of new features of the MinduuPro patient information system to meet the needs of psychotherapists.",
+          "Independent implementation of interface integrations (e.g. Kanta services, Maventa and Inexchange).",
+          "Development of the user experience and functionalities of Minduu's psychotherapist search.",
+          "Implementation of code reviews, maintenance of CI/CD policies and production deployments as part of the team.",
+          "Active participation in architecture choices and team sparring and development of development processes."
+        ],
+        "what_we_offer": [
+          "Social mission: Every day you work facilitates the availability of mental health services and supports the daily lives of more than 2,200 healthcare professionals.",
+          "Stability and peace of mind: A company that has grown profitably without capital investors for more than 10 years, where a balanced everyday life and thoughtful actions are valued.",
+          "A flexible hybrid work model: The offices are located in Tampere (Tohloppi) and Helsinki (Pitäjanmäki). People from Minduu mostly work remotely and gather at the office about once a week (during the trial period we expect approx. 40% attendance to support familiarization)."
+        ],
+        "search_keywords": "fullstack developer, React, Python, database, Linux, CI/CD, Finnish, mental health, software development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/18.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:30:39",
+    "jobs": [
+      {
+        "id": "a029e4e2",
+        "job_id": "barber-hairdresser-seinäjoki-a029e4e2",
+        "processed": true,
+        "title": "Barber-Hairdresser",
+        "company": "Parturi-Kampaamo Cut Point Ky, Seinäjoki",
+        "job_category": "wellness-and-beauty-care",
+        "jobLocation": [
+          "Seinäjoki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bbae4c79-6b79-42e6-a16c-bcb575177f0c/en",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bbae4c79-6b79-42e6-a16c-bcb575177f0c/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/wellness-and-beauty-care/barber-hairdresser-seinäjoki-a029e4e2",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-03-30",
+        "scraped_at": "2026-12-08 01:30:39",
+        "open_positions": 1,
+        "salary_range": "Yrittäjä",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Barber-Hairdresser at Parturi-Kampaamo Cut Point Ky, Seinäjoki. Great opportunity in Seinäjoki — apply now.",
+        "description": "We are seeking a passionate barber-hairdresser to join our growing team at Parturi-Kampaamo Cut Point Ky in Seinäjoki. Ideal candidates will have versatile barber-hairdressing skills and a willingness to learn more, along with a strong commitment to teamwork and delivering happy customer service. If you share our enthusiasm for the field and are eager to contribute to our shop's success, we would love to have you join us as a permanent, full-time team member. Yrittäjä salary.",
+        "what_we_expect": [
+          "Teamwork.",
+          "Happy customer service.",
+          "Passion for the field.",
+          "Willingness to learn more."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [],
+        "search_keywords": "barber hairdresser makeup hairstyles hair extensions",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
+      },
+      {
+        "id": "42f81438",
+        "job_id": "junior-analyst-vaasa-42f81438",
+        "processed": true,
+        "title": "Junior Analyst",
+        "company": "Lemonsoft Oyj, Vaasa",
+        "job_category": "information-technology",
+        "jobLocation": [
+          "Vaasa",
+          "Turku",
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://rekry.lemonsoft.eu/jobs/8837903-junior-analyytikko-logentialle",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/2f28627d-939d-41ac-a817-c8d1b72085d8/en",
+        "job_employer_email": "daniel.grunbaum@logentia.com",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/information-technology/junior-analyst-vaasa-42f81438",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-08 01:30:39",
+        "open_positions": 1,
+        "salary_range": "Tehtävä on määräaikainen sijaisuus ajalle 1.2.2027–30.4.2028. Mahdollisesta jatkosta keskustellaan määräaikaisuuden loppupuolella. Tehtävän palkkahaarukka on noin 2 700–3 000 €/kk €/kk kokemuksestasi ja osaamisestasi riippuen",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Junior Analyst role at Lemonsoft Oyj, Vaasa. Join the team and build your career in Vaasa.",
+        "description": "Lemonsoft Oyj is seeking a Junior Analyst for a temporary position from 1 February 2027 to 30 April 2028, with the possibility of extension. This role involves processing transport contracts, analyzing data, and participating in tender analyses and service development. Ideal candidates will be recent graduates or those expected to graduate soon, with fluent Excel skills, including pivot tables and search functions. You will work analytically, independently, and in a supportive team environment, gaining valuable experience in the transport industry. The position offers a flexible hybrid work model and the chance to enhance your Excel and analytics skills. Applications, including CV and cover letter, should be submitted by 18 December 2026.",
+        "what_we_expect": [
+          "Recently graduated from university or about to graduate in the next few months.",
+          "Use Excel fluently and manage, for example, pivot tables and search and condition functions.",
+          "Work analytically and precisely, and you visualize wholes.",
+          "Take on tasks on your own initiative and are able to work independently."
+        ],
+        "job_responsibilities": [
+          "Process transport contracts and analyze their data.",
+          "Participate in making necessary analyzes in tenders for transport services.",
+          "Participate in developing Logentia's services."
+        ],
+        "what_we_offer": [
+          "The support of a competent team in orientation and everyday work.",
+          "The opportunity to deepen your Excel and analytics skills and learn how transport services are priced and tendered.",
+          "A flexible hybrid model where you can combine remote and office work."
+        ],
+        "search_keywords": "junior analyst transportation excel skills",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/25.png"
+      },
+      {
+        "id": "555073b4",
+        "job_id": "early-childhood-nanny-substitute-orivesi-555073b4",
+        "processed": true,
+        "title": "Early Childhood Nanny Substitute",
+        "company": "Oriveden kaupunki",
+        "job_category": "education",
+        "jobLocation": [
+          "Orivesi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/ORI-01-38-26/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/36dc0a5d-b5fa-476e-b880-0e28a9f4fb15/en",
+        "job_employer_email": "satu-maarit.salonen@orivesi.fi",
+        "job_employer_name": "Satu-Maarit Salonen",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/early-childhood-nanny-substitute-orivesi-555073b4",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-08 01:30:39",
+        "open_positions": 1,
+        "salary_range": "Salary and other conditions of employment accor",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Oriveden kaupunki as a Early Childhood Nanny Substitute and grow your career in Orivesi. Check the job details and apply now.",
+        "description": "The city of Orivesi is seeking an early childhood nanny substitute for the period from January 11 to May 31, 2027, at the Orivarsa daycare center. This full-time, permanent position offers opportunities for skill development and training, along with good support from a supervisor. Applicants should have a strong pedagogical approach, warm interaction with children and families, and good cooperation skills, as well as a happy, inspiring, and enthusiastic attitude. The position includes flexible evening and Saturday work but excludes night and Sunday work. Orivesi, located near the main road, provides easy access via public transport, with good train connections to Tampere and Jämsä. Applications should be submitted via Kuntarekry.fi by December 18, 2026, at 12:00.",
+        "what_we_expect": [
+          "A strong pedagogical approach.",
+          "Warm interaction with children and families.",
+          "Good cooperation skills.",
+          "A happy, inspiring and enthusiastic attitude to work."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "A wide range of opportunities for developing your skills and training.",
+          "Good support and orientation from your supervisor.",
+          "A two-month trial period.",
+          "A smoke-free workplace."
+        ],
+        "search_keywords": "nanny substitute early childhood education Orivesi daycare center",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      },
+      {
+        "id": "8d9d1f87",
+        "job_id": "deputy-chef-call-to-work-loimaa-8d9d1f87",
+        "processed": true,
+        "title": "Deputy Chef - Call-to-Work",
+        "company": "Loimaan Lounasravintolat Oy, Loimaa",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Loimaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://lannenmaukas.fi",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/d6ce4f50-4622-46f2-b32b-720d78e3749c/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/deputy-chef-call-to-work-loimaa-8d9d1f87",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-08 01:30:39",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Deputy Chef - Call-to-Work at Loimaan Lounasravintolat Oy, Loimaa. Great opportunity in Loimaa — apply now.",
+        "description": "Maukkaan Lunch Restaurants in Loimaa is seeking a Deputy Chef for a call-to-work relationship, offering a lively and positive work environment. Responsibilities include lunch preparation, salad preparation, dish care, and customer service support. Requirements are a chef's professional qualification, a positive attitude, initiative, good hygiene skills, and flexibility with working hours. Enjoy a nice working community, varied working days, and the opportunity to gain experience in the restaurant industry. Applications can be sent by email, and further inquiries can be made by calling Vesa at 0505178975 between 12:00 and 15:00 on weekdays.",
+        "what_we_expect": [
+          "Chef's professional qualification.",
+          "Lively and positive attitude.",
+          "Initiative and cooperation.",
+          "Good hygiene skills (hygiene pass mandatory).",
+          "Flexibility regarding working hours."
+        ],
+        "job_responsibilities": [
+          "Lunch preparation work.",
+          "Salad preparation and other preliminary preparations.",
+          "Dish care and taking care of cleanliness.",
+          "Assisting in customer service."
+        ],
+        "what_we_offer": [
+          "Nice working community.",
+          "Varied working days.",
+          "Opportunity to gain experience in the restaurant industry."
+        ],
+        "search_keywords": "deputy chef lunch preparation customer service hygiene",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/2.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:30:40",
+    "jobs": [
+      {
+        "id": "7f01dcb0",
+        "job_id": "quality-control-engineer-rauma-7f01dcb0",
+        "processed": true,
+        "title": "Quality Control Engineer",
+        "company": "Kaiku HR",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Rauma"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ats.talentadore.com/apply/laadunohjausinsinoori-asiantuntija-olkiluoto/mXwGvn",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/4dfe0013-061a-4fdb-8aa7-e1e070f68d19/en",
+        "job_employer_email": "kirsi.koskinen@kaikuhr.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "+358405132059",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/quality-control-engineer-rauma-7f01dcb0",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-16",
+        "scraped_at": "2026-12-08 01:30:40",
+        "open_positions": 1,
+        "salary_range": "salary expectations as well",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English",
+          "Finnish"
+        ],
+        "meta_description": "Kaiku HR is looking for a Quality Control Engineer in Rauma. Don't miss this opportunity — apply today.",
+        "description": "Kaiku HR is seeking a Quality Control Engineer for the acceptance inspection team at the Olkiluoto plant units. Responsibilities include participating in quality assurance, evaluating and approving Quality Management requirements, ensuring correct quality control and inspection requirements, acting as a QM approver, and ensuring that delivered mechanical products meet quality standards. Requirements include technical education, fluent Finnish and English, previous experience in inspection or quality control, precision, independence, good teamwork, and a commitment to field development. Competitive hourly wages based on Finnish collective agreements apply. If interested, please submit your application and CV, including salary expectations, to Kirsi Koskinen at kirsi.koskinen@kaikuhr.fi.",
+        "what_we_expect": [
+          "Technical education suitable for the position.",
+          "Fluent Finnish and English language skills (oral and written).",
+          "Previous experience in inspection, quality control/quality control or NDT (non-destructive testing).",
+          "Precise, independent and long-term approach to work.",
+          "Good teamwork and interaction skills when cooperating with different stakeholders.",
+          "Interest in the development of the field and initiative to develop your own expertise."
+        ],
+        "job_responsibilities": [
+          "Participate in the quality assurance of spare parts and components item information.",
+          "Evaluate and approve Quality Management requirements.",
+          "Ensure that the correct quality control and inspection requirements have been defined for the products.",
+          "Act as a QM approver of the items.",
+          "Evaluate the appropriateness of the requirements related to the items together with planning, procurement and other experts.",
+          "Ensure through inspections that the delivered mechanical product meets the quality requirements."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "quality control engineer mechanical engineering inspection quality assurance",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      },
+      {
+        "id": "02c40acf",
+        "job_id": "foreman-of-building-technology-support-lappeenranta-02c40acf",
+        "processed": true,
+        "title": "Foreman of Building Technology Support",
+        "company": "Academic Work Finland Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Lappeenranta",
+          "Parikkala"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.academicwork.fi/avoimet-tyopaikat/p/tyomarkkinatori/0H6MIB",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6928e53-7ad7-46b7-b265-40577a839e2f/en",
+        "job_employer_email": "krn10@academicwork.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/foreman-of-building-technology-support-lappeenranta-02c40acf",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-20",
+        "scraped_at": "2026-12-08 01:30:40",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Academic Work Finland Oy as a Foreman of Building Technology Support and grow your career in Lappeenranta. Check the job details and apply now.",
+        "description": "In Lappeenranta, Academic Work Finland Oy seeks a Foreman of Building Technology Support to oversee building technology shoring works, solve daily practical problems, and utilize Autodesk Construction Cloud and Dalux systems for quality assurance. This full-time, permanent position offers a competitive hourly wage based on Finnish collective agreements and requires experience in work management, Autodesk Construction Cloud, and Dalux software, along with a suitable educational background in building technology or construction. Ideal candidates will possess strong problem-solving skills, stress tolerance, and a practical approach to construction site challenges. The role provides valuable work experience in a management position focused on site activities.",
+        "what_we_expect": [
+          "Some previous experience in work management tasks or similar job site tasks.",
+          "Experience with Autodesk Construction Cloud (ACC) system.",
+          "Experience using Dalux software.",
+          "Suitable educational background in building technology or construction.",
+          "Good practical problem-solving skills in a construction site environment.",
+          "Stress tolerant."
+        ],
+        "job_responsibilities": [
+          "Control and supervision of building technology shoring works at the construction site.",
+          "Solving daily practical problems in the destination.",
+          "Working in the Autodesk Construction Cloud (ACC) environment.",
+          "Using the Dalux system in quality assurance and documentation."
+        ],
+        "what_we_offer": [
+          "The opportunity to gain valuable work experience in a practical management role, where you can focus purely on site activities without burdensome meetings."
+        ],
+        "search_keywords": "foreman building technology construction management supervision problem-solving",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:30:41",
+    "jobs": [
+      {
+        "id": "1876c683",
+        "job_id": "hvac-designer-tampere-1876c683",
+        "processed": true,
+        "title": "HVAC Designer",
+        "company": "Helmihunter Oy, Tampere",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Tampere",
+          "Espoo",
+          "Hämeenlinna"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ura.helmihunter.fi/jobs/8848371-lvi-suunnittelija-vestelli",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1b916e86-0411-45dc-a296-1934354046b6/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/hvac-designer-tampere-1876c683",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-21",
+        "scraped_at": "2026-12-08 01:30:41",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Start your next job as a HVAC Designer at Helmihunter Oy, Tampere. Great opportunity in Tampere — apply now.",
+        "description": "Helmihunter Oy is seeking a dedicated HVAC Designer to join our growing team in Tampere, Espoo, or Hämeenlinna. As an HVAC Designer, you will be responsible for creating wastewater plans for consumer customers' detached houses and cottages, participating in project implementation, conducting customer visits, presenting plans, handling permits, and maintaining technical documentation. A competitive hourly wage based on Finnish collective agreements, access to office premises in Hervanta, and the use of a company car are offered. We require higher education in HVAC, building technology, construction, infrastructure, or environmental technology, experience with CAD software, a customer-oriented attitude, and the ability to work in a practical, solution-oriented manner.",
+        "what_we_expect": [
+          "Higher education suitable for the position (e.g. In the field of HVAC, building technology, construction, infrastructure or environmental technology).",
+          "Experience using CAD software (e.g. AutoCAD or other similar design software).",
+          "Interest in planning and project tasks and the desire to develop your own skills.",
+          "Self-initiated and responsible approach to work and good cooperation skills.",
+          "Readiness for customer and site visits.",
+          "Knowledge of Finnish and English, knowledge of Swedish is considered an advantage."
+        ],
+        "job_responsibilities": [
+          "Make wastewater plans for consumer customers' detached houses and cottages.",
+          "Participate in supporting the implementation of projects.",
+          "Go on customer visits to look at planning sites.",
+          "Present wastewater plans to the customer.",
+          "Handle the permit process.",
+          "Maintain product drawings and technical documentation."
+        ],
+        "what_we_offer": [
+          "Access to office premises in Hervanta, Tampere.",
+          "Use of a company car to handle work tasks."
+        ],
+        "search_keywords": "HVAC Designer engineering wastewater planning CAD software customer service",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/29.png"
+      },
+      {
+        "id": "29626483",
+        "job_id": "sales-representative-rovaniemi-29626483",
+        "processed": true,
+        "title": "Sales Representative",
+        "company": "Be happy Oy",
+        "job_category": "retail-and-wholesale",
+        "jobLocation": [
+          "Rovaniemi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://behappy.likeit.fi/apply/1255543",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/86c73683-a22e-46ba-b211-3f4a46c08b14/en",
+        "job_employer_email": "",
+        "job_employer_name": "Reetta Utriainen",
+        "job_employer_phone_no": "050 554 7077",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/retail-and-wholesale/sales-representative-rovaniemi-29626483",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-20",
+        "scraped_at": "2026-12-08 01:30:41",
+        "open_positions": 1,
+        "salary_range": "salary is determined in accordance with the col",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Be happy Oy is hiring a Sales Representative in Rovaniemi. Explore the job responsibilities, benefits, and apply today.",
+        "description": "We are seeking an active and service-oriented salesperson for our customer Santa Claus Holiday Village in Rovaniemi, working in the Food Market store. The role involves versatile daily tasks such as working at the cash register, shelving products, maintaining displays, and ensuring the store is clean. You will serve customers in a friendly and smooth manner, creating a positive shopping experience. Previous experience in cashiering, fluent Finnish and English language skills, a customer-oriented and positive service attitude, self-initiative, agility, and the ability to work both independently and as part of a team are required. The job starts on December 12, 2026, or as soon as a suitable person is found, and the employment relationship is permanent.",
+        "what_we_expect": [
+          "Previous experience in cashiering.",
+          "Fluent Finnish and English language skills.",
+          "Customer-oriented and positive service attitude.",
+          "Self-initiative, agility and responsibility in work tasks.",
+          "Willingness to work both independently and as part of a work community."
+        ],
+        "job_responsibilities": [
+          "Work at the cash register.",
+          "Shelve products.",
+          "Maintain displays.",
+          "Keep the store clean."
+        ],
+        "what_we_offer": [
+          "Versatile and varied work in an international tourism environment.",
+          "A nice working community and orientation to the task.",
+          "Support from the staffing company for the entire duration of the employment relationship."
+        ],
+        "search_keywords": "sales representative retail customer service international environment",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/11.png"
+      },
+      {
+        "id": "9c64cb29",
+        "job_id": "barber-hairdresser-espoo-9c64cb29",
+        "processed": true,
+        "title": "Barber-Hairdresser",
+        "company": "Harikabet Oy, Lohja",
+        "job_category": "wellness-and-beauty-care",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:teresa.aho@salonklipsi.fi?subject=Application%20for%20the%20Job%20-%20Barber-Hairdresser&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Barber-Hairdresser.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1e3fa6c4-7ea3-439d-9002-7691d708b691/en",
+        "job_employer_email": "teresa.aho@salonklipsi.fi",
+        "job_employer_name": "Teresa Aho",
+        "job_employer_phone_no": "0500763296",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/wellness-and-beauty-care/barber-hairdresser-espoo-9c64cb29",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-06",
+        "scraped_at": "2026-12-08 01:30:41",
+        "open_positions": 1,
+        "salary_range": "hourly wage according to the number of hours worked and incentives",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Barber-Hairdresser at Harikabet Oy, Lohja in Espoo. Apply now and take the next step in your career.",
+        "description": "We are seeking a professional hairdresser to join our team at Salon Klipsi in Espoo and Helsinki as an emergency aid. This gig job offers flexible shifts, a comfortable working environment, and opportunities for career advancement and training. Ideal candidates will have work experience, a positive attitude, and a passion for customer service, development, and staying updated with fashion trends. Send a free-form application in Finnish, including a few hair photos or a link to your social media portfolio showcasing your work. Apply now to be considered for this exciting opportunity.",
+        "what_we_expect": [
+          "Professional hairdresser.",
+          "Work experience.",
+          "Smile.",
+          "Customer service.",
+          "Develop and train.",
+          "Follow fashion trends."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Comfortable workplace.",
+          "Comfortable working environment.",
+          "Career advancement opportunities.",
+          "Training opportunities."
+        ],
+        "search_keywords": "barber hairdresser Helsinki Espoo gig job customer service fashion trends",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/18.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:30:47",
+    "jobs": [
+      {
+        "id": "da13270d",
+        "job_id": "barber-hairdresser-järvenpää-da13270d",
+        "processed": true,
+        "title": "Barber-Hairdresser",
+        "company": "Harikabet Oy, Salon Klipsi Järvenpää",
+        "job_category": "wellness-and-beauty-care",
+        "jobLocation": [
+          "Järvenpää"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:teresa.aho@salonklipsi.fi?subject=Application%20for%20the%20Job%20-%20Barber-Hairdresser&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Barber-Hairdresser.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e86b2b1c-e242-401c-b92e-15f3a251f975/en",
+        "job_employer_email": "teresa.aho@salonklipsi.fi",
+        "job_employer_name": "Teresa Aho",
+        "job_employer_phone_no": "0500763296",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/wellness-and-beauty-care/barber-hairdresser-järvenpää-da13270d",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-06",
+        "scraped_at": "2026-12-08 01:30:47",
+        "open_positions": 1,
+        "salary_range": "The announced salary is average, including the monthly salary + sales incentive, which is determined according to one's own work input.",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Barber-Hairdresser at Harikabet Oy, Salon Klipsi Järvenpää in Järvenpää. Check the requirements and apply today.",
+        "description": "We are seeking a qualified barber-hairdresser to join the team at Salon Klipsi in Järvenpää as a permanent, part-time position (3-4 days/week, including evening and weekend shifts) to replace a colleague on family leave. Ideal candidates will have work experience, a friendly demeanor, a passion for customer service, a willingness to develop and train, and an interest in the latest technologies and fashion trends. Applicants should send a free-form application in Finnish and attach a few hair photos or link their social media account showcasing their work. The position offers a comfortable workplace, a supportive environment, career advancement opportunities, and competitive compensation. Apply now to join our team.",
+        "what_we_expect": [
+          "Qualified barber-hairdresser.",
+          "Work experience.",
+          "Smile.",
+          "Love for customer service.",
+          "Willingness to develop and train.",
+          "Interest in latest technologies."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Comfortable workplace.",
+          "Comfortable working environment.",
+          "Career advancement opportunities.",
+          "Good training opportunities.",
+          "Competitive salary."
+        ],
+        "search_keywords": "barber hairdresser Järvenpää customer service technology trends",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/10.png"
+      },
+      {
+        "id": "0921c939",
+        "job_id": "early-childhood-education-teacher-espoo-0921c939",
+        "processed": true,
+        "title": "Early Childhood Education Teacher",
+        "company": "Espoon kaupunki",
+        "job_category": "education",
+        "jobLocation": [
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/ESPOO-03-1638-26/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/5cba2fad-2ade-453b-95c3-db0f9a639d95/en",
+        "job_employer_email": "etunimi.sukunimi@espoo.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/early-childhood-education-teacher-espoo-0921c939",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-21",
+        "scraped_at": "2026-12-08 01:30:47",
+        "open_positions": 1,
+        "salary_range": "Palkka: 3249,63 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Espoon kaupunki as a Early Childhood Education Teacher in Espoo. Learn more about the role and apply now.",
+        "description": "We are seeking an early childhood education teacher for a permanent position at Seilimäki daycare center in Espoo. The center operates five children's groups, including a 5-6 year old group where you will work alongside an early childhood education teacher and a nanny. Our renovated premises offer versatile learning environments, and we prioritize a safe, positive, and encouraging atmosphere. We value professionalism, open discussion, and the desire to develop pedagogical activities. You will be supported by the head and deputy head of the early childhood education unit, as well as multiprofessional support from lveo and keiku.",
+        "what_we_expect": [
+          "Have a good attitude.",
+          "Be reliable.",
+          "Be professional.",
+          "Be willing to learn.",
+          "Be cooperative."
+        ],
+        "job_responsibilities": [
+          "Guide the pedagogical activities of your team.",
+          "Plan, implement, evaluate and develop the pedagogical activities of your group of children in accordance with the early childhood education plan.",
+          "Make sure that the children's individual needs, strengths and interests are taken into account in everyday life.",
+          "Strengthen children's participation and build a safe, positive and stimulating atmosphere for learning."
+        ],
+        "what_we_offer": [
+          "Opportunities for the development of versatile learning environments.",
+          "Support from the head and deputy head of the early childhood education unit.",
+          "Multiprofessional support from lveo and keiku."
+        ],
+        "search_keywords": "early childhood education teacher daycare center pedagogy teamwork",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/25.png"
+      },
+      {
+        "id": "99619d59",
+        "job_id": "caregiver-swedish-speaking-helsinki-99619d59",
+        "processed": true,
+        "title": "Caregiver (Swedish-speaking)",
+        "company": "Helsingin kaupunki",
+        "job_category": "social-care-services",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.hel.fi/fi/avoimet-tyopaikat/avoimet-tyopaikat/SOTEPE-03-488-26",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f4e5ae93-8f4a-4cd0-9752-84a030b54c7d/en",
+        "job_employer_email": "sotepe.kotihoito.seniorikeskukset.rekry@hel.fi",
+        "job_employer_name": "Seniorikeskusten ja kotihoidon keskitetty rekrytointi",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/social-care-services/caregiver-swedish-speaking-helsinki-99619d59",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-21",
+        "scraped_at": "2026-12-08 01:30:47",
+        "open_positions": 1,
+        "salary_range": "2795,41€+ mahd. kokemuslisä max. 8%, mahdollisuus kielilisään",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "Swedish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Caregiver (Swedish-speaking) at Helsingin kaupunki in Helsinki. Apply now and take the next step in your career.",
+        "description": "Are you looking for a fulfilling role supporting the well-being of elderly residents in Helsinki's Swedish-speaking senior centers? As a caregiver at Kivelä and Koskela Senior Centers, you will join a team dedicated to enhancing the quality of life for residents through individualized care and support. Working in the 24/7 group home in Stenäng or the evaluation and rehabilitation unit Granit, you will contribute to the daily lives of elderly individuals, promoting their independence and dignity. The role involves teamwork, learning new skills, and adapting to a challenging yet rewarding environment. Additional training is provided to enhance your language skills, and you will use the Apotti information system and RAI performance indicator.",
+        "what_we_expect": [
+          "Cheerful and positive attitude.",
+          "Willingness to learn new things.",
+          "Not afraid of challenges.",
+          "Reliability.",
+          "Teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [
+          "Support the good everyday life, well-being and quality of life of residents in the group home.",
+          "Support the evaluation of the client's functional capacity and rehabilitation in the assessment and rehabilitation unit."
+        ],
+        "what_we_offer": [
+          "Additional training for practicing language skills.",
+          "Use of the Apotti information system and the RAI performance indicator."
+        ],
+        "search_keywords": "caregiver senior center swedish-speaking evaluation rehabilitation",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
+      },
+      {
+        "id": "1cf6e82a",
+        "job_id": "barber-hairdresser-hyvinkää-1cf6e82a",
+        "processed": true,
+        "title": "Barber-Hairdresser",
+        "company": "Harikabet Oy, Lohja",
+        "job_category": "wellness-and-beauty-care",
+        "jobLocation": [
+          "Hyvinkää"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:teresa.aho@salonklipsi.fi?subject=Application%20for%20the%20Job%20-%20Barber-Hairdresser&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Barber-Hairdresser.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/045d8248-494f-432a-ac3f-7afb1837eb55/en",
+        "job_employer_email": "teresa.aho@salonklipsi.fi",
+        "job_employer_name": "Teresa Aho",
+        "job_employer_phone_no": "0500763296",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/wellness-and-beauty-care/barber-hairdresser-hyvinkää-1cf6e82a",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-06",
+        "scraped_at": "2026-12-08 01:30:47",
+        "open_positions": 1,
+        "salary_range": "monthly salary + sales commission",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Harikabet Oy, Lohja as a Barber-Hairdresser in Hyvinkää. Learn more about the role and apply now.",
+        "description": "Barber-hairdresser, Harikabet Oy, Salon Klipsi Hyvinkää, we seek a qualified barber-hairdresser with a passion for customer service, a willingness to develop and train, and an interest in the latest technologies and fashion trends. A comfortable workplace and environment, opportunities for career advancement, and good training are offered. Send a free-form application in Finnish, including a few hair photos or link to your social media showcasing your work. Apply now for a part-time position (3-4 days/week, including evenings and weekends) with a competitive salary.",
+        "what_we_expect": [
+          "Qualified barber-hairdresser.",
+          "Smile.",
+          "Love for customer service.",
+          "Willingness to develop and train.",
+          "Interest in latest technologies.",
+          "Follow fashion trends."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Comfortable workplace.",
+          "Comfortable working environment.",
+          "Opportunities to advance in your career.",
+          "Good training opportunities.",
+          "Competitive salary."
+        ],
+        "search_keywords": "barber hairdresser customer service technology fashion trends training opportunities",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/15.png"
+      },
+      {
+        "id": "bcc3a0f6",
+        "job_id": "chef-oulu-bcc3a0f6",
+        "processed": true,
+        "title": "Chef",
+        "company": "Sarkka Ravintolat Oy, Oulu",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Oulu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:rekry@ravintolasarkka.fi?subject=Application%20for%20the%20Job%20-%20Chef&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Chef.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/26037867-4be8-4f9c-b706-ef408ce93496/en",
+        "job_employer_email": "rekry@ravintolasarkka.fi",
+        "job_employer_name": "Markku Vaaramo",
+        "job_employer_phone_no": "+358451363822",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/chef-oulu-bcc3a0f6",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-31",
+        "scraped_at": "2026-12-08 01:30:47",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Sarkka Ravintolat Oy, Oulu as a Chef and grow your career in Oulu. Check the job details and apply now.",
+        "description": "Join Sarkka Ravintolat Oy in Oulu as a chef to prepare popular burgers, changing lunch portions, and other delicacies from the menu. Enjoy a relaxed and friendly working community, good orientation and support from colleagues, and the opportunity to influence menu development and your own professional growth. Apply at rekry@ravintolasarkka.fi with \"Kokki Sarkka\" in the subject field, or contact Markku Vaaramo at 045 1363822.",
+        "what_we_expect": [
+          "Genuine interest in cooking.",
+          "Self-initiative and responsibility.",
+          "Want to learn new things and develop your own skills.",
+          "Good cooperation skills.",
+          "Ability to work even in a hurry.",
+          "Professional pride and desire to offer customers successful dining experiences."
+        ],
+        "job_responsibilities": [
+          "Prepare popular burgers from the menu.",
+          "Prepare changing lunch portions from the menu.",
+          "Prepare other delicacies from the menu."
+        ],
+        "what_we_offer": [
+          "A relaxed and friendly working community.",
+          "Good orientation and support from colleagues.",
+          "The opportunity to influence the menus and the development of the kitchen.",
+          "Space for your own ideas and professional development.",
+          "Varied and versatile kitchen work.",
+          "Epass' work well-being benefit."
+        ],
+        "search_keywords": "chef restaurant cooking food development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/6.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:30:48",
+    "jobs": [
+      {
+        "id": "4292e6c1",
+        "job_id": "property-manager-vaasa-4292e6c1",
+        "processed": true,
+        "title": "Property Manager",
+        "company": "RTK-Palvelu Oy",
+        "job_category": "property-and-real-estate",
+        "jobLocation": [
+          "Vaasa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://rtkpalvelu.rekrytointi.com/paikat/index.php?o=A_A&jid=5968&jbid=15",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7a2abdd7-5552-48ba-85a4-fbc8492693a3/en",
+        "job_employer_email": "teppo.aalto@rtkpalvelu.fi",
+        "job_employer_name": "Teppo Aalto",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/property-and-real-estate/property-manager-vaasa-4292e6c1",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-20",
+        "scraped_at": "2026-12-08 01:30:48",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Property Manager role at RTK-Palvelu Oy. Join the team and build your career in Vaasa.",
+        "description": "RTK-Palvelu Oy, a 50-year-old Finnish real estate services company with a mission to support sports and well-being, seeks a property manager in Vaasa to join our motivated and cooperative team. This full-time, permanent position offers a competitive hourly wage and includes versatile property maintenance tasks such as checking and maintaining ventilation and heating equipment, maintaining water fixtures, and ensuring the functionality of waste management. We value an energetic, solution-oriented attitude, a strong can-do spirit, and a genuine desire to help. As part of our team, you will enjoy an open and encouraging atmosphere, occupational safety card training, and benefits related to travel, well-being, and driving.",
+        "what_we_expect": [
+          "Energetic and solution-oriented attitude.",
+          "Strong can-do attitude.",
+          "Genuine desire to help."
+        ],
+        "job_responsibilities": [
+          "Checking and maintaining ventilation and heating equipment.",
+          "Maintenance of water fixtures.",
+          "Ensuring the functionality of waste management.",
+          "Performing other basic property management tasks."
+        ],
+        "what_we_offer": [
+          "Opportunity to become part of a motivated and cooperative team.",
+          "Open and encouraging atmosphere.",
+          "Occupational safety card training.",
+          "Benefits related to travel.",
+          "Benefits related to well-being.",
+          "Benefits related to driving."
+        ],
+        "search_keywords": "property manager real estate maintenance Vaasa",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/2.png"
+      },
+      {
+        "id": "57048c6b",
+        "job_id": "school-guidance-counselor-petäjävesi-57048c6b",
+        "processed": true,
+        "title": "School Guidance Counselor",
+        "company": "Petäjäveden kunta",
+        "job_category": "education",
+        "jobLocation": [
+          "Petäjävesi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/PET-01-9-26/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/c529eb39-a81f-4636-b2f0-973f743020d5/en",
+        "job_employer_email": "jari-pekka.kanninen@edu.petajavesi.fi",
+        "job_employer_name": "Jari-Pekka Kanninen",
+        "job_employer_phone_no": "0504357866",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/school-guidance-counselor-petäjävesi-57048c6b",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-08 01:30:48",
+        "open_positions": 1,
+        "salary_range": "1876,71 €/kk (työaika 78,43 %)",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Petäjäveden kunta is hiring a School Guidance Counselor in Petäjävesi. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Petäjävesi's unified school, Kirkonkylä, is seeking a temporary school guidance counselor for a position from January 7, 2027, to February 26, 2027. The role involves supervising afternoon activities, guiding special children, preparing support materials, and counseling in a special class and partly in a larger class. Ideal candidates should have good interaction and guidance skills, be capable of smooth teamwork, and have a self-initiated approach to work. Experience in guiding special children and preparing support materials is advantageous. The working time is 30 hours per week (78.43%), and the probationary period is half the duration of the employment relationship.",
+        "what_we_expect": [
+          "Good interaction and guidance skills.",
+          "Capable of smooth teamwork.",
+          "Self-initiated approach to work.",
+          "Competence related to the promotion of an active lifestyle."
+        ],
+        "job_responsibilities": [
+          "Supervising the school's afternoon activities.",
+          "Guiding special children.",
+          "Preparing support materials.",
+          "Counseling in a special class and partly in a larger class."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "school guidance counselor temporary education interaction guidance teamwork",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/13.png"
+      },
+      {
+        "id": "69f6ab73",
+        "job_id": "global-service-purchaser-iisalmi-69f6ab73",
+        "processed": true,
+        "title": "Global Service Purchaser",
+        "company": "Normet Group Oy, Iisalmi",
+        "job_category": "business-and-administration",
+        "jobLocation": [
+          "Iisalmi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://normet.wd502.myworkdayjobs.com/en-US/NormetCareers/details/Global-Service-Purchaser_R_007363",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dd63debe-f2e2-4b23-971a-37ee56260ce3/en",
+        "job_employer_email": "riina.repo@normet.com",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/business-and-administration/global-service-purchaser-iisalmi-69f6ab73",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-27",
+        "scraped_at": "2026-12-08 01:30:48",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "language_requirements": [
+          "English",
+          "Finnish"
+        ],
+        "meta_description": "Join Normet Group Oy, Iisalmi as a Global Service Purchaser and grow your career in Iisalmi. Check the job details and apply now.",
+        "description": "We are seeking a Global Service Purchaser to join our Spare Parts Purchasing Team at Normet Services' Iisalmi factory in Finland. This temporary position until December 31, 2027, involves managing material flows from suppliers and contributing to process development. Key responsibilities include managing purchasing activities, monitoring supplier performance, maintaining purchasing data, and promoting workplace safety. Previous experience in purchasing, logistics, or supply chain operations is essential, along with strong communication and IT skills. A relevant degree and proficiency in both Finnish and English are required. Join us for a versatile, international role with benefits such as ePassi for lunch, flex benefits, and support for degree-oriented studies.",
+        "what_we_expect": [
+          "A relevant degree in supply chain management, logistics, business, engineering, or a related field.",
+          "Previous work experience in purchasing, procurement, supply chain operations, or a similar role.",
+          "A good understanding of purchasing and global material flows.",
+          "Strong communication, collaboration, and interpersonal skills.",
+          "A systematic way of working and a high level of accuracy in managing operational routine tasks.",
+          "Good communication skills in both Finnish and English."
+        ],
+        "job_responsibilities": [
+          "Managing purchasing activities and purchase orders.",
+          "Monitoring supplier performance and material availability.",
+          "Maintaining and developing purchasing and material master data.",
+          "Contributing to process development and continuous improvement initiatives.",
+          "Promoting and improving workplace safety in daily operations.",
+          "Supporting customer service processes and ensuring high customer satisfaction."
+        ],
+        "what_we_offer": [
+          "EPassi for lunch.",
+          "Flex benefits (sports, wellness, and culture).",
+          "Occupational health care and specialist-level treatment through our work ability insurance.",
+          "Support for degree-oriented studies that benefit Normet with 10 paid working days per year.",
+          "Active HYVÄ Normet leisure committee organizing various leisure and sports-related events throughout the year."
+        ],
+        "search_keywords": "Global Service Purchaser supply chain management logistics purchasing procurement Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/26.png"
+      },
+      {
+        "id": "8e8d9023",
+        "job_id": "finnish-language-teacher-turku-8e8d9023",
+        "processed": true,
+        "title": "Finnish Language Teacher",
+        "company": "Turun TAITO-Koulutus Oy, Turku",
+        "job_category": "education",
+        "jobLocation": [
+          "Turku"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:olli.pietila@turuntaitokoulutus.fi?subject=Application%20for%20the%20Job%20-%20Finnish%20Language%20Teacher&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Finnish%20Language%20Teacher.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/d801da64-996a-42af-a84b-21071f92ceae/en",
+        "job_employer_email": "olli.pietila@turuntaitokoulutus.fi",
+        "job_employer_name": "Olli Pietilä",
+        "job_employer_phone_no": "0504649318",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/finnish-language-teacher-turku-8e8d9023",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-16",
+        "scraped_at": "2026-12-08 01:30:48",
+        "open_positions": 1,
+        "salary_range": "OTES lähtöpalkka noin 3800 €/kk. Palkkaan vaikuttavat tuntimäärät, kokemus ja muodollinen kelpoisuus.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Finnish Language Teacher role at Turun TAITO-Koulutus Oy, Turku. Join the team and build your career in Turku.",
+        "description": "We are seeking a Finnish Language (S2) Teacher for our integration training program in Turku, Finland. The ideal candidate will hold a higher university degree, have Finnish language major or minor studies, and possess a teacher's pedagogical qualification. Experience in S2 education for adult immigrants is preferred but not mandatory; strong areas can compensate for weaker ones. All-round tolerance and the ability to cooperate with colleagues and representatives of working life are essential. The role involves fast-paced, demanding work with a flexible and open-minded attitude.",
+        "what_we_expect": [
+          "Higher university degree.",
+          "Finnish language major or minor studies.",
+          "Teacher's pedagogical qualification.",
+          "Experience in S2 education for adult immigrants.",
+          "All-round tolerance.",
+          "Ability to cooperate with colleagues and representatives of working life."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Hours according to agreement, main or side job.",
+          "Salary according to the OTES collective agreement, traditional teacher vacation benefits.",
+          "Occupational health services.",
+          "Exercise and culture vouchers.",
+          "Day job without travel.",
+          "An uncomplicated atmosphere without bundling up."
+        ],
+        "search_keywords": "Finnish language teacher integration training Turku TAITO-koulutus Oy",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/11.png"
+      },
+      {
+        "id": "cb2ecca6",
+        "job_id": "local-nurse-for-gig-work-joensuu-cb2ecca6",
+        "processed": true,
+        "title": "Local Nurse for Gig Work",
+        "company": "Henkilöstö KP Oy, Pyhäntä",
+        "job_category": "healthcare",
+        "jobLocation": [
+          "Joensuu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:jouni@henkilostokp.fi?subject=Application%20for%20the%20Job%20-%20Local%20Nurse%20for%20Gig%20Work&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Local%20Nurse%20for%20Gig%20Work.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/11a70336-d729-4e29-b3a0-28de13757b82/en",
+        "job_employer_email": "jouni@henkilostokp.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/healthcare/local-nurse-for-gig-work-joensuu-cb2ecca6",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-08 01:30:48",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Henkilöstö KP Oy, Pyhäntä is looking for a Local Nurse for Gig Work in Joensuu. Don't miss this opportunity — apply today.",
+        "description": "We are seeking a local nurse for full-time, permanent gig work in Joensuu, requiring nursing training, a self-motivated attitude, shift work experience, especially mid-week, and fluency in Finnish. Applicants should have experience in year-round service housing units and be willing to travel to job sites in Joensuu. Competitive hourly pay of €17.30, 9% vacation pay, and shift-specific bonuses are offered. Send your application to jouni@henkilostokp.fi.",
+        "what_we_expect": [
+          "Nursing training.",
+          "Self-motivated working attitude.",
+          "Ability to work shifts, especially in the middle of the week.",
+          "Fluently in Finnish."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Competitive hourly wage of €17.30.",
+          "9% vacation pay.",
+          "Shift-specific bonuses according to TES.",
+          "Assistance with finding accommodation is provided."
+        ],
+        "search_keywords": "nurse home care Finnish language shift work",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/2.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:30:50",
+    "jobs": [
+      {
+        "id": "6fb7bab6",
+        "job_id": "nurse-internal-substitute-helsinki-6fb7bab6",
+        "processed": true,
+        "title": "Nurse Internal Substitute",
+        "company": "HUS Helsingin yliopistollinen sairaala",
+        "job_category": "healthcare",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ars2.equest.com/?response_id=d426a08407c5cec14e76634ad09fa5e4",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/98e19183-10f4-4985-88f4-7cc6f54aea35/en",
+        "job_employer_email": "noreply@noreply.com",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/healthcare/nurse-internal-substitute-helsinki-6fb7bab6",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-21",
+        "scraped_at": "2026-12-08 01:30:50",
+        "open_positions": 1,
+        "salary_range": "Salary is determined on the basis of salary pri",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Nurse Internal Substitute at HUS Helsingin yliopistollinen sairaala. Great opportunity in Helsinki — apply now.",
+        "description": "Nurse Internal Substitute positions are available at the Heart and Lung Center in Meilahti, offering a unique opportunity to expand your skills and work in a demanding, meaningful environment. Permanent employment is offered with a competitive hourly wage based on Finnish collective agreements. The role involves working in the departments of pulmonary cardiology, cardiac surgery, and thoracic surgery, with shifts in the morning and evening. We seek candidates eager to take on new challenges, with good patient management skills, interaction skills in multiprofessional teamwork, and an independent approach to work. A flexible and fluid attitude is essential, as work units and teams change daily.",
+        "what_we_expect": [
+          "Eagerness to familiarize yourself with and expand your skills.",
+          "Good patient management skills.",
+          "Interaction skills in multiprofessional teamwork.",
+          "An independent approach to work.",
+          "A flexible and fluid attitude.",
+          "Good cooperation and interaction skills."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Versatile and interesting work.",
+          "The opportunity to learn extensively about various diseases and their treatment.",
+          "The opportunity to develop and strengthen your clinical knowledge and technical skills."
+        ],
+        "search_keywords": "nurse healthcare heart lung center substitute",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/2.png"
+      },
+      {
+        "id": "ccd7da94",
+        "job_id": "construction-cleaner-jyväskylä-ccd7da94",
+        "processed": true,
+        "title": "Construction Cleaner",
+        "company": "WorkPower Rakennus Polaris Oy",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Jyväskylä",
+          "Laukaa",
+          "Muurame"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://www.workpower.fi/likeit/likeit_form.php?id=214508106",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/4ef5156e-b231-4af9-acac-b69b50e62e11/en",
+        "job_employer_email": "hanna.jaatinen@workpower.fi",
+        "job_employer_name": "Hanna Jaatinen",
+        "job_employer_phone_no": "040 531 4419",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/construction-cleaner-jyväskylä-ccd7da94",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-22",
+        "scraped_at": "2026-12-08 01:30:50",
+        "open_positions": 1,
+        "salary_range": "Tarjoamme joustavaa keikkatyötä erilaisilla rakennustyömailla Jyväskylän alueella. Työssä pääset kartuttamaan arvokasta kokemusta rakennusalalta ja työskentelemään vaihtelevissa kohteissa. Maksamme rakennusalan TES:n mukaista palkkaa, joka on rakennussiivoojan tehtävissä tyypillisesti 12,59-14,19 €/h osaamisesi huomioiden. Saat käyttöösi laadukkaat työvaatteet ja työvarusteet sekä mahdollisuuden löytää uusia työmahdollisuuksia kauttamme myös jatkossa.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "WorkPower Rakennus Polaris Oy is looking for a Construction Cleaner in Jyväskylä. Don't miss this opportunity — apply today.",
+        "description": "Construction cleaners are needed for versatile tasks at various construction sites in the Jyväskylä area. Responsibilities include collecting and sorting construction waste, general cleaning of the site, dust removal, and maintaining walkways and work areas. Requirements are at least 18 years old, a valid occupational safety card, a reliable and responsible work ethic, a good attitude, and the desire to do the job well. Previous experience in building cleaning is an advantage. We offer flexible gig work, opportunities to gain valuable experience in the construction industry, access to high-quality work clothes and equipment, and the chance to find new job opportunities through the company. Submit your application via the provided link.",
+        "what_we_expect": [
+          "At least 18 years of age.",
+          "A valid occupational safety card.",
+          "Reliable and responsible work ethic.",
+          "A good attitude.",
+          "The desire to do the job well.",
+          "Being a self-starter and a brisk worker."
+        ],
+        "job_responsibilities": [
+          "Collecting and sorting construction waste.",
+          "General cleaning of the construction site.",
+          "Dust removal.",
+          "Maintenance of walkways and work areas."
+        ],
+        "what_we_offer": [
+          "Flexible gig work at various construction sites in the Jyväskylä region.",
+          "Opportunities to gain valuable experience in the construction industry.",
+          "Access to high-quality work clothes and work equipment.",
+          "The opportunity to find new job opportunities through the company in the future."
+        ],
+        "search_keywords": "building cleaner building cleaning Jyväskylä Cen",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/9.png"
+      },
+      {
+        "id": "4734a0de",
+        "job_id": "sales-representative-espoo-4734a0de",
+        "processed": true,
+        "title": "Sales Representative",
+        "company": "Kekäle",
+        "job_category": "retail-and-wholesale",
+        "jobLocation": [
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kekale.teamtailor.com/jobs/8849814-vastuumyyja-35h-vko/applications/new?promotion=2330606-tyomarkkinatori",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/aff007d7-9b1e-433d-b7ac-5531e88b498e/en",
+        "job_employer_email": "hanna.jouha@kekale.fi",
+        "job_employer_name": "Hanna Jouha",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/retail-and-wholesale/sales-representative-espoo-4734a0de",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-12",
+        "scraped_at": "2026-12-08 01:30:50",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Sales Representative at Kekäle. Great opportunity in Espoo — apply now.",
+        "description": "We are seeking a professional, enthusiastic sales representative to join our growing clothing chain, Kekäle, in Espoo. As a member of our team, you will provide exceptional customer service, manage the store's visual appearance, and assist with warehouse tasks. With a passion for the clothing industry and a positive, team-oriented attitude, you will contribute to a warm and inclusive work environment. Experience in the clothing sector and a willingness to develop your skills are essential. This full-time, permanent position offers competitive hourly wages and the opportunity for professional growth. Applications are accepted until December 13, 2026, and you can apply in video format. Join us in making a difference through sustainable fashion choices.",
+        "what_we_expect": [
+          "You are cheerful, positive and active in what you do.",
+          "Good teamwork, the ability to get along with colleagues and lead the team when the store manager is not in the store.",
+          "Experience in the clothing industry.",
+          "Willingness and enthusiasm to develop in your work."
+        ],
+        "job_responsibilities": [
+          "Helpful customer service, where you sincerely want to surprise, inspire and help our customers.",
+          "Acting as a store manager's credit card.",
+          "Taking care of the store's visual appearance, maintaining displays and cleanliness, and tasks related to warehouse management.",
+          "Other daily store tasks as part of the team."
+        ],
+        "what_we_offer": [
+          "Varied work that includes challenges, training and learning.",
+          "The opportunity to advance in your career and develop professionally.",
+          "A warm work community where you are met exactly as you are.",
+          "Employee benefits to support your well-being."
+        ],
+        "search_keywords": "sales representative retail wholesale customer service retail management career development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/16.png"
+      },
+      {
+        "id": "de7cc3a9",
+        "job_id": "specialist-in-genetics-and-clinical-pharmacology-helsinki-de7cc3a9",
+        "processed": true,
+        "title": "Specialist in Genetics and Clinical Pharmacology",
+        "company": "HUS Helsingin yliopistollinen sairaala",
+        "job_category": "healthcare",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://ars2.equest.com/?response_id=54120085bd9fa321997a1e89385350bf",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/23855e4e-865b-4cb3-a730-7c3ff9c20b6e/en",
+        "job_employer_email": "noreply@noreply.com",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/healthcare/specialist-in-genetics-and-clinical-pharmacology-helsinki-de7cc3a9",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-04",
+        "scraped_at": "2026-12-08 01:30:50",
+        "open_positions": 1,
+        "salary_range": "Tehtäväkohtainen palkka on kokemuksen mukaan (L3SL002A - L3SL002B) 6443,01–6862,32 €/kk ja mahdollinen työkokemuslisä.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Specialist in Genetics and Clinical Pharmacology at HUS Helsingin yliopistollinen sairaala in Helsinki.",
+        "description": "At HUS Helsingin yliopistollinen sairaala in Helsinki, we are seeking specialists in Genetics and Clinical Pharmacology to join our Genetics and Clinical Pharmacology team within the HUS Diagnostic Center. This role, commencing February 1, 2027, requires versatile experience in hereditary medicine, a willingness to change, flexibility, and cooperation in a multi-professional work community. Tasks may include work in the Clinical Genetics Unit, the Center for Fetal Medicine's Fetal Research Unit, and the Genetics Laboratory. Applicants should demonstrate an active approach to the development of operations in a rapidly growing and changing field. A doctorate in medicine is advantageous, and a publication list showcasing domestic and foreign peer-reviewed scientific publications is required.",
+        "what_we_expect": [
+          "Versatile experience in hereditary medicine.",
+          "Willingness to change.",
+          "Flexibility.",
+          "Cooperation in a multi-professional work community.",
+          "An active approach to the development of operations in a rapidly growing and changing field."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "A possible work experience bonus."
+        ],
+        "search_keywords": "genetics clinical pharmacology hereditary medicine specialist",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/12.png"
+      },
+      {
+        "id": "e56acd4b",
+        "job_id": "family-caregiver-for-the-elderly-helsinki-e56acd4b",
+        "processed": true,
+        "title": "Family Caregiver for the Elderly",
+        "company": "Asiantuntija- ja perhepalvelut Evalia Oy, Keuruu",
+        "job_category": "healthcare",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://evaliapalvelut.fi",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/5f3c34c2-a7cd-4342-8837-07b3aca934c8/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/healthcare/family-caregiver-for-the-elderly-helsinki-e56acd4b",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-08 01:30:50",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "Swedish"
+        ],
+        "meta_description": "Asiantuntija- ja perhepalvelut Evalia Oy, Keuruu is looking for a Family Caregiver for the Elderly in Helsinki. Don't miss this opportunity — apply today.",
+        "description": "Would you like to contribute to the safe and fulfilling daily lives of the elderly in their own homes? Asiantuntija- ja perhepalvelut Evalia Oy is seeking caring and reliable family caregivers for the elderly in the Uusimaa region who are fluent in Finnish and have a genuine interest in the well-being of the elderly. The training is free and does not obligate you to work as a family nurse in the future. If you are responsible, warm, and committed to learning, this could be a meaningful role for you. Applications, including your reasons for applying, place of residence, and contact information, should be submitted by 18.12. to hallinto@evaliapalvelut.fi. Interviews will take place in the capital region on January 4 and 5, 2027.",
+        "what_we_expect": [
+          "You are responsible, warm and reliable.",
+          "You are interested in the well-being of the elderly and working with them.",
+          "You have a desire to learn new things and commit to the role of a family nurse.",
+          "You are ready to consider whether family care could suit your own life situation.",
+          "You have fluent Finnish language skills.",
+          "You live in the Uusimaa region."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "The training is free of charge and does not bind you to work as a family nurse in the future."
+        ],
+        "search_keywords": "family caregiver elderly care training Uusimaa",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/26.png"
+      }
+    ]
   }
 ]
