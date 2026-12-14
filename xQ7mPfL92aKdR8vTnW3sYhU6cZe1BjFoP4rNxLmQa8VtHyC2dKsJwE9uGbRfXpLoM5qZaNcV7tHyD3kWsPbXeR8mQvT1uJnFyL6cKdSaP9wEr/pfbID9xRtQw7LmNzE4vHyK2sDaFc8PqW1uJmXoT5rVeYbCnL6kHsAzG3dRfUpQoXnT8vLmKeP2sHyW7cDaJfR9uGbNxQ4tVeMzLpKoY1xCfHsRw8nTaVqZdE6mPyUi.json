@@ -384422,6 +384422,1281 @@
         "search_keywords": "nurse healthcare development disabilities autism spectrum",
         "display_mode": "fallback",
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/3.png"
+      },
+      {
+        "id": "3ba03973",
+        "job_id": "data-engineer-helsinki-3ba03973",
+        "processed": true,
+        "title": "Data Engineer",
+        "company": "Diakonissalaitos",
+        "job_category": "information-technology",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://rekry.diakonissalaitos.fi/jobs/8812847-data-engineer-diakonissalaitokselle-ja-rinnekodeille",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/73cc06b7-038f-40e6-9b7a-d6065e4493dc/en",
+        "job_employer_email": "anna.eskola@rinnekodit.fi",
+        "job_employer_name": "Anna Eskola",
+        "job_employer_phone_no": "044-7387027",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/information-technology/data-engineer-helsinki-3ba03973",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-18",
+        "scraped_at": "2026-12-08 01:34:48",
+        "open_positions": 1,
+        "salary_range": "salary 4500 - 5500 e/month depending on experie",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Data Engineer role at Diakonissalaitos. Join the team and build your career in Helsinki.",
+        "description": "We are seeking a Data Engineer to join Diakonissalaitos and Rinnekodei in Helsinki, where you will develop our group's knowledge management capabilities by building and maintaining data pipelines, data warehouse solutions, and data models. You will ensure the necessary information is obtained from different systems to support forecasting, decision-making, and the evaluation of our work's impact. Your role involves listening to internal stakeholders, implementing solutions, and collaborating with system suppliers, data pool partners, and colleagues daily. Working in a Microsoft environment, you will use Microsoft Fabric as a data platform and Power BI for analytics and reporting, planning, implementing, maintaining, and further developing the reporting technical database.",
+        "what_we_expect": [
+          "A suitable university degree, e.g. In data processing, statistics, information technology or another relevant field.",
+          "At least 3-5 years of experience in the development and maintenance of data warehouse solutions.",
+          "Strong SQL skills and experience in data modeling.",
+          "Strong Power BI skills.",
+          "Experience in building data pipelines and ETL or ELT processes.",
+          "Experience with Python programming."
+        ],
+        "job_responsibilities": [
+          "Develop our group's knowledge management ability by building and developing data pipelines, data warehouse solutions and data models.",
+          "Ensure that the necessary information is obtained from different systems for reports to support forecasting, decision-making, management and evaluation of the effects of our work.",
+          "Listen to the needs of our internal stakeholders and implement solutions together with those responsible for information.",
+          "Cooperate with system suppliers, our data pool partners and your colleagues on a daily basis.",
+          "Work in a Microsoft environment, where we use Microsoft Fabric as a data platform and Power BI as an analytics and reporting tool.",
+          "Plan, implement, maintain and further develop the reporting technical database."
+        ],
+        "what_we_offer": [
+          "The opportunity to influence how data is used in business management, development and evaluation of the effects of our work.",
+          "The opportunity to build and develop a Microsoft Fabric-based data platform and work with modern technologies.",
+          "A supportive working community and close cooperation with internal customers, experts, data analysts and our partners.",
+          "Versatile occupational health care.",
+          "Extensive leisure accident insurance."
+        ],
+        "search_keywords": "data engineer data pipelines data warehouse solutions data models sql power bi microsoft fabric cloud environments api interfaces",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/10.png"
+      },
+      {
+        "id": "482d44f6",
+        "job_id": "it-project-specialist-kempele-482d44f6",
+        "processed": true,
+        "title": "IT Project Specialist",
+        "company": "Anfra Oy, Kempele",
+        "job_category": "security-and-safety",
+        "jobLocation": [
+          "Kempele",
+          "Oulu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://anfra.teamtailor.com/jobs/8843355-it-project-specialist",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/2852b235-ff39-47fb-b795-799efd726c38/en",
+        "job_employer_email": "marika.vanttila@anfra.fi",
+        "job_employer_name": "Marika Vänttilä",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/security-and-safety/it-project-specialist-kempele-482d44f6",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-20",
+        "scraped_at": "2026-12-08 01:34:48",
+        "open_positions": 1,
+        "salary_range": "Työllistyt Anfralle vakituiseksi ja kokoaikaiseksi työntekijäksi, ja toivomme, että pääsisit aloittamaan mahdollisimman pian. Työskentelet Kempeleen toimipisteellämme, ja etätyö on sovitusti mahdollista. Tehtävään ajateltu palkkaraami on noin 3 500–4 200 €/kk kokemuksestasi riippuen.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Discover a new job opportunity as a IT Project Specialist at Anfra Oy, Kempele in Kempele. Apply now and take the next step in your career.",
+        "description": "Join Anfra Oy as an IT Project Specialist in Kempele, where you'll help users take control of and use tools smartly and safely, manage the end of software abandonment, bring new tools and applications from testing to everyday use, and make surveys and renew operating methods according to needs. You'll take independent responsibility for clearly defined entities such as software shutdown, introduction of a new module, or training entities, and work with people to find out their needs, agree schedules with departments and suppliers, and keep everyone informed about changes and their timing. You'll be employed as a permanent and full-time employee, with the opportunity for remote work, and an expected salary range of €3,500–€4,200/month depending on experience.",
+        "what_we_expect": [
+          "Pulled at least one limited entity such as a software deployment, shutdown, or other development project.",
+          "Understands software and where information comes from and goes.",
+          "Familiar with systematic testing.",
+          "Notices unnecessary steps and defines necessary tools or automation with the help of artificial intelligence.",
+          "Gets along with different people."
+        ],
+        "job_responsibilities": [
+          "Help users take control of and use tools smartly and safely.",
+          "Manage the end of software abandonment in a controlled manner.",
+          "Bring new tools and parts of applications from testing to everyday use.",
+          "Make surveys and renew operating methods according to needs.",
+          "Take independent responsibility for clearly defined entities such as software shutdown, introduction of a new module, or training entities.",
+          "Work with people to find out their needs, agree schedules with departments and suppliers, and keep everyone informed about changes and their timing."
+        ],
+        "what_we_offer": [
+          "Permanent and full-time employment.",
+          "Work at the office in Kempele with possible remote work.",
+          "Expected salary range of €3,500–€4,200/month depending on experience."
+        ],
+        "search_keywords": "IT Project Specialist Kempele security software development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/7.png"
+      },
+      {
+        "id": "daffba09",
+        "job_id": "electricians-for-data-center-project-kouvola-daffba09",
+        "processed": true,
+        "title": "Electricians for Data Center Project",
+        "company": "Mestarit Henkilöstöpalvelut Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Kouvola"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://mestarit.likeit.fi/apply/22648098",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0940a1b2-40ff-4a26-be65-b9764c06acf1/en",
+        "job_employer_email": "prorekrytointi@henkilostomestarit.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/electricians-for-data-center-project-kouvola-daffba09",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-16",
+        "scraped_at": "2026-12-08 01:34:48",
+        "open_positions": 1,
+        "salary_range": "Työtehtävät koostuvat pääasiassa kaapelien vedoista, reitityksistä sekä muista sähköasennustöistä datakeskuskohteessa. Aiempi kokemus sähköasennuksista on tehtävässä menestymisen kannalta tärkeää, ja datakeskus-, teollisuus- tai automaatiokohteissa hankittu kokemus katsotaan eduksi. Työt tehdään lähtökohtaisesti yövuoroissa. Palkka määräytyy kokemuksen ja osaamisen mukaan sähköalan TES:n mukaisesti, 17,42-24,00 €/h sekä urakkapohjat. Reissutyöntekijöille järjestetään majoitus ja päivärahat maksetaan sähköalan TES:n mukaisesti.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Electricians for Data Center Project at Mestarit Henkilöstöpalvelut Oy. Great opportunity in Kouvola — apply now.",
+        "description": "Electricians are needed for a long-term data center project in Ummeljoki, Kouvola. Tasks include pulling cables, routing, and other electrical installation work. Previous experience in electrical installations, especially in data centers, industrial, or automation sites, is beneficial. Night shifts are primarily required. Salary is determined based on experience and skills, ranging from 17.42 to 24.00 €/h, with accommodation provided for travel workers and per diems according to TES. Fluency in Finnish is required, and experience in telecommunication, fire alarm cabling, or hoist work is advantageous. Apply via the attached link with your CV and salary expectations.",
+        "what_we_expect": [
+          "Electrical education.",
+          "Previous experience in electrical installation work.",
+          "A valid work safety and electrical work safety card.",
+          "Careful and safe working technique.",
+          "Fluent Finnish language skills."
+        ],
+        "job_responsibilities": [
+          "Pulling cables.",
+          "Routing and other electrical installation work."
+        ],
+        "what_we_offer": [
+          "Long-term employment in a significant data center project.",
+          "The possibility of employment directly on our client's books.",
+          "Salary depending on experience and skills (17.42-24.00 €/h).",
+          "Accommodation for travel workers and per diems according to TES."
+        ],
+        "search_keywords": "electrician data center installation night shift",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/2.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:34:54",
+    "jobs": [
+      {
+        "id": "906b1f01",
+        "job_id": "element-fitter-tampere-906b1f01",
+        "processed": true,
+        "title": "Element Fitter",
+        "company": "Worker Finland Oy",
+        "job_category": "general-labor-and-manual-work",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://worker.likeit.fi/apply/105139904",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/666a37ea-ea38-46dc-9d63-86a9642e0267/en",
+        "job_employer_email": "eetu.selkee@worker.fi",
+        "job_employer_name": "Eetu Selkee",
+        "job_employer_phone_no": "0442613551",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/general-labor-and-manual-work/element-fitter-tampere-906b1f01",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-13",
+        "scraped_at": "2026-12-08 01:34:54",
+        "open_positions": 1,
+        "salary_range": "Palkkaus työhön kokemuksen ja toimenkuvan mukaan noin 17-21 €/h",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Worker Finland Oy is hiring a Element Fitter in Tampere. Explore the job responsibilities, benefits, and apply today.",
+        "description": "We are seeking skilled Element Fitters, Iron Fitters, and Mold Pipe Workers for versatile tasks in Tampere/Pirkanmaa. Ideal candidates will have previous experience in reinforcement, mold making, support work, and casting tasks, as well as the ability to read pictures and work independently. A valid occupational safety card and a good work attitude are required. The salary ranges from €17-21/hour based on experience. The use of your own car is considered an advantage. APPLY FOR THIS JOB! Submit your application by clicking the search button. Jobs may be available on a fast schedule, so submit your application soon!",
+        "what_we_expect": [
+          "Previous experience in similar jobs.",
+          "A valid occupational safety card.",
+          "A good attitude towards doing work."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "The possibility of using your own car is considered an advantage."
+        ],
+        "search_keywords": "element fitter iron fitter mold piper construction worker",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/13.png"
+      },
+      {
+        "id": "029650f2",
+        "job_id": "electricity-bid-calculator-espoo-029650f2",
+        "processed": true,
+        "title": "Electricity Bid Calculator",
+        "company": "Mestarit Henkilöstöpalvelut Oy",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://mestarit.likeit.fi/apply/23346809",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f796b58b-9f6f-4b5c-b0f0-be530f9cd45a/en",
+        "job_employer_email": "prorekrytointi@henkilostomestarit.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/electricity-bid-calculator-espoo-029650f2",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-16",
+        "scraped_at": "2026-12-08 01:34:54",
+        "open_positions": 1,
+        "salary_range": "salary expectations via the attached applicatio",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Electricity Bid Calculator role at Mestarit Henkilöstöpalvelut Oy. Join the team and build your career in Espoo.",
+        "description": "Are you an electrical professional with a passion for numbers and a desire to contribute to significant renovation projects? Mestarit Henkilöstöpalvelut Oy is seeking a dynamic and innovative electricity price calculator to join our growing team in the capital region. This permanent, full-time position offers opportunities to work on various sites, including office and production buildings, and to expand your skills through training and open collaboration. If you have an education in the electrical field, experience in calculating electrical contracts, good IT skills, a willingness to learn, and excellent communication skills, we encourage you to apply. Your contribution will be valued, and you will have the chance to influence the company's success and development.",
+        "what_we_expect": [
+          "Suitable education in the electrical field.",
+          "Experience in calculating electrical contracts.",
+          "Good IT skills.",
+          "Willingness to learn and innovativeness.",
+          "Good communication skills."
+        ],
+        "job_responsibilities": [
+          "Suitable education: You have an education in the electrical field, which gives you a solid foundation for tender calculation tasks."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "electricity bid calculator engineering electrical professional",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/3.png"
+      },
+      {
+        "id": "0e0fd59d",
+        "job_id": "axemancarpenter-lempäälä-0e0fd59d",
+        "processed": true,
+        "title": "Axeman/Carpenter",
+        "company": "Worker Finland Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Lempäälä",
+          "Nokia",
+          "Pirkkala",
+          "Tampere",
+          "Ylöjärvi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://worker.likeit.fi/apply/105140019",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/c259fa72-ed2d-45c1-bcb6-fae1d88411a1/en",
+        "job_employer_email": "eetu.selkee@worker.fi",
+        "job_employer_name": "Eetu Selkee",
+        "job_employer_phone_no": "0442613551",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/axemancarpenter-lempäälä-0e0fd59d",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-13",
+        "scraped_at": "2026-12-08 01:34:54",
+        "open_positions": 1,
+        "salary_range": "Oletko sinä rakennusalan kokenut konkari ja haet uusia mahdollisuuksia niin uudisrakentamisen, kuin myös saneerausrakentamisen puolelta? Mikäli vaihtelevat työkohteet ja kilpailukykyinen palkkaus kiinnostaa 17-21 €/h , laitathan hakemusta tulemaan ja jutellaan lisää.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Axeman/Carpenter at Worker Finland Oy in Lempäälä. Apply now and take the next step in your career.",
+        "description": "Worker Finland Oy is seeking experienced axemen and carpenters for various construction sites in Pirkanmaa, including new construction and renovation projects in Lempäälä, Nokia, Pirkkala, Tampere, and Ylöjärvi. We offer a competitive hourly rate of 17-21 €/h, flexible work arrangements, and a permanent, full-time position. Requirements include extensive experience in the construction industry, a good attitude, and a valid occupational safety card. Having your own car and tools is an advantage. We provide good work clothes and equipment, and assist in obtaining necessary cards. Apply now if you are passionate about construction and eager for new opportunities.",
+        "what_we_expect": [
+          "Previous extensive experience in the construction industry.",
+          "Good attitude.",
+          "A valid occupational safety card.",
+          "Being able to use your own car is also a plus."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Salary according to TES or better, which is always paid on time.",
+          "Good work clothes and other equipment needed for work.",
+          "Help in acquiring cards needed at work."
+        ],
+        "search_keywords": "axeman carpenter construction Pirkanmaa job opportunity",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/28.png"
+      },
+      {
+        "id": "1621ba64",
+        "job_id": "carpenter-juupajoki-1621ba64",
+        "processed": true,
+        "title": "Carpenter",
+        "company": "Worker Finland Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Juupajoki",
+          "Lempäälä",
+          "Nokia",
+          "Pirkkala",
+          "Sastamala",
+          "Tampere",
+          "Ylöjärvi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://worker.likeit.fi/apply/105140151",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0b792994-bd53-4c2f-9d2e-9eb13fb73951/en",
+        "job_employer_email": "eetu.selkee@worker.fi",
+        "job_employer_name": "Eetu Selkee",
+        "job_employer_phone_no": "0442613551",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/carpenter-juupajoki-1621ba64",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-13",
+        "scraped_at": "2026-12-08 01:34:54",
+        "open_positions": 1,
+        "salary_range": "* TESin mukaisen tai sitä paremman palkan, joka maksetaan aina ajallaan. [Tässä työssä tuntipalkkasi asettuu 17-23 €/h euron välille, ja se määritellään osaamisesi ja kokemuksesi mukaan.]",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Worker Finland Oy is hiring a Carpenter in Juupajoki. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Worker Finland Oy is seeking experienced carpenters for various construction sites in Pirkanmaa, including new construction and renovation projects for single-family houses, townhouses, and apartment buildings. Responsibilities include building the end result according to provided pictures as part of a team, with opportunities for self-initiated work and support from helpers. Requirements are at least 5 years of carpentry experience, a good attitude, a valid work safety card, and the ability to read construction and architectural drawings. A B driver's license and own car are advantages. Offered are a competitive salary between €17-23/h, good work clothes and equipment, and assistance in obtaining necessary work cards.",
+        "what_we_expect": [
+          "At least 5 years of carpentry work experience.",
+          "Good attitude and self-initiated approach to work.",
+          "Valid work safety card, over 18 years old.",
+          "Ability to read construction and architectural drawings.",
+          "Previous experience and B driver's license as an advantage.",
+          "Own car as an advantage."
+        ],
+        "job_responsibilities": [
+          "Build the end result according to the pictures as part of the team."
+        ],
+        "what_we_offer": [
+          "Salary according to TES or better, which is always paid on time.",
+          "Good work clothes and other equipment needed for work.",
+          "Help in acquiring cards needed at work."
+        ],
+        "search_keywords": "carpenter construction experience Pirkanmaa",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/6.png"
+      },
+      {
+        "id": "56b8a124",
+        "job_id": "electrical-designer-for-data-center-projects-helsinki-56b8a124",
+        "processed": true,
+        "title": "Electrical Designer for Data Center Projects",
+        "company": "Mestarit Henkilöstöpalvelut Oy",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://mestarit.likeit.fi/apply/22801988",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/fa1aa59d-b641-4b67-ba02-123bb9438b25/en",
+        "job_employer_email": "prorekrytointi@henkilostomestarit.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/electrical-designer-for-data-center-projects-helsinki-56b8a124",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-16",
+        "scraped_at": "2026-12-08 01:34:54",
+        "open_positions": 1,
+        "salary_range": "salary and comprehensive employee benefits * A",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Electrical Designer for Data Center Projects at Mestarit Henkilöstöpalvelut Oy in Helsinki.",
+        "description": "We are seeking an experienced electrical designer to join our growing data center expertise team in Helsinki. This full-time, permanent position offers the opportunity to participate in challenging data center projects, collaborate with customers and project teams, and develop your career towards project management roles. Key requirements include a few years of experience in electrical design, appropriate technical education, proficiency in MagiCAD, and the ability to work independently. Revit knowledge is a plus. As a member of our expert and supportive work community, you will contribute to versatile and technically interesting projects, with the chance to advance and grow in a stable and responsible environment.",
+        "what_we_expect": [
+          "A few years of experience in electrical design.",
+          "Appropriate technical education (e.g. Electrical engineer).",
+          "Good knowledge of MagiCAD.",
+          "Ability to work independently and take responsibility for your own work.",
+          "Interest in projects and a desire to increase your responsibilities.",
+          "Revit knowledge is considered an advantage."
+        ],
+        "job_responsibilities": [
+          "Participate in the electrical design of demanding data center projects in cooperation with customers, project teams and other stakeholders."
+        ],
+        "what_we_offer": [
+          "Versatile and technically interesting data center projects.",
+          "The possibility to advance in the career towards the tasks of a project manager.",
+          "The support of an expert and approachable work community.",
+          "Competitive salary and comprehensive employee benefits.",
+          "A stable and responsible employer and the opportunity for long-term career development."
+        ],
+        "search_keywords": "electrical designer data center projects Helsinki experience technical education MagiCAD Revit project manager",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/7.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:34:55",
+    "jobs": [
+      {
+        "id": "2d10ef8f",
+        "job_id": "caregiver-for-permanent-employment-viitasaari-2d10ef8f",
+        "processed": true,
+        "title": "Caregiver for Permanent Employment",
+        "company": "Mehiläinen Oy",
+        "job_category": "social-care-services",
+        "jobLocation": [
+          "Viitasaari"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://mehilainen.wd103.myworkdayjobs.com/tyomarkkinatori_careers/job/Viitasaari-Keskitie/Lhihoitaja-vakituiseen-tysuhteeseen-Viitasaarelle--Mehilinen-kotihoito_R0046731/apply",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/85854f35-d286-4231-9da0-77fc5c663128/en",
+        "job_employer_email": "kirsi.nuutinen@mehilainen.fi",
+        "job_employer_name": "Kirsi Nuutinen",
+        "job_employer_phone_no": "+358407564997",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/social-care-services/caregiver-for-permanent-employment-viitasaari-2d10ef8f",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-16",
+        "scraped_at": "2026-12-08 01:34:55",
+        "open_positions": 1,
+        "salary_range": "Palkkaus: Kotihoidossamme noudatetaan yksityisen sosiaalipalvelualan työehtosopimusta. Lähihoitaja G22 muu Suomi kokemusvuosista riippuen 15,50 € - 17,55 € / h (kuukausipalkka vastaavasti kokemuksen mukaan). Palkan maksetaan tes:n mukaiset lisät.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Caregiver for Permanent Employment at Mehiläinen Oy in Viitasaari. Check the requirements and apply today.",
+        "description": "Mehiläinen Oy is seeking a committed and professional home care nurse for permanent employment in Viitasaari. As part of our warm working community, you will support customers in maintaining a safe, high-quality, and independent life in their own homes. Requirements include valid medical licenses (LOVE) or readiness to obtain them, a B driver's license, a valid hygiene passport, a personable and responsible approach to work, and fluent Finnish language skills. A nursing degree and Valvira's Julkiterhikki registration are advantageous. We offer comprehensive training and meaningful work, ensuring a supportive and flexible environment. If you share our passion for helping others, apply through our recruitment process.",
+        "what_we_expect": [
+          "Valid medical licenses (LOVE) or readiness to carry them out at the beginning of the employment relationship.",
+          "B driver's license.",
+          "A valid hygiene passport.",
+          "A personable, self-initiated and responsible approach to work.",
+          "Fluent Finnish language skills.",
+          "A nursing degree."
+        ],
+        "job_responsibilities": [
+          "Good orientation: We ensure that you can safely and smoothly get to grips with your work tasks with a comprehensive orientation."
+        ],
+        "what_we_offer": [
+          "We offer you.",
+          "Opportunities for training: We invest in developing your skills and offer versatile training opportunities within Mehiläinen."
+        ],
+        "search_keywords": "caregiver home care viitasaari permanent employment nursing degree",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/18.png"
+      },
+      {
+        "id": "afe9fce4",
+        "job_id": "early-childhood-education-teacher-turku-afe9fce4",
+        "processed": true,
+        "title": "Early Childhood Education Teacher",
+        "company": "Turun kaupunki",
+        "job_category": "education",
+        "jobLocation": [
+          "Turku"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/TKU00-40-1666-26/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/4b8914b7-f412-42cf-9539-d83a74ff231f/en",
+        "job_employer_email": "etunimi.sukunimi@edu.turku.fi",
+        "job_employer_name": "Rinna Laaksonen",
+        "job_employer_phone_no": "0449075811",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/early-childhood-education-teacher-turku-afe9fce4",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-21",
+        "scraped_at": "2026-12-08 01:34:55",
+        "open_positions": 1,
+        "salary_range": "3 103,93 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Turun kaupunki is hiring a Early Childhood Education Teacher in Turku. Explore the job responsibilities, benefits, and apply today.",
+        "description": "We are seeking a warm-hearted, enthusiastic early childhood education teacher for Pääskyvuori daycare center in Turku, with a permanent full-time position until January 7, 2027. The ideal candidate will have a positive work attitude, the ability to see children's everyday lives through possibilities, and a strong interest in developing high-quality pedagogy. Responsibilities include planning, implementing, and evaluating pedagogical activities, considering individual child growth and development, and fostering cooperation with guardians and the team. The role offers a supportive work community, opportunities for personal development, and a safe, encouraging atmosphere. If you share our values and are passionate about early childhood education, we encourage you to apply.",
+        "what_we_expect": [
+          "A positive work attitude.",
+          "The ability to see a child's everyday life through possibilities.",
+          "An interest in developing high-quality pedagogy.",
+          "Good interaction and teamwork skills.",
+          "A sensitive and child-oriented work approach."
+        ],
+        "job_responsibilities": [
+          "The pedagogical activities of the children's group and its planning, implementation and evaluation.",
+          "Considering the child's individual growth, development and learning.",
+          "Cooperation with guardians and the rest of the team."
+        ],
+        "what_we_offer": [
+          "The support of a warm-hearted and professional work community.",
+          "The opportunity to influence the development of your own work and pedagogy.",
+          "Clear operating models and a safe and encouraging work atmosphere.",
+          "The personnel benefits of the city of Turku.",
+          "The opportunity to train."
+        ],
+        "search_keywords": "early childhood education teacher preschool daycare center pedagogy",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/26.png"
+      },
+      {
+        "id": "416b32a8",
+        "job_id": "security-systems-designer-helsinki-416b32a8",
+        "processed": true,
+        "title": "Security Systems Designer",
+        "company": "Mestarit Henkilöstöpalvelut Oy",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://mestarit.likeit.fi/apply/23017708",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/c8dfbfdc-a9e6-4dbb-bb91-82827cb78088/en",
+        "job_employer_email": "prorekrytointi@henkilostomestarit.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/security-systems-designer-helsinki-416b32a8",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-16",
+        "scraped_at": "2026-12-08 01:34:55",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Mestarit Henkilöstöpalvelut Oy as a Security Systems Designer and grow your career in Helsinki. Check the job details and apply now.",
+        "description": "We are seeking an experienced Security Systems Designer to join versatile real estate projects in Helsinki. As a key member of our team, you will be responsible for planning and expert tasks related to electrical, telecommunication, and security systems across various real estate sites. This role requires close cooperation with customers, contractors, and other project parties, offering you the chance to have a tangible impact on the implementation of security solutions for diverse buildings such as residential properties, business premises, educational institutions, hospital environments, and industrial buildings.",
+        "what_we_expect": [
+          "Education suitable for the position (for example electrical engineer, engineer AMK or master's degree in engineering).",
+          "Previous experience in the design of security systems and related equipment.",
+          "Good oral and written Finnish language skills; knowledge of English is a plus.",
+          "Hands-on experience with design software such as AutoCAD, MagiCAD and Revit."
+        ],
+        "job_responsibilities": [
+          "Responsible for the planning and expert tasks of electrical, telecommunication and especially security systems for various real estate sites."
+        ],
+        "what_we_offer": [
+          "The opportunity to develop and grow in the task according to your own strengths and experience.",
+          "Varied and challenging projects that support expanding your skills.",
+          "Training and introduction to design software such as MagiCAD and Revit.",
+          "A relaxed and approachable work community where decision-making takes place close to the Teams.",
+          "The opportunity to participate in projects in other areas as well.",
+          "Flexible work arrangements and employer support for balancing work and free time."
+        ],
+        "search_keywords": "security systems designer electrical engineering telecommunication design software",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/22.png"
+      },
+      {
+        "id": "09cb322b",
+        "job_id": "novice-construction-worker-tampere-09cb322b",
+        "processed": true,
+        "title": "Novice Construction Worker",
+        "company": "Worker Finland Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://worker.likeit.fi/apply/106736015",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/2d3b57f7-4236-411b-9328-70999eb6d125/en",
+        "job_employer_email": "",
+        "job_employer_name": "Ville Pihlajamäki",
+        "job_employer_phone_no": "0442494295",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/novice-construction-worker-tampere-09cb322b",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-13",
+        "scraped_at": "2026-12-08 01:34:55",
+        "open_positions": 1,
+        "salary_range": "* TESin mukaisen tai sitä paremman palkan, joka maksetaan aina ajallaan. Tässä työssä tuntipalkkasi asettuu 13-15 €/h välille, ja se määritellään osaamisesi ja kokemuksesi mukaan.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Novice Construction Worker role at Worker Finland Oy. Join the team and build your career in Tampere.",
+        "description": "Worker Finland Oy is seeking a Novice Construction Worker to gain experience in the construction industry at various sites in Pirkanmaa. This full-time, permanent position offers a salary of €13-15/h, contingent on skills and experience, paid on time. Requirements include a valid work safety card and the ability to use a personal car. Ideal candidates will have a good attitude, self-initiative, and a willingness to work independently and as part of a team. Good work clothes and necessary equipment will be provided. Apply now to join a company that values personal service and supports its employees.",
+        "what_we_expect": [
+          "Good attitude and self-initiated approach to work.",
+          "Work safety card.",
+          "Pluses Driving license and own car."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Salary according to TES or better, which is always paid on time.",
+          "Good work clothes and other equipment needed for work."
+        ],
+        "search_keywords": "construction worker experience Pirkanmaa",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/16.png"
+      },
+      {
+        "id": "771ecc97",
+        "job_id": "technical-property-manager-espoo-771ecc97",
+        "processed": true,
+        "title": "Technical Property Manager",
+        "company": "Mestarit Henkilöstöpalvelut Oy",
+        "job_category": "property-and-real-estate",
+        "jobLocation": [
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://mestarit.likeit.fi/apply/23346790",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ce6dc066-0e24-4818-bd95-dd88653557ed/en",
+        "job_employer_email": "prorekrytointi@henkilostomestarit.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/property-and-real-estate/technical-property-manager-espoo-771ecc97",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-16",
+        "scraped_at": "2026-12-08 01:34:55",
+        "open_positions": 1,
+        "salary_range": "salary If you are interested in the position, p",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Technical Property Manager at Mestarit Henkilöstöpalvelut Oy in Espoo. Apply now and take the next step in your career.",
+        "description": "We are seeking a Technical Property Manager to join our dynamic team at Mestarit Henkilöstöpalvelut Oy in Espoo. As a technical property manager, you will be responsible for daily maintenance of the shopping center's premises and responding to service requests. Occasional driving with machines, such as Kramer or Wille, is required. The ideal candidate will have appropriate education in fields like electrical or plumbing, previous experience in similar roles, a B driver's license, and a genuine interest in the field. A brisk attitude and willingness to learn are also essential. We offer a permanent employment relationship for the right candidate and an engaging work environment. Competitive hourly wages based on Finnish collective agreements are provided.",
+        "what_we_expect": [
+          "Appropriate education (e.g. Electrical or plumbing).",
+          "Previous work experience in similar positions.",
+          "B driver's license.",
+          "A genuine interest in the field as well as a brisk attitude and ability to learn.",
+          "Experience using Kramer or Wille."
+        ],
+        "job_responsibilities": [
+          "Work related to the daily maintenance of the shopping center's premises.",
+          "Respond to service requests.",
+          "Occasional driving with machines, including experience driving a Kramer or Wille."
+        ],
+        "what_we_offer": [
+          "For a good worker, the possibility of a permanent employment relationship.",
+          "Interesting work in an energetic and comfortable work community."
+        ],
+        "search_keywords": "technical property manager maintenance service requests driving experience",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/4.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:34:57",
+    "jobs": [
+      {
+        "id": "fe3a8e53",
+        "job_id": "full-or-part-time-taxi-driver-espoo-fe3a8e53",
+        "processed": true,
+        "title": "Full or Part-Time Taxi Driver",
+        "company": "Nordlink Henkilöstövuokraus Oy, Helsinki",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/05109d8f-22a3-4926-9b9c-4594add0022c/en",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/05109d8f-22a3-4926-9b9c-4594add0022c/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/full-or-part-time-taxi-driver-espoo-fe3a8e53",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-12",
+        "scraped_at": "2026-12-08 01:34:57",
+        "open_positions": 1,
+        "salary_range": "Salary 40% of the VAT 0 cash register of the sh",
+        "workTime": "Full-time",
+        "continuityOfWork": "Seasonal work",
+        "language_requirements": [
+          "Finnish",
+          "Swedish",
+          "English"
+        ],
+        "meta_description": "Get started in a new job as a Full or Part-Time Taxi Driver at Nordlink Henkilöstövuokraus Oy, Helsinki in Espoo. Check the requirements and apply today.",
+        "description": "TAXI HELSINKI is seeking full or part-time drivers to join our growing team in Espoo, Helsinki, and Vantaa. Drive a Tesla Model Y through Taksi Helsinki, Kela, and MPK rides, with flexible working hours that suit your lifestyle. Enjoy a direct employment relationship, a monthly holiday allowance, and the entire tip from customers. Start with Bolt and Uber brokerage and transition to Taksi Helsinki when you obtain your driver card. Nordlink Henkilöstövuokraus Oy offers a unique opportunity to be part of a forward-thinking company that values reliability, professionalism, and teamwork. Send us a message to apply and start your journey with us.",
+        "what_we_expect": [
+          "A good attitude.",
+          "Reliability.",
+          "Professionalism.",
+          "Teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "A Tesla Model Y to drive.",
+          "A Taksi Helsinki driver card.",
+          "A monthly holiday allowance.",
+          "The opportunity to start with Bolt and Uber brokerage and switch to Taksi Helsinki when the card is completed.",
+          "A direct employment relationship with no invoicing or B2B.",
+          "The entire tip left by the customer remains with the driver."
+        ],
+        "search_keywords": "taxi driver part-time full-time transportation logistics",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/9.png"
+      },
+      {
+        "id": "3c3e23cd",
+        "job_id": "taxi-driver-uber-bolt-espoo-3c3e23cd",
+        "processed": true,
+        "title": "Taxi Driver, Uber & Bolt",
+        "company": "Nordlink Henkilöstövuokraus Oy, Helsinki",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b23c81e2-6f2c-4d11-8dd4-9fff548b77d3/en",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b23c81e2-6f2c-4d11-8dd4-9fff548b77d3/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/taxi-driver-uber-bolt-espoo-3c3e23cd",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-12",
+        "scraped_at": "2026-12-08 01:34:57",
+        "open_positions": 1,
+        "salary_range": "Salary 40% of the time (VAT 0) + monthly holida",
+        "workTime": "Full-time",
+        "continuityOfWork": "Seasonal work",
+        "language_requirements": [
+          "Swedish",
+          "English",
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Taxi Driver, Uber & Bolt at Nordlink Henkilöstövuokraus Oy, Helsinki in Espoo.",
+        "description": "Taxi drivers are needed for Uber and Bolt operations in Espoo, offering full-time seasonal work with a fleet of electric and hybrid cars from 2022-2023. Requirements include a B driver's license from Finland or an EU/EEA country issued at least a year ago, sufficient Finnish language skills, and reliability. Day and night shifts are available, with a salary of 40% of the time (VAT 0) plus a monthly holiday allowance. Guidance through the system, charging, and washing places are provided, along with a familiarization drive. Experience is advantageous but not necessary, and the entire tip remains with the driver. Nordlink Henkilöstövuokraus Oy, a growing Finnish service industry company, offers support and a flexible work environment.",
+        "what_we_expect": [
+          "B driver's license issued in Finland or another EU/EEA country at least one year ago.",
+          "Finnish at a sufficient speaking level.",
+          "Reliability and a service attitude."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Salary 40% of the time (VAT 0) + monthly holiday allowance.",
+          "Day and night shifts available.",
+          "Fleet of electric and hybrid cars model year 2022–2023.",
+          "Guidance through the system, charging and washing places.",
+          "Familiarization drive and support to get up to speed."
+        ],
+        "search_keywords": "taxi driver uber bolt espoo finland driving job",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      },
+      {
+        "id": "e528107d",
+        "job_id": "diamond-driller-tampere-e528107d",
+        "processed": true,
+        "title": "Diamond Driller",
+        "company": "Wulff Works Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/34008891",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/473ab83a-67c9-4c31-9bce-370b338e7610/en",
+        "job_employer_email": "jan-henrik.hirvonen@wulff.fi",
+        "job_employer_name": "Jan-Henrik Hirvonen",
+        "job_employer_phone_no": "0417325355",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/diamond-driller-tampere-e528107d",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-08 01:34:57",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä rakennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 15,55-19,93 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Diamond Driller at Wulff Works Oy in Tampere. Apply now and take the next step in your career.",
+        "description": "Wulff Works Oy is seeking a professional diamond driller to join our team in Tampere. As a diamond driller, you will perform various drilling and sawing tasks at construction and renovation sites, including precise work on concrete, stone, and brick. We are looking for someone with previous experience in diamond drilling or similar tasks, the ability to work independently and accurately, good physical condition, and a valid driver's license (B). The position is full-time and permanent, offering the opportunity for long-term employment and skill development within a supportive team environment. Salary is determined according to the TES of the construction industry, ranging from €15.55-19.93/h based on the employee's skill level.",
+        "what_we_expect": [
+          "Previous experience in diamond drilling or similar tasks in the construction industry.",
+          "Ability to work independently and accurately.",
+          "Good physical condition and readiness to work in varying conditions.",
+          "Driver's license (B) and ability to travel to construction sites."
+        ],
+        "job_responsibilities": [
+          "Performing various diamond drilling and sawing works at construction and renovation sites."
+        ],
+        "what_we_offer": [
+          "The possibility of a long-term employment relationship.",
+          "The opportunity to develop your skills and grow in the field.",
+          "The support of a nice and competent team."
+        ],
+        "search_keywords": "diamond driller construction drilling sawing",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/1.png"
+      },
+      {
+        "id": "0b2f3f37",
+        "job_id": "carpenter-tampere-0b2f3f37",
+        "processed": true,
+        "title": "Carpenter",
+        "company": "Wulff Works Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/34008933",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f9cb726e-244a-41c7-a8d8-288075ba3d95/en",
+        "job_employer_email": "jan-henrik.hirvonen@wulff.fi",
+        "job_employer_name": "Jan-Henrik Hirvonen",
+        "job_employer_phone_no": "0417325355",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/carpenter-tampere-0b2f3f37",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-08 01:34:57",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä rakennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 17,12-19,93 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Carpenter role at Wulff Works Oy. Join the team and build your career in Tampere.",
+        "description": "Wulff Works Oy is seeking a skilled and motivated carpenter to join our team in Tampere. Ideal candidates will have previous experience in carpentry work, construction industry education, and the ability to read and interpret construction drawings. Strong physical condition and a readiness to work in various conditions are essential, along with accuracy, initiative, and good problem-solving skills. Good teamwork and customer orientation are also required. Responsibilities include construction of foundations, walls, and roofs, repair and renewal of roof structures, window and door installations, furniture installations, and various types of carpentry and construction. The salary is determined in the position according to the TES of the construction industry, with a range of €17.12-19.",
+        "what_we_expect": [
+          "Previous experience in carpentry work.",
+          "Construction industry education or similar work experience.",
+          "Ability to read and interpret construction drawings.",
+          "Good physical condition and readiness to work in varying conditions.",
+          "Accuracy, initiative and good problem-solving skills.",
+          "Good teamwork skills and customer orientation."
+        ],
+        "job_responsibilities": [
+          "Construction of foundations, walls and roofs.",
+          "Repair and renewal of roof structures.",
+          "Window and door installations.",
+          "Furniture installations and finishing works.",
+          "Various types of carpentry and construction."
+        ],
+        "what_we_offer": [
+          "The opportunity to develop your skills in versatile projects.",
+          "A pleasant and encouraging work community.",
+          "Necessary tools."
+        ],
+        "search_keywords": "carpenter construction carpentry foundation roof",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/9.png"
+      },
+      {
+        "id": "5acc8d8a",
+        "job_id": "electrician-tampere-5acc8d8a",
+        "processed": true,
+        "title": "Electrician",
+        "company": "Wulff Works Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/34008828",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/88832d7a-1928-4b12-9af1-3a27a4cd5c73/en",
+        "job_employer_email": "jan-henrik.hirvonen@wulff.fi",
+        "job_employer_name": "Jan-Henrik Hirvonen",
+        "job_employer_phone_no": "0417325355",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/electrician-tampere-5acc8d8a",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-08 01:34:57",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä sähköistys- ja sähköasennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 15,90-21,91 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Electrician role at Wulff Works Oy. Join the team and build your career in Tampere.",
+        "description": "We are seeking a competent and motivated electrician to join our team at Wulff Works Oy in Tampere. This full-time, permanent position involves electrical installations at construction sites and requires the ability to work independently and in a team. Key responsibilities include electrical installations and ensuring smooth project progress through effective cooperation with the team. Previous experience with electrical installations, the ability to read and interpret electrical plans, good physical condition, and customer service skills are essential. Valid work safety cards are required. We offer opportunities for professional development, a dynamic work environment, and the potential for long-term employment. Apply now through our AI assistant or by clicking the search button.",
+        "what_we_expect": [
+          "Industry training.",
+          "Ability to read and interpret electrical plans.",
+          "Good physical condition and readiness to work in different locations.",
+          "Customer service mentality and good interaction skills.",
+          "Valid work safety card and electrical work safety card."
+        ],
+        "job_responsibilities": [
+          "Electrical installations at construction sites.",
+          "Cooperation with the team in the smooth progress of projects."
+        ],
+        "what_we_offer": [
+          "Opportunity for professional development and training.",
+          "A changing work environment.",
+          "Possibility of a long-term employment relationship."
+        ],
+        "search_keywords": "electrician installation maintenance construction",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/12.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:34:58",
+    "jobs": [
+      {
+        "id": "6376a8c3",
+        "job_id": "construction-worker-loimaa-6376a8c3",
+        "processed": true,
+        "title": "Construction Worker",
+        "company": "Wulff Works Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Loimaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/65559764",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/516c4911-33c4-4337-a42a-15cd0d1d755b/en",
+        "job_employer_email": "jan-henrik.hirvonen@wulff.fi",
+        "job_employer_name": "Jan-Henrik Hirvonen",
+        "job_employer_phone_no": "0417325355",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-worker-loimaa-6376a8c3",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-08 01:34:58",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä rakennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on noin 15-19 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Wulff Works Oy as a Construction Worker and grow your career in Loimaa. Check the job details and apply now.",
+        "description": "Wulff Works Oy is seeking a competent and motivated construction worker for a permanent, full-time position in Loimaa. This role involves various construction works and requires cooperation with the team to ensure smooth project progress. Applicants should have a valid occupational safety card and previous experience in construction, as well as the ability to interpret construction drawings and use tools. The salary is determined according to the TES of the construction industry, ranging from approximately €15-19/h based on the employee's skill level. If you are interested, apply directly through the provided link or your CV. Join Wulff Works Oy and be part of a company that values a successful employee experience.",
+        "what_we_expect": [
+          "Valid occupational safety card."
+        ],
+        "job_responsibilities": [
+          "Various construction works.",
+          "Cooperation with the team in the smooth progress of projects."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "construction worker, construction, Loimaa, Wulff Works, staffing",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/15.png"
+      },
+      {
+        "id": "c18a39f3",
+        "job_id": "work-manager-kempele-c18a39f3",
+        "processed": true,
+        "title": "Work Manager",
+        "company": "Anfra Oy, Kempele",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Kempele",
+          "Oulu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://anfra.teamtailor.com/jobs/8843246-tyopaallikko",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/fcc8d244-0cf2-4647-9825-2e7bd2324c8e/en",
+        "job_employer_email": "teemu.kangas@anfra.fi",
+        "job_employer_name": "Teemu Kangas",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/work-manager-kempele-c18a39f3",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-03",
+        "scraped_at": "2026-12-08 01:34:58",
+        "open_positions": 1,
+        "salary_range": "Tehtävään ajateltu palkkaraami on noin 5500 - 8000 €/kk + bonukset. Voit tutustua lisäksi hyviin arkea tukeviin työsuhde-etuihimme urasivuiltamme.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Start your next job as a Work Manager at Anfra Oy, Kempele. Great opportunity in Kempele — apply now.",
+        "description": "Join Anfra as a work manager at our office in Kempele! You will manage and supervise designated work sites, coordinate project entities, monitor quality and safety issues, and support sales and contract negotiations. With at least five years of experience in the construction industry, especially in concrete and earthen construction, and a good understanding of site management, you will thrive in this role. Fluent in Finnish and English, with a willingness to travel for long day trips and overnight stays, you will be part of a fast-paced and rewarding environment. Comprehensive orientation and opportunities for growth await you at Anfra, where fun, openness, robustness, and care are core values. The salary range is around 5500 - 8000 €/month + bonuses.",
+        "what_we_expect": [
+          "At least five years of experience in the construction industry.",
+          "Good understanding of site management.",
+          "Strong grasp and continuous desire to develop for foreman work.",
+          "Clever IT skills.",
+          "Fluency in Finnish and English.",
+          "Good attitude and willingness to work with different stakeholders."
+        ],
+        "job_responsibilities": [
+          "Manage and supervise designated work sites.",
+          "Coordinate project entities.",
+          "Monitor quality and safety issues.",
+          "Monitor schedules and budgets.",
+          "Support sales.",
+          "Participate in contract negotiations."
+        ],
+        "what_we_offer": [
+          "Comprehensive orientation.",
+          "Good employment benefits.",
+          "Opportunities for growth and development.",
+          "Work in a fast-paced and rewarding environment.",
+          "Fun, openness, robustness, and care as values in the company."
+        ],
+        "search_keywords": "work manager construction site management project coordination",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/8.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:34:59",
+    "jobs": [
+      {
+        "id": "c6dd364e",
+        "job_id": "car-mechanic-nurmijärvi-c6dd364e",
+        "processed": true,
+        "title": "Car Mechanic",
+        "company": "VPS Teollisuuspalvelut Etelä-Suomi",
+        "job_category": "technical-services",
+        "jobLocation": [
+          "Nurmijärvi"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://vps.likeit.fi/apply/13158773",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e95c2597-128d-49e6-b722-aa275a632cd0/en",
+        "job_employer_email": "john.bjugg@vps.fi",
+        "job_employer_name": "John Bjugg",
+        "job_employer_phone_no": "+358407095556",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/technical-services/car-mechanic-nurmijärvi-c6dd364e",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-08 01:34:59",
+        "open_positions": 1,
+        "salary_range": "salary expectations today by filling out the ap",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Car Mechanic role at VPS Teollisuuspalvelut Etelä-Suomi. Join the team and build your career in Nurmijärvi.",
+        "description": "We are seeking a competent and energetic car mechanic to join our team in Nurmijärvi. As a key member of our multi-brand repair shop, you will maintain and repair a wide range of cars, as well as assist in the dismantling and assembly work of the body repair shop. Success in this role requires extensive knowledge of car repair, previous experience in a multi-brand repair shop, self-initiative, and problem-solving ability. We value a brisk and independent approach to work, a positive attitude, and a commitment to long-term employment. The position is full-time and permanent, with a competitive hourly wage based on Finnish collective agreements. Applications, including CV and salary expectations, should be submitted via our website.",
+        "what_we_expect": [
+          "Extensive knowledge of car repair.",
+          "Previous experience working in a multi-brand repair shop.",
+          "Self-initiative and problem-solving ability.",
+          "A brisk and independent approach to work.",
+          "A good attitude.",
+          "The desire to commit to a long-term employment relationship."
+        ],
+        "job_responsibilities": [
+          "Maintain and repair a wide range of cars of different brands.",
+          "Assist in the dismantling and assembly work of the body repair shop."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "car mechanic repair shop Nurmijärvi Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/30.png"
+      },
+      {
+        "id": "1cae432e",
+        "job_id": "inside-sales-channel-sales-administrator-espoo-1cae432e",
+        "processed": true,
+        "title": "Inside Sales & Channel Sales Administrator",
+        "company": "aTalent Recruiting Oy, Helsinki",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://emp.jobylon.com/applications/jobs/401811/create/",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/366e0555-5f57-499a-beb6-075909d00e27/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/inside-sales-channel-sales-administrator-espoo-1cae432e",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-20",
+        "scraped_at": "2026-12-08 01:34:59",
+        "open_positions": 1,
+        "salary_range": "Salary in this position is approximately 3500 €",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Join aTalent Recruiting Oy, Helsinki as a Inside Sales & Channel Sales Administrator and grow your career in Espoo. Check the job details and apply now.",
+        "description": "Join Mirasys as an Inside Sales & Channel Sales Administrator to support international sales operations and partner networks. Your role will involve preparing quotes, processing software orders, coordinating license deliveries, and managing partner deal registrations. You will maintain accurate information in CRM and the partner portal, monitor software subscription and maintenance renewals, and support sales reporting. You will work closely with partners, assisting them with pricing, licensing, and order-related inquiries. This full-time, permanent position offers a clear development path to independent sales responsibilities within your first year. We seek an organized, proactive team player with attention to detail, a commercial mindset, and a curiosity about technology.",
+        "what_we_expect": [
+          "Organized and proactive team player.",
+          "Attention to detail.",
+          "Commercial mindset and curiosity about technology.",
+          "Enjoy working with different stakeholders.",
+          "Motivated to grow into a more sales-focused role."
+        ],
+        "job_responsibilities": [
+          "Prepare quotes.",
+          "Process software orders.",
+          "Coordinate license deliveries.",
+          "Manage partner deal registrations.",
+          "Maintain accurate information in CRM and the partner portal.",
+          "Monitor software subscription and maintenance renewals."
+        ],
+        "what_we_offer": [
+          "A clear development path from sales administration toward independent sales responsibilities within your first year.",
+          "The flexibility of a small local team combined with the stability and international opportunities of an established software business."
+        ],
+        "search_keywords": "inside sales, channel sales, administrator, B2B, software, sales operations",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/14.png"
+      },
+      {
+        "id": "0da07a96",
+        "job_id": "construction-worker-hämeenlinna-0da07a96",
+        "processed": true,
+        "title": "Construction Worker",
+        "company": "Wulff Works Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Hämeenlinna"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/62112039",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f2df4f89-f44a-41ed-b194-c19bf8a2aa1c/en",
+        "job_employer_email": "jan-henrik.hirvonen@wulff.fi",
+        "job_employer_name": "Jan-Henrik Hirvonen",
+        "job_employer_phone_no": "0417325355",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-worker-hämeenlinna-0da07a96",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-08 01:34:59",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä rakennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on noin 15-19 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Construction Worker at Wulff Works Oy in Hämeenlinna. Check the requirements and apply today.",
+        "description": "Wulff Works Oy is seeking a competent and motivated construction worker for a permanent, full-time position in Hämeenlinna. Ideal candidates will have previous experience in construction, proficiency in using tools, and the ability to interpret construction drawings. A valid occupational safety card is required. Responsibilities include various construction works and cooperating with the team to ensure smooth project progress. Salary is determined according to the TES of the construction industry, ranging from €15-19/h based on the employee's skill level. Apply now through our AI assistant or by clicking the search button. Join Wulff Works Oy and be part of a company where employee satisfaction is a priority.",
+        "what_we_expect": [
+          "Valid occupational safety card.",
+          "Previous experience in construction.",
+          "Experience using tools.",
+          "Ability to interpret construction drawings.",
+          "Reliability.",
+          "Teamwork."
+        ],
+        "job_responsibilities": [
+          "Various construction works.",
+          "Cooperation with the team in the smooth progress of projects."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "construction worker Hämeenlinna TES",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/15.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:35:00",
+    "jobs": [
+      {
+        "id": "cae0ebed",
+        "job_id": "construction-worker-tampere-cae0ebed",
+        "processed": true,
+        "title": "Construction Worker",
+        "company": "Wulff Works Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/49923750",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/029cc76f-9505-4e39-88c7-d78b8f4e4826/en",
+        "job_employer_email": "jan-henrik.hirvonen@wulff.fi",
+        "job_employer_name": "Jan-Henrik Hirvonen",
+        "job_employer_phone_no": "0417325355",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-worker-tampere-cae0ebed",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-08 01:35:00",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä rakennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 14,19-17,12 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Construction Worker at Wulff Works Oy in Tampere. Check the requirements and apply today.",
+        "description": "We are seeking a competent and motivated construction worker to join our growing team at Wulff Works Oy in Tampere. As a construction worker, you will be responsible for various construction and demolition tasks at new construction or renovation sites, working independently and in collaboration with the team. Previous experience in construction, the ability to read and interpret images, and a valid occupational safety card are required. Good physical condition and the readiness to work in different locations, along with a customer service mentality and good interaction skills, are also essential. We offer opportunities for professional development, a changing work environment, and the possibility of a long-term employment relationship.",
+        "what_we_expect": [
+          "Ability to read and interpret images.",
+          "Good physical condition and readiness to work in different locations.",
+          "Customer service mentality and good interaction skills.",
+          "Valid occupational safety card."
+        ],
+        "job_responsibilities": [
+          "Various construction and demolition works.",
+          "Cooperation with the team in the smooth progress of projects."
+        ],
+        "what_we_offer": [
+          "Opportunity for professional development.",
+          "A changing work environment.",
+          "Possibility of a long-term employment relationship."
+        ],
+        "search_keywords": "construction worker demolition customer service safety",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
+      },
+      {
+        "id": "9cd25b3a",
+        "job_id": "building-cleaner-tampere-9cd25b3a",
+        "processed": true,
+        "title": "Building Cleaner",
+        "company": "Wulff Works Oy",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/61430511",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/90a2bd50-e508-4db0-9298-cce1ac3580dd/en",
+        "job_employer_email": "jan-henrik.hirvonen@wulff.fi",
+        "job_employer_name": "Jan-Henrik Hirvonen",
+        "job_employer_phone_no": "0417325355",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/building-cleaner-tampere-9cd25b3a",
+        "date_posted": "2026-12-07",
+        "date_expires": "2026-12-14",
+        "scraped_at": "2026-12-08 01:35:00",
+        "open_positions": 1,
+        "salary_range": "Palkka määräytyy tehtävässä rakennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 12,59-17,12 €/h.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Building Cleaner role at Wulff Works Oy. Join the team and build your career in Tampere.",
+        "description": "We are seeking a motivated and hardworking building cleaner to join our team at Wulff Works Oy in Tampere. This role involves performing construction site cleaning and sanitation duties, removing dust and waste, and cleaning floors, walls, and other surfaces. Previous experience in cleaning work, especially at construction sites, is advantageous. You should be able to work both independently and in a team, have good physical condition and endurance, and be accurate and careful in your work. A valid work safety card is preferred. As a Wulff Works employee, you will have the opportunity for professional development and work in a changing environment, with the possibility of a long-term employment relationship. Apply now through our AI assistant or by clicking the search button.",
+        "what_we_expect": [
+          "Previous experience in cleaning work, especially at construction sites.",
+          "Ability to work independently and in a team.",
+          "Good physical condition and endurance.",
+          "Accurate and careful working excerpt.",
+          "A valid work safety card."
+        ],
+        "job_responsibilities": [
+          "Performs construction site cleaning and sanitation duties.",
+          "Removal of dust and waste from construction sites.",
+          "Cleaning floors, walls and other surfaces.",
+          "Assists in other construction site tasks."
+        ],
+        "what_we_offer": [
+          "Opportunity for professional development.",
+          "A changing work environment.",
+          "Possibility of a long-term employment relationship."
+        ],
+        "search_keywords": "cleaner construction site sanitation",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/3.png"
       }
     ]
   }
