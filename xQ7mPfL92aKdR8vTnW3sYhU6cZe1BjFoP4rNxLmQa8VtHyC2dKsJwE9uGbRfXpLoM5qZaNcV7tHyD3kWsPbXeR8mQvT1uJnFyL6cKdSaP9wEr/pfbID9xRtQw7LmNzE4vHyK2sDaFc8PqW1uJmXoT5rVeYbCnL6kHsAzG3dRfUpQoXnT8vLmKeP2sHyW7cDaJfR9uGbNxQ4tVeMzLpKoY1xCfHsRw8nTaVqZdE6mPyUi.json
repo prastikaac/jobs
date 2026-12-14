@@ -395588,5 +395588,113 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/14.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:38:01",
+    "jobs": [
+      {
+        "id": "d324242c",
+        "job_id": "head-of-marketing-growth-helsinki-d324242c",
+        "processed": true,
+        "title": "Head of Marketing & Growth",
+        "company": "Huutokaupat.com",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/huutokaupatcom-markkinoinnin-ja-kasvun-vetaja-cmo-head-of-marketing-growth-helsinki-sdsuu-20788646",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/huutokaupatcom-markkinoinnin-ja-kasvun-vetaja-cmo-head-of-marketing-growth-helsinki-sdsuu-20788646",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/head-of-marketing-growth-helsinki-d324242c",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-06",
+        "scraped_at": "2026-12-08 01:38:01",
+        "open_positions": 1,
+        "salary_range": "salary that depends on the scope of the role an",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Head of Marketing & Growth role at Huutokaupat.com. Join the team and build your career in Helsinki.",
+        "description": "At Huutokaupat.com, the leading online auction platform in Finland, we are seeking a dynamic Head of Marketing & Growth to drive our next phase of growth. Reporting to the CEO, you will identify and capitalize on growth opportunities, manage brand strategy and customer engagement, and lead a team in leveraging AI and automation. With over 5 million monthly visits and a strong, diamond team of experts, you will build measurable marketing entities and support sales in acquiring new subscribers. Reliability, professionalism, and a willingness to learn are essential. Join us in shaping the future of online auctions in Finland.",
+        "what_we_expect": [
+          "Reliability.",
+          "Professionalism.",
+          "Teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [
+          "Identify growth opportunities and understand customers' motives.",
+          "Build a measurable entity from paid media, search and social media to marketing automation and measurement.",
+          "Develop ways to increase the number of active callers and get current users to return to the service more often.",
+          "Support sales in acquiring new subscribers.",
+          "Lead the development of brand strategy, brand hierarchy, positioning and customer promises.",
+          "Lead the team and partners using artificial intelligence and automation in practice."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "marketing growth CMO Head of Marketing Finland online auction",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/10.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:38:04",
+    "jobs": [
+      {
+        "id": "0b565a99",
+        "job_id": "fire-marshal-helsinki-0b565a99",
+        "processed": true,
+        "title": "Fire Marshal",
+        "company": "Helsingin Pelastuskoulu",
+        "job_category": "security-and-safety",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/helsingin-pelastuskoulu-paloesihenkiloksi-hae-helsingin-pelastuskoulun-alipaallystotutkintoon-sdsuu-20776931",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/helsingin-pelastuskoulu-paloesihenkiloksi-hae-helsingin-pelastuskoulun-alipaallystotutkintoon-sdsuu-20776931",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/security-and-safety/fire-marshal-helsinki-0b565a99",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-06",
+        "scraped_at": "2026-12-08 01:38:04",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Helsingin Pelastuskoulu is hiring a Fire Marshal in Helsinki. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Apply for the Helsinki Fire and Rescue School's undercover degree program to lead a rescue team in emergency situations and develop your skills as a shift leader. The program, starting in April 2027, offers 60 credits and lasts about 1.5 years, with 12 students selected. Responsibilities include leading the rescue team, personnel orientation and training, shift planning, accident prevention, and cooperation with other authorities. Requirements are a valid class C driving license, suitable state of health, and valid FireFit results with a FireFit index of at least 3 in both muscle condition and aerobic endurance. Commitment to studying and good time management are essential. Studies combine close and distance learning, emphasizing practical knowledge and interaction skills.",
+        "what_we_expect": [
+          "Good time management.",
+          "Commitment to studying.",
+          "Valid class C driving license.",
+          "State of health suitable for the tasks in the field.",
+          "Valid FireFit results with a FireFit index of at least 3 in both muscle condition and aerobic endurance."
+        ],
+        "job_responsibilities": [
+          "Leading the rescue team in accident and emergency situations.",
+          "Personnel orientation, training and competence development.",
+          "Shift planning and organizing daily tasks.",
+          "Accident prevention and safety communication.",
+          "Cooperation with other authorities and rescue operators."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "fire marshal rescue team leader shift planning accident prevention",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/15.png"
+      }
+    ]
   }
 ]
