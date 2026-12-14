@@ -395696,5 +395696,165 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/15.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:38:07",
+    "jobs": [
+      {
+        "id": "63e7c864",
+        "job_id": "ai-developer-helsinki-ja-6-muuta-63e7c864",
+        "processed": true,
+        "title": "AI Developer",
+        "company": "WSP Finland",
+        "job_category": "information-technology",
+        "jobLocation": [
+          "Helsinki ja 6 muuta"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/wsp-finland-teknologiaosaajia-raideliikenteen-jarjestelmiin-ja-ai-kehitykseen-sdsuu-20784027",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/wsp-finland-teknologiaosaajia-raideliikenteen-jarjestelmiin-ja-ai-kehitykseen-sdsuu-20784027",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/information-technology/ai-developer-helsinki-ja-6-muuta-63e7c864",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-06",
+        "scraped_at": "2026-12-08 01:38:07",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "WSP Finland is hiring a AI Developer in Helsinki ja 6 muuta. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Join WSP Finland as an AI Developer in Helsinki and surrounding areas, where you will design and implement AI and automation solutions to enhance technical design work. This unique opportunity allows you to influence the development of AI solutions in WSP's track planning. You should have hands-on experience in building working AI solutions and a positive attitude. Collaborate with designers and contribute to Finland's significant rail transport projects. Apply now to become part of a community of 150 rail transport experts and develop your skills with experienced professionals.",
+        "what_we_expect": [
+          "Hands-on AI and automation developer with experience in building working solutions.",
+          "Good attitude.",
+          "Reliability.",
+          "Professionalism.",
+          "Teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [
+          "Design and implement artificial intelligence and automation solutions that make demanding technical design work easier and more efficient."
+        ],
+        "what_we_offer": [
+          "Become part of a rail transport community of around 150 experts.",
+          "Work in Finland's significant rail transport development projects.",
+          "Develop your skills with experienced experts.",
+          "Cooperate also with the experts of the international WSP network.",
+          "Take advantage of flexible working opportunities."
+        ],
+        "search_keywords": "AI developer railway technology automation solutions",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:38:09",
+    "jobs": [
+      {
+        "id": "6436b6a5",
+        "job_id": "network-installer-designer-team-manager-work-manager-tampere-6436b6a5",
+        "processed": true,
+        "title": "Network Installer, Designer, Team Manager, Work Manager",
+        "company": "Elvera Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/elvera-sahkoverkon-osaajia-tampereelle-verkostoasentaja-suunnittelija-tiimipaallikko-ja-tyopaallikko-sdsuu-20788040",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/elvera-sahkoverkon-osaajia-tampereelle-verkostoasentaja-suunnittelija-tiimipaallikko-ja-tyopaallikko-sdsuu-20788040",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/network-installer-designer-team-manager-work-manager-tampere-6436b6a5",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-06",
+        "scraped_at": "2026-12-08 01:38:09",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Elvera Oy is looking for a Network Installer, Designer, Team Manager, Work Manager in Tampere. Don't miss this opportunity — apply today.",
+        "description": "Elvera Oy is Finland's leading network and infrastructure service provider. Our task is to connect the vital functions of society and ensure the continuity of operations even during disruptions - from the source of the network to the end user. We stand out from other companies producing infrastructure services thanks to our unique versatile service offering, flexible resources and excellent local expertise, as well as our responsible and fair personnel culture. More than 800 professionals work in our group and our turnover is €170 million. At Elvera, you get to do meaningful work and you have the opportunity to develop and develop: you will be part of a modern infrastructure company, where the comfort and safety of our personnel are key.",
+        "what_we_expect": [
+          "Previous experience in network work and/or troubleshooting and maintenance work as well as metering work.",
+          "Suitable electrical technical training.",
+          "Work safety.",
+          "Positive, courageous and weatherproof attitude."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Competitive personnel benefits: ePass."
+        ],
+        "search_keywords": "network installer designer team manager work manager Tampere Elvera Oy",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/12.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-08 01:38:44",
+    "jobs": [
+      {
+        "id": "13d62fb6",
+        "job_id": "legal-trainee-helsinki-13d62fb6",
+        "processed": true,
+        "title": "Legal Trainee",
+        "company": "Sato",
+        "job_category": "law-and-legal-services",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/sato-juristiharjoittelija-finland-sdsuu-20788448",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/sato-juristiharjoittelija-finland-sdsuu-20788448",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/law-and-legal-services/legal-trainee-helsinki-13d62fb6",
+        "date_posted": "2026-12-07",
+        "date_expires": "2027-01-06",
+        "scraped_at": "2026-12-08 01:38:44",
+        "open_positions": 1,
+        "salary_range": "salary recommendation for students of the Juris",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Legal Trainee at SATO in Helsinki. Check the requirements and apply today.",
+        "description": "We are seeking a legal trainee to join SATO's five-person legal team in Helsinki, supporting versatile legal tasks related to the housing business, particularly during tenancy. As a key member of the team, you will prepare documents and responses related to room rental relationships, support drafting and commenting on contracts, and train personnel on legal matters such as data protection, company law, and real estate development. This role offers the opportunity to familiarize yourself with housing business legislation and contribute to a positive customer experience. You should be a third- or fourth-year law student with at least 120 credits, basic knowledge of contract law, excellent Finnish language skills, and good communication and cooperativeness.",
+        "what_we_expect": [
+          "Third- or fourth-year student (at least 120 credits of law studies).",
+          "Basic knowledge of contract law through studies or previous work experience.",
+          "Excellent Finnish language skills.",
+          "Good communication skills.",
+          "Cooperativeness.",
+          "Courage."
+        ],
+        "job_responsibilities": [
+          "Prepare documents and responses related to room rental relationships, for example to the Consumer Disputes Board.",
+          "Support the legal team in day-to-day legal issues, such as drafting, drafting and commenting on contracts."
+        ],
+        "what_we_offer": [
+          "Assistance with finding accommodation is provided."
+        ],
+        "search_keywords": "legal trainee housing business contract law internship",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
+      }
+    ]
   }
 ]
