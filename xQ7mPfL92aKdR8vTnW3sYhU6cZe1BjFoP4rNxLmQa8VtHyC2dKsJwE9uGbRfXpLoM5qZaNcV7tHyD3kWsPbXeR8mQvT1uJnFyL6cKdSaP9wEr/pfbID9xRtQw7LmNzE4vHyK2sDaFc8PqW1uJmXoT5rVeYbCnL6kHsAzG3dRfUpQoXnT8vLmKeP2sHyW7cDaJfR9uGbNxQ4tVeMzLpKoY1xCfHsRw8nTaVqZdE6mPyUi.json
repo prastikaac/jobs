@@ -444481,5 +444481,1405 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/11.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:31:34",
+    "jobs": [
+      {
+        "id": "04c3ad41",
+        "job_id": "cleaner-karstula-04c3ad41",
+        "processed": true,
+        "title": "Cleaner",
+        "company": "Karstulan kunta",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Karstula"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://kuntarekry.fi/tyoavain/755960/fi_FI",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e549f7ca-8134-43d4-bab8-a14d13be02da/en",
+        "job_employer_email": "mari.voimaki@karstula.fi",
+        "job_employer_name": "Mari Voimäki",
+        "job_employer_phone_no": "0444596623",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/cleaner-karstula-04c3ad41",
+        "date_posted": "2026-12-10",
+        "date_expires": "2027-01-12",
+        "scraped_at": "2026-12-13 20:31:34",
+        "open_positions": 1,
+        "salary_range": "2 386,55 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Cleaner at Karstulan kunta in Karstula. Apply now and take the next step in your career.",
+        "description": "A cleaner position is available in Karstula, offering a permanent employment relationship with a standard salary of 2,386.55 €/kk. Responsibilities include versatile maintenance and basic cleaning tasks in various municipal properties, as well as work in the laundry of the unified school. The role is two-shift work and requires the use of your own car. We value initiative, independence, good cooperation and teamwork skills, and efficient, responsible work. Permanent work, versatile environments, and a community where everyone's work matters are offered. A six-month trial period is included. Apply if you are passionate about making a visible difference in people's daily lives and possess the right attitude, responsibility, and willingness to learn.",
+        "what_we_expect": [
+          "Initiative and the ability to work independently.",
+          "Good cooperation and teamwork skills.",
+          "Good interaction and customer service skills.",
+          "Efficient and responsible approach to work."
+        ],
+        "job_responsibilities": [
+          "Perform versatile maintenance and basic cleaning tasks in various properties of the municipality of Karstula.",
+          "Work in the laundry of the unified school."
+        ],
+        "what_we_offer": [
+          "Permanent work.",
+          "Versatile work environments.",
+          "A work community where everyone's work matters.",
+          "An open-ended employment relationship.",
+          "A six-month trial period."
+        ],
+        "search_keywords": "cleaner municipality karstula responsibilities expectations benefits",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/10.png"
+      },
+      {
+        "id": "082a7ce0",
+        "job_id": "construction-worker-tampere-082a7ce0",
+        "processed": true,
+        "title": "Construction Worker",
+        "company": "Nordic JobCentre Oy, Tampere",
+        "job_category": "construction",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "http://njc.likeit.fi/apply/70913172",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ef76671d-e356-47bb-9bb7-e8c4d424d415/en",
+        "job_employer_email": "",
+        "job_employer_name": "Jutta Kuusisto",
+        "job_employer_phone_no": "0409648232",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-worker-tampere-082a7ce0",
+        "date_posted": "2026-12-10",
+        "date_expires": "2027-01-06",
+        "scraped_at": "2026-12-13 20:31:34",
+        "open_positions": 1,
+        "salary_range": "salary is determined in accordance with the col",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Construction Worker at Nordic JobCentre Oy, Tampere in Tampere. Check the requirements and apply today.",
+        "description": "We are seeking versatile construction workers for the Pirkanmaa area to handle a variety of tasks including sheeting, welding, construction of partition walls, and demolition work. We value a good attitude towards work, versatile skills, and a willingness to take on any task at the site. Fluency in Finnish and an occupational safety card are required; assistance in obtaining the card is provided if needed. NJC offers professional employment handling, the possibility of a long-term relationship, versatile tasks, and practical work clothes and equipment. Why work for NJC? Explore more at <https://njc.fi/miksi-njc/>. Applications are processed quickly, and you can get more information from Juta by calling 040 964 8232 on weekdays.",
+        "what_we_expect": [
+          "Good attitude towards work.",
+          "Versatile skills.",
+          "Willingness to take on any task at the site.",
+          "Fluent Finnish language skills.",
+          "Occupational safety card (if necessary, assistance in obtaining the card)."
+        ],
+        "job_responsibilities": [
+          "Sheeting.",
+          "Welding.",
+          "Construction of partition walls.",
+          "Demolition work."
+        ],
+        "what_we_offer": [
+          "Professional handling of employment matters.",
+          "Possibility of a long-term employment relationship.",
+          "Versatile tasks.",
+          "Practical work clothes and equipment."
+        ],
+        "search_keywords": "construction worker versatile tasks safety card employment",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/26.png"
+      },
+      {
+        "id": "7dc6458d",
+        "job_id": "hand-snow-worker-raisio-7dc6458d",
+        "processed": true,
+        "title": "Hand Snow Worker",
+        "company": "StaffPoint Oy",
+        "job_category": "general-labor-and-manual-work",
+        "jobLocation": [
+          "Raisio",
+          "Turku"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://staffpoint.talentadore.com/apply/kasilumityontekija-keikkatyo-raisio/bwEQxZ",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/65a5ff34-2f6e-42b1-b788-a2c54e781a81/en",
+        "job_employer_email": "tiia.poso@staffpoint.fi",
+        "job_employer_name": "Tiia Pösö",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/general-labor-and-manual-work/hand-snow-worker-raisio-7dc6458d",
+        "date_posted": "2026-12-10",
+        "date_expires": "2026-12-22",
+        "scraped_at": "2026-12-13 20:31:34",
+        "open_positions": 1,
+        "salary_range": "Työt alkavat sopimuksen mukaan ja jatkuvat keikkaluontoisesti koko talven ajan. Palkkaus määräytyy kiinteistöpalvelualan TES:n mukaisesti; perustuntipalkka 12,59 €/h, iltalisä klo 18-23 0,73 €/h ja yötyölisä klo 23-06 1,36 €/h. Ylityökorvaukset TES:n mukaan.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join StaffPoint Oy as a Hand Snow Worker and grow your career in Raisio. Check the job details and apply now.",
+        "description": "Hand snow workers are needed for winter seasonal work in Raisio by a well-known national property maintenance company. Responsibilities include manual snow work and sandblasting, with shifts and hours determined by the snow situation, often starting early in the morning. Good physical condition and a weather-resistant, brisk attitude are required, and fluent Finnish is essential. Kilometer allowances are provided for using your own car. Apply now via the attached link, and stay tuned for an interview invitation.",
+        "what_we_expect": [
+          "Good physical condition.",
+          "Weather-resistant, brisk attitude.",
+          "Fluent Finnish."
+        ],
+        "job_responsibilities": [
+          "Manual snow work and sandblasting."
+        ],
+        "what_we_offer": [
+          "Kilometer allowances for using your own car."
+        ],
+        "search_keywords": "snow work sandblasting gig work Raisio Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/10.png"
+      },
+      {
+        "id": "9ae7c5a8",
+        "job_id": "carpenter-vantaa-9ae7c5a8",
+        "processed": true,
+        "title": "Carpenter",
+        "company": "Apollo Pro Palvelut Oy, Vantaa",
+        "job_category": "construction",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:toimisto@palveluneuvonta.com?subject=Application%20for%20the%20Job%20-%20Carpenter&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Carpenter.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/57f45f07-df19-433f-bab9-f7c8a873754b/en",
+        "job_employer_email": "toimisto@palveluneuvonta.com",
+        "job_employer_name": "Yhteyshenkilö Rekrytointi",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/carpenter-vantaa-9ae7c5a8",
+        "date_posted": "2026-12-10",
+        "date_expires": "2026-12-31",
+        "scraped_at": "2026-12-13 20:31:34",
+        "open_positions": 1,
+        "salary_range": "salary according to the collective agreement of",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Start your next job as a Carpenter at Apollo Pro Palvelut Oy, Vantaa. Great opportunity in Vantaa — apply now.",
+        "description": "Apollo Pro Palvelut Oy, a family business in Vantaa, is seeking a carpenter with 3–5 years of experience for permanent, full-time employment. Responsibilities include frame and partition work, paneling, door and window installation, and floor and ceiling work for renovation projects. Applicants should be able to work independently according to drawings and instructions, hold a valid work safety card or be willing to obtain one, and demonstrate a careful and customer-oriented approach. Valid for the time being, working hours and salary are based on collective agreements. Applications and CVs should be submitted by 31 December 2026.",
+        "what_we_expect": [
+          "3–5 years of experience in carpentry work.",
+          "Ability to work independently according to drawings and instructions.",
+          "A valid work safety card or willingness to complete it.",
+          "Careful and customer-oriented approach."
+        ],
+        "job_responsibilities": [
+          "Frame and partition work.",
+          "Paneling.",
+          "Installation of doors, windows and mouldings.",
+          "Floor and ceiling work.",
+          "Other woodwork for renovation projects."
+        ],
+        "what_we_offer": [
+          "Valid for the time being.",
+          "Working hours according to the agreement.",
+          "Salary according to the collective agreement of the construction industry."
+        ],
+        "search_keywords": "carpenter construction renovation experience",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/29.png"
+      },
+      {
+        "id": "8b434f9a",
+        "job_id": "business-builder-lahti-8b434f9a",
+        "processed": true,
+        "title": "Business Builder",
+        "company": "Innovation Center Finland Ry, Lahti",
+        "job_category": "research-and-development",
+        "jobLocation": [
+          "Lahti"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "mailto:innofinland11@gmail.com?subject=Application%20for%20the%20Job%20-%20Business%20Builder&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Business%20Builder.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b0950a8b-9540-4a24-b9a0-dd8a562a3a4c/en",
+        "job_employer_email": "innofinland11@gmail.com",
+        "job_employer_name": "Jere Suur-Näkki",
+        "job_employer_phone_no": "+358 505537456",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/research-and-development/business-builder-lahti-8b434f9a",
+        "date_posted": "2026-12-10",
+        "date_expires": "2026-12-22",
+        "scraped_at": "2026-12-13 20:31:34",
+        "open_positions": 1,
+        "salary_range": "This is not an employment relationship, the salary and earnings model is built on a case-by-case basis.",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Get started in a new job as a Business Builder at Innovation Center Finland Ry, Lahti in Lahti. Check the requirements and apply today.",
+        "description": "We are seeking entrepreneurial individuals to join Builder Circle - InnoFinland Lahti ry, a network focused on identifying and building new business opportunities, particularly in AI, industry, and online business sectors. Ideal candidates will have relevant work experience or know-how, an entrepreneurial mindset, and a passion for creating new ventures. You will gain access to real business cases, support from the existing business and sales organization, and resources for technology and AI development. Additionally, you will receive network support and the potential to become a partner as cases progress. This is a permanent, part-time, non-employment relationship where the role evolves based on future projects.",
+        "what_we_expect": [
+          "Relevant work experience or know-how.",
+          "Entrepreneurial attitude.",
+          "Interest in building a new business.",
+          "Willingness to learn how to build something new."
+        ],
+        "job_responsibilities": [
+          "Relevant work experience or know-how (for example, from tasks or training in the commercial or technical field)."
+        ],
+        "what_we_offer": [
+          "Access to real business cases.",
+          "Support for the existing business and sales organization.",
+          "Technology and AI development and resources for testing concepts.",
+          "Network, guidance and peer support from other builders.",
+          "Possibility to become a partner when the case takes off."
+        ],
+        "search_keywords": "entrepreneurship business opportunities AI automation online business",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/21.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:31:39",
+    "jobs": [
+      {
+        "id": "b1ca0d41",
+        "job_id": "summer-and-seasonal-employee-helsinki-ja-1-muu-b1ca0d41",
+        "processed": true,
+        "title": "Summer and Seasonal Employee",
+        "company": "Viking Line Abp",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Helsinki ja 1 muu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/viking-line-abp-kesatoihin-viking-linelle-sdsuu-20794893",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/viking-line-abp-kesatoihin-viking-linelle-sdsuu-20794893",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/summer-and-seasonal-employee-helsinki-ja-1-muu-b1ca0d41",
+        "date_posted": "2026-12-09",
+        "date_expires": "2027-01-08",
+        "scraped_at": "2026-12-13 20:31:39",
+        "open_positions": 1,
+        "salary_range": "Voit lukea kunkin tehtävän tarkan euromääräisen palkan klikkaamalla eteenpäin kyseiseen työpaikkailmoitukseen alempaa tästä ilmoituksesta. Tehtäväkohtaisen palkan lisäksi sinulle maksetaan laivatyöstä kuukausittainen ruoka- ja asumislisä noin 400 euroa. Näiden lisäksi päälle maksetaan laivan myyntiin sidottu palveluraha (palvelurahan suuruus vaihtelee, mutta kesäkaudella 2026 se oli tehtävästä riippuen 325–650€/kk). Merityössä veroprosentti on yleisesti ottaen pienempi kuin maatuloista maksettava veroprosentti. Tarvitset siis meriverokortin, ohjeistamme sinua tämän hankkimisessa.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Seasonal work",
+        "language_requirements": [
+          "English",
+          "Swedish"
+        ],
+        "meta_description": "A new job opportunity is available at Viking Line Abp as a Summer and Seasonal Employee in Helsinki ja 1 muu. Learn more about the role and apply now.",
+        "description": "Viking Line is seeking summer and seasonal employees for various roles including cooks, kitchen assistants, waiters, cleaners, beauticians, massage therapists, sales assistants, warehouse assistants, AV technicians, and children's entertainers for the summer of 2027. Full-time, seasonal positions offer one paid day off for each working day, making it a fun and challenging summer vacation. You'll enjoy close-knit and encouraging team dynamics, a gym with staff discounts, and shipboard trips. Legal age and some previous work experience are required, with a focus on a good attitude and genuine interest in customer service. Monthly food and housing allowances of around 400 euros are provided, and you'll earn one paid day off for each working day.",
+        "what_we_expect": [
+          "Be of legal age.",
+          "Have some previous work experience.",
+          "Have a good attitude.",
+          "Be genuinely interested in customer service.",
+          "Be ready to offer great travel experiences."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "One paid day off for each working day.",
+          "Accommodation and tasty food.",
+          "Monthly food and housing allowance of around 400 euros.",
+          "Close-knit and encouraging team.",
+          "Gym and shop with a significant staff discount.",
+          "Trips to work."
+        ],
+        "search_keywords": "summer job seasonal employment viking line food service",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/18.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:31:42",
+    "jobs": [
+      {
+        "id": "197aa7b5",
+        "job_id": "we-are-looking-for-experts-in-the-field-of-electricity-and-a-vaasa-ja-4-muuta-197aa7b5",
+        "processed": true,
+        "title": "We are looking for experts in the field of electricity and automation",
+        "company": "VEO Oy",
+        "job_category": "energy-and-utilities",
+        "jobLocation": [
+          "Vaasa ja 4 muuta"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/veo-haemme-sahko-ja-automaatioalan-osaajia-sdsuu-20795313",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/veo-haemme-sahko-ja-automaatioalan-osaajia-sdsuu-20795313",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/energy-and-utilities/we-are-looking-for-experts-in-the-field-of-electricity-and-a-vaasa-ja-4-muuta-197aa7b5",
+        "date_posted": "2026-12-10",
+        "date_expires": "2027-01-09",
+        "scraped_at": "2026-12-13 20:31:42",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "VEO Oy is hiring a We are looking for experts in the field of electricity and automation in Vaasa ja 4 muuta.",
+        "description": "VEO Oy, an innovative leader in the energy sector, is expanding and seeks experts in electricity and automation to join our team in Vaasa and other locations. We offer versatile and meaningful projects in Finland and the Nordic countries, focusing on planning, project management, commissioning, and site operations. Ideal candidates should have a good attitude and reliability, professionalism, teamwork spirit, and a willingness to learn. Apply now to be part of building a more energy-efficient and sustainable future.",
+        "what_we_expect": [
+          "Good attitude and reliability.",
+          "Professionalism and teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [],
+        "search_keywords": "electricity automation planning project management commissioning site operations",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:31:45",
+    "jobs": [
+      {
+        "id": "0eaa207d",
+        "job_id": "ot-specialist-mikkeli-0eaa207d",
+        "processed": true,
+        "title": "OT Specialist",
+        "company": "ESE-Energia Oy",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Mikkeli"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/ese-energia-ot-asiantuntija-sdsuu-20801497",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/ese-energia-ot-asiantuntija-sdsuu-20801497",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/ot-specialist-mikkeli-0eaa207d",
+        "date_posted": "2026-12-11",
+        "date_expires": "2027-01-10",
+        "scraped_at": "2026-12-13 20:31:45",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at ESE-Energia Oy as a OT Specialist in Mikkeli. Learn more about the role and apply now.",
+        "description": "ESE-Energia Oy is seeking a skilled OT Specialist to join our permanent full-time team in Mikkeli. As an OT expert, you will design and manage OT architecture to support business operations and meet modern cyber security requirements, maintain and develop OT networks, servers, and devices, manage automation and data transfer solutions, document systems, perform configuration management and backups, develop automation system solutions for the electricity grid and energy production, and provide technical maintenance for camera and access control systems.",
+        "what_we_expect": [
+          "Suitable university degree (e.g., engineer, DI).",
+          "Experience in OT environments.",
+          "Knowledge of communication networks and server environments.",
+          "Systematic approach and documentation skills.",
+          "Desire to learn new things and develop operations in the long term.",
+          "Cooperation and initiative."
+        ],
+        "job_responsibilities": [
+          "Design and manage OT architecture to support business operations and meet modern cyber security requirements.",
+          "Maintain and develop OT networks, servers, and devices.",
+          "Manage automation and data transfer solutions.",
+          "Document systems, perform configuration management, and backups.",
+          "Develop automation system solutions for the electricity grid and energy production.",
+          "Technical maintenance of camera and access control systems."
+        ],
+        "what_we_offer": [
+          "Expert role working with automation, network, and system environments.",
+          "Lunch and recreation credit.",
+          "Comprehensive occupational health care.",
+          "Extensive medical insurance.",
+          "Various events of ESE-kerho ry (staff club)."
+        ],
+        "search_keywords": "OT specialist engineering telecommunications cyber security energy sector",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/2.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:31:47",
+    "jobs": [
+      {
+        "id": "c04022c4",
+        "job_id": "installation-manager-tampere-ja-7-muuta-c04022c4",
+        "processed": true,
+        "title": "Installation Manager",
+        "company": "Hohdepinnoitus",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Tampere ja 7 muuta"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/hohdepinnoitus-asennuspaallikko-pirkanmaalle-ja-varsinais-suomeen-sdsuu-20797881",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/hohdepinnoitus-asennuspaallikko-pirkanmaalle-ja-varsinais-suomeen-sdsuu-20797881",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/installation-manager-tampere-ja-7-muuta-c04022c4",
+        "date_posted": "2026-12-11",
+        "date_expires": "2027-01-10",
+        "scraped_at": "2026-12-13 20:31:47",
+        "open_positions": 1,
+        "salary_range": "Tehtävän palkka on 3 000–4 000 €/kk. Työsuhteessa sovellamme kiinteistöpalvelualan työehtosopimusta.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Hohdepinnoitus is hiring a Installation Manager in Tampere ja 7 muuta. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Hohdepinnoitus is seeking a reliable and professional Installation Manager to oversee bathroom maintenance work in Pirkanmaa and Varsinais-Suomi. As the manager, you will plan work schedules, ensure high-quality customer service, support installers, and handle complaints. You will also develop installation practices and, if needed, participate in installation work yourself. The role offers a permanent, full-time position with a salary of €3,000–€4,000/month, and the employment relationship follows the collective agreement of the real estate service industry. You will enjoy training in practical installation work and the opportunity to influence the work schedule and daily routine.",
+        "what_we_expect": [
+          "Reliability.",
+          "Professionalism.",
+          "Teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [
+          "Plan the work schedules.",
+          "Ensure that the work agreed for the customer is done on time and with high quality.",
+          "Support the installers in situations that arise on the job sites.",
+          "Monitor the quality of the work.",
+          "Handle complaints and ensure that the agreed repairs are carried out.",
+          "Develop installation practices and, if necessary, participate in the installation work yourself."
+        ],
+        "what_we_offer": [
+          "Training in practical installation work.",
+          "Opportunity to influence the work schedule and daily routine.",
+          "Staff bonus fund as part of staff compensation."
+        ],
+        "search_keywords": "installation manager bathroom maintenance supervisor quality control",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:31:50",
+    "jobs": [
+      {
+        "id": "73f2b4fb",
+        "job_id": "infrastructure-construction-transport-and-environment-intern-helsinki-ja-4-muuta-73f2b4fb",
+        "processed": true,
+        "title": "Infrastructure, Construction, Transport, and Environment Intern",
+        "company": "WSP Finland",
+        "job_category": "environment-and-sustainability",
+        "jobLocation": [
+          "Helsinki ja 4 muuta"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/wsp-finland-harjoittelupaikat-2027-infra-rakentaminen-liikenne-ja-ymparisto-wsp-sdsuu-20798175",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/wsp-finland-harjoittelupaikat-2027-infra-rakentaminen-liikenne-ja-ymparisto-wsp-sdsuu-20798175",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/environment-and-sustainability/infrastructure-construction-transport-and-environment-intern-helsinki-ja-4-muuta-73f2b4fb",
+        "date_posted": "2026-12-10",
+        "date_expires": "2027-01-09",
+        "scraped_at": "2026-12-13 20:31:50",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "WSP Finland is looking for a Infrastructure, Construction, Transport, and Environment Intern in Helsinki ja 4 muuta. Don't miss this opportunity — apply today.",
+        "description": "WSP Finland offers permanent, full-time internships in Infrastructure, Construction, Transport, and Environment for engineering and environmental university students and recent graduates in Helsinki and surrounding areas. This unique opportunity allows you to work with experienced experts and participate in real customer projects, developing your professional skills. You will receive comprehensive orientation, a dedicated mentor, and support from your supervisor and experienced colleagues. The internship provides a supportive and collaborative environment, fostering your growth and offering the potential to build a long-term career path. Apply by January 31, 2027, to join a dynamic team that values a good attitude, reliability, professionalism, teamwork, and a willingness to learn.",
+        "what_we_expect": [
+          "A good attitude.",
+          "Reliability.",
+          "Professionalism.",
+          "Teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Real jobs in your field.",
+          "Participation in customer projects.",
+          "Support and opportunities to learn.",
+          "A comprehensive orientation.",
+          "Your own mentor.",
+          "Support from your supervisor and experienced colleagues."
+        ],
+        "search_keywords": "internship engineering environment sustainability WSP Finland",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/24.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:31:53",
+    "jobs": [
+      {
+        "id": "c2468af1",
+        "job_id": "sales-director-major-customer-sales-helsinki-c2468af1",
+        "processed": true,
+        "title": "Sales Director, Major Customer Sales",
+        "company": "Sanoma Media Finland Oy",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/sanoma-myyntijohtaja-suurasiakasmyynti-sdsuu-20798250",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/sanoma-myyntijohtaja-suurasiakasmyynti-sdsuu-20798250",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/sales-director-major-customer-sales-helsinki-c2468af1",
+        "date_posted": "2026-12-10",
+        "date_expires": "2027-01-09",
+        "scraped_at": "2026-12-13 20:31:53",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Sales Director, Major Customer Sales role at Sanoma Media Finland Oy. Join the team and build your career in Helsinki.",
+        "description": "We are seeking an experienced and forward-looking Sales Director to lead the B2B sales of our large corporate customers in a rapidly evolving media landscape. Your role will be to drive the growth and profitability of major customer sales while developing strategies to succeed in a changing market. You will lead a sales management team, including Client Group Directors, to implement a common strategy and build a strong, goal-oriented management team. You will also be responsible for renewing our sales approach, leveraging data, technology, and artificial intelligence to better understand customers and identify growth opportunities. This is an opportunity to shape the future of sales in a dynamic environment, where you will actively engage in customer work and strategic relationships.",
+        "what_we_expect": [
+          "Strong evidence of successful management of demanding B2B sales and large accounts.",
+          "Experience in managing a multi-level organization.",
+          "Strong commercial and numerical thinking.",
+          "Ability to engage people in change.",
+          "Ability to put strategy into practice.",
+          "Build an operating culture where goal-setting, responsibility-taking and continuous development are reflected in everyday activities."
+        ],
+        "job_responsibilities": [
+          "Lead the growth and profit of major customer sales.",
+          "Develop our way of succeeding with our customers in a changing market.",
+          "Lead a sales management team consisting of Client Group Directors.",
+          "Implement a common strategy with the sales management team.",
+          "Create a clear direction and build a strong management team.",
+          "Renew the way we do sales."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "Sales Director major customer sales media industry B2B sales management",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:31:56",
+    "jobs": [
+      {
+        "id": "7a9fb1ef",
+        "job_id": "process-engineer-sastamala-7a9fb1ef",
+        "processed": true,
+        "title": "Process Engineer",
+        "company": "Kemira Oyj",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Sastamala"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/kemira-process-engineer-sdsuu-20797980",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/kemira-process-engineer-sdsuu-20797980",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/process-engineer-sastamala-7a9fb1ef",
+        "date_posted": "2026-12-10",
+        "date_expires": "2027-01-09",
+        "scraped_at": "2026-12-13 20:31:56",
+        "open_positions": 1,
+        "salary_range": "3 500–4 200 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Process Engineer at Kemira Oyj in Sastamala. Check the requirements and apply today.",
+        "description": "At Kemira's Äetsä factory in Sastamala, you will contribute to the development and improvement of production processes for sodium chlorate and fine and water chemicals. As a Process Engineer, you will work closely with production and maintenance personnel to enhance the quality, reliability, and cost-effectiveness of the processes. You will also participate in development projects and report to the operations manager of the fine and water chemical plant. Requirements include a relevant university degree, industry production experience, goal orientation, strong teamwork skills, a positive attitude towards learning, and fluency in both Finnish and English. The role offers an inspiring and developing work environment, great co-workers, and a competitive salary of 3,500–4,200 €/month.",
+        "what_we_expect": [
+          "A suitable university degree (e.g. Process/chemical engineering).",
+          "Experience in production tasks in industry.",
+          "Goal orientation and the will and ability to get things done.",
+          "Good teamwork, colleague and interaction skills.",
+          "Positive attitude towards learning new things and self-development.",
+          "Ability to communicate fluently in different ways in both Finnish and English."
+        ],
+        "job_responsibilities": [
+          "Develop production processes to improve their quality, reliability and cost-effectiveness.",
+          "Participate in development projects.",
+          "Work in close cooperation with the production and maintenance personnel of the site."
+        ],
+        "what_we_offer": [
+          "Inspiring and developing work.",
+          "Great co-workers.",
+          "Work in a global Finnish company.",
+          "Competitive salary and employment benefits."
+        ],
+        "search_keywords": "process engineer chemical engineering production development",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/14.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:31:59",
+    "jobs": [
+      {
+        "id": "aeaf57bc",
+        "job_id": "summer-intern-espoo-ja-11-muuta-aeaf57bc",
+        "processed": true,
+        "title": "Summer Intern",
+        "company": "Ramboll Finland Oy",
+        "job_category": "general-labor-and-manual-work",
+        "jobLocation": [
+          "Espoo ja 11 muuta"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/ramboll-finland-kesaharjoittelijoita-espoo-sdsuu-20794922",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/ramboll-finland-kesaharjoittelijoita-espoo-sdsuu-20794922",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/general-labor-and-manual-work/summer-intern-espoo-ja-11-muuta-aeaf57bc",
+        "date_posted": "2026-12-09",
+        "date_expires": "2027-01-08",
+        "scraped_at": "2026-12-13 20:31:59",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Summer job",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Summer Intern at Ramboll Finland Oy in Espoo ja 11 muuta. Apply now and take the next step in your career.",
+        "description": "Summer interns at Ramboll Finland Oy have the opportunity to join a company dedicated to sustainable development. You will be involved in real projects from day one, working alongside experienced professionals to create innovative and sustainable solutions. Our work culture is friendly and supportive, offering a countrywide orientation day and access to occupational health care services. We value reliability, teamwork, and a willingness to learn. Apply now for a summer job that will help you grow both personally and professionally.",
+        "what_we_expect": [
+          "Reliability.",
+          "Teamwork.",
+          "Willingness to learn."
+        ],
+        "job_responsibilities": [],
+        "what_we_offer": [
+          "Supervisor and experienced colleagues.",
+          "Friendly and humane work culture.",
+          "Occupational health care services.",
+          "Countrywide summer intern orientation day."
+        ],
+        "search_keywords": "summer intern sustainable development Finland Ramboll",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/11.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:32:01",
+    "jobs": [
+      {
+        "id": "7b2eda46",
+        "job_id": "hvac-designer-helsinki-7b2eda46",
+        "processed": true,
+        "title": "HVAC Designer",
+        "company": "Insinööritoimisto Leo Maaskola Oy",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/insinooritoimisto-leo-maaskola-lvi-suunnittelija-sahkosuunnittelija-lvi-valvoja-ja-projekti-insinoori-sdsuu-20794973",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/insinooritoimisto-leo-maaskola-lvi-suunnittelija-sahkosuunnittelija-lvi-valvoja-ja-projekti-insinoori-sdsuu-20794973",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/hvac-designer-helsinki-7b2eda46",
+        "date_posted": "2026-12-09",
+        "date_expires": "2027-01-08",
+        "scraped_at": "2026-12-13 20:32:01",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a HVAC Designer at Insinööritoimisto Leo Maaskola Oy in Helsinki. Apply now and take the next step in your career.",
+        "description": "HVAC Designer at Insinööritoimisto Leo Maaskola Oy in Helsinki, Finland, seeks a professional with at least six years of experience in HVAC design, particularly in new construction and renovation projects. Responsibilities include preparing HVAC plans for demanding and exceptionally challenging projects. Required skills include MagiCAD and knowledge of Revit, with official qualifications in the field being a plus. The role offers comprehensive benefits such as lunch and telephone benefits, workplace massage, and flexible working time arrangements, including the possibility of remote work. Join a company that values professionalism, development, and high-quality design in a supportive and flexible work environment.",
+        "what_we_expect": [
+          "Professionalism.",
+          "Desire to develop.",
+          "Interest in high-quality design and expert work."
+        ],
+        "job_responsibilities": [
+          "Preparing HVAC plans in versatile new construction and renovation projects."
+        ],
+        "what_we_offer": [
+          "Lunch benefits.",
+          "Telephone benefits.",
+          "Workplace massage.",
+          "Comprehensive occupational health with medical insurance.",
+          "Flexible working time arrangements.",
+          "Possibility of remote work."
+        ],
+        "search_keywords": "HVAC design electrical design project management engineering renovation",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/7.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:32:04",
+    "jobs": [
+      {
+        "id": "9468d249",
+        "job_id": "technology-law-lawyer-helsinki-9468d249",
+        "processed": true,
+        "title": "Technology Law Lawyer",
+        "company": "Deloitte Oy",
+        "job_category": "law-and-legal-services",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/deloitte-teknologiaoikeuden-juristi-helsinki-sdsuu-20795203",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/deloitte-teknologiaoikeuden-juristi-helsinki-sdsuu-20795203",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/law-and-legal-services/technology-law-lawyer-helsinki-9468d249",
+        "date_posted": "2026-12-09",
+        "date_expires": "2027-01-08",
+        "scraped_at": "2026-12-13 20:32:04",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "Discover a new job opportunity as a Technology Law Lawyer at Deloitte Oy in Helsinki. Apply now and take the next step in your career.",
+        "description": "At Deloitte Oy in Helsinki, we are seeking a Technology Law Lawyer to join our growing legal services team. This full-time, permanent position involves advising both domestic and international clients on assessing legal risks and implementing practical solutions. You will also manage AI by preparing legal reports and developing AI management models and operating principles, as well as preparing legal reports on data protection, impact assessments, international data transfers, and data protection agreements. Additionally, you will evaluate the applicability of cyber security regulations, help customers commercialize data and technology, and draw up and evaluate ICT contracts, such as software and cloud service procurements.",
+        "what_we_expect": [
+          "Experience in legal issues related to technology acquisition, implementation, or utilization.",
+          "A good attitude, reliability, professionalism, and teamwork.",
+          "Willingness to learn and adapt to new challenges."
+        ],
+        "job_responsibilities": [
+          "Advising domestic and international customers to assess legal risks and choose practical solutions.",
+          "Managing AI by preparing legal reports and developing AI management models and operating principles.",
+          "Preparing legal reports on data protection, impact assessments, international data transfers, and data protection agreements.",
+          "Evaluating the applicability of cyber security regulation and planning compliance processes.",
+          "Helping customers commercialize data and technology by evaluating conditions for commercialization and utilization in digital services.",
+          "Drawing up and evaluating ICT contracts, such as software and cloud service procurements, and helping parties agree on data access rights, information security obligations, and division of responsibilities."
+        ],
+        "what_we_offer": [
+          "Opportunities for career development and advancement.",
+          "Low hierarchy with a focus on the strengths of experts.",
+          "Investment in giving feedback and coaching at all career levels."
+        ],
+        "search_keywords": "technology law lawyer legal services data protection cyber security intellectual property",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/27.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:32:16",
+    "jobs": [
+      {
+        "id": "b702fbc0",
+        "job_id": "emirates-cabin-crew-dubai-b702fbc0",
+        "processed": true,
+        "title": "Emirates Cabin Crew",
+        "company": "Emirates",
+        "job_category": "aviation-and-airport-services",
+        "jobLocation": [
+          "Dubai"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/emirates-fin-emirates-cabin-crew-sdsuu-20608887",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/emirates-fin-emirates-cabin-crew-sdsuu-20608887",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/aviation-and-airport-services/emirates-cabin-crew-dubai-b702fbc0",
+        "date_posted": "2026-10-01",
+        "date_expires": "2026-10-31",
+        "scraped_at": "2026-12-13 20:32:16",
+        "open_positions": 1,
+        "salary_range": "1 195–2 864 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "Join Emirates as a Emirates Cabin Crew and grow your career in Dubai. Check the job details and apply now.",
+        "description": "Emirates Cabin Crew are sought to deliver the Fly Better onboard experience to passengers across 140+ global destinations. Based in Dubai, this full-time, permanent role involves ensuring passenger safety and comfort, managing onboard service, maintaining cabin cleanliness, and responding to requests. As a natural team player, you must be at least 160cm tall, 21 years old, and able to meet UAE employment visa requirements. At least one year of hospitality or customer service experience is required. Fluency in written and spoken English is essential, with additional languages advantageous. You will enjoy furnished accommodation provided free of charge, with utilities paid by the company, and free transport between accommodation and the airport/training college.",
+        "what_we_expect": [
+          "Fluent in written and spoken English.",
+          "A natural team player with a personality that shines.",
+          "At least 160cm tall and able to reach 212cm high.",
+          "Able to meet the UAE’s employment visa requirements.",
+          "At least 21 years old.",
+          "At least 1 year of hospitality or customer service experience."
+        ],
+        "job_responsibilities": [
+          "Ensure the safety and comfort of our passengers.",
+          "Manage onboard service.",
+          "Maintain cabin cleanliness throughout each flight.",
+          "Respond to passenger requests.",
+          "Work collaboratively with fellow colleagues to ensure a smooth flight."
+        ],
+        "what_we_offer": [
+          "Career progression opportunities.",
+          "Furnished accommodation provided free of charge with utilities paid by the company.",
+          "Free company transport between accommodation and the airport/training college.",
+          "Variable flying pay that increases based on flying hours.",
+          "30 calendar days of leave per year for personal use."
+        ],
+        "search_keywords": "cabin crew, aviation, dubai, emirates, customer service",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/10.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:32:19",
+    "jobs": [
+      {
+        "id": "867b2633",
+        "job_id": "technical-designer-pori-867b2633",
+        "processed": true,
+        "title": "Technical Designer",
+        "company": "Porin Puukaluste Oy",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Pori"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/porin-puukaluste-tekninen-suunnittelija-kalustesuunnittelu-sdsuu-20784114",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/porin-puukaluste-tekninen-suunnittelija-kalustesuunnittelu-sdsuu-20784114",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/technical-designer-pori-867b2633",
+        "date_posted": "2026-12-11",
+        "date_expires": "2027-01-10",
+        "scraped_at": "2026-12-13 20:32:19",
+        "open_positions": 1,
+        "salary_range": "Palkka 3 000–3 500 €/kk osaamisesi ja kokemuksesi mukaan",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Apply now for a Technical Designer role at Porin Puukaluste Oy. Join the team and build your career in Pori.",
+        "description": "Technical Designer at Porin Puukaluste Oy in Pori seeks a skilled professional with experience in furniture design and manufacturing methods. Responsibilities include 3D modeling with Fusion 360 and IMOS, designing furniture structures, generating manufacturing files, and collaborating with project management. Ideal candidates will have a background in furniture or wood product design, fluency in Finnish, and proficiency in Microsoft 365 programs. This permanent, full-time role offers a competitive salary and the chance to work on diverse projects from schools to cruise ships. Join a dynamic team and contribute to the development of plans and technical documentation.",
+        "what_we_expect": [
+          "Previous experience in furniture or wood product design.",
+          "Fusion 360 expertise or strong experience with other 3D CAD programs and readiness to adopt Fusion 360 quickly.",
+          "Knowledge of sheet materials, helo and carpentry manufacturing methods.",
+          "Smooth use of Microsoft 365 programs.",
+          "Fluent Finnish language skills.",
+          "Precision and self-initiative in work attitude."
+        ],
+        "job_responsibilities": [
+          "3D modeling of furniture and preparation of production images with Fusion 360 and IMOS design programs.",
+          "Designing furniture structures and joints with efficient manufacturing in mind.",
+          "Generating manufacturing files for production and CNC machines.",
+          "Cooperation with project management, production of both factories and customers.",
+          "Development of plans and maintenance of technical documentation."
+        ],
+        "what_we_offer": [
+          "Permanent and full-time employment.",
+          "Salary 3,000–3,500 €/month depending on your skills and experience.",
+          "Versatile and interesting furniture projects from schools to cruise ships.",
+          "Modern design tools and a constantly developing m."
+        ],
+        "search_keywords": "technical designer furniture design 3D modeling manufacturing",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/12.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:32:22",
+    "jobs": [
+      {
+        "id": "1409492e",
+        "job_id": "cnc-machinist-pori-1409492e",
+        "processed": true,
+        "title": "CNC Machinist",
+        "company": "Porin Puukaluste Oy",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Pori"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/porin-puukaluste-cnc-koneistaja-sdsuu-20784134",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/porin-puukaluste-cnc-koneistaja-sdsuu-20784134",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/cnc-machinist-pori-1409492e",
+        "date_posted": "2026-12-11",
+        "date_expires": "2027-01-10",
+        "scraped_at": "2026-12-13 20:32:22",
+        "open_positions": 1,
+        "salary_range": "Palkan 15–17 €/h osaamisesi ja kokemuksesi mukaan",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Porin Puukaluste Oy is looking for a CNC Machinist in Pori. Don't miss this opportunity — apply today.",
+        "description": "CNC Machinist at Porin Puukaluste Oy in Pori, Finland, seeks a skilled professional with experience in CNC machining, particularly with wood or sheet materials. Responsibilities include machining plate parts and 5-axis operations, creating and optimizing machining programs with Biesse bSolid software, performing tool changes and daily maintenance, ensuring quality and dimensions, and collaborating closely with designers and production teams. Permanent, full-time employment offers a salary of 15–17 €/h based on skills and experience, working on diverse furniture projects with a modern machine base. Fluency in Finnish is required, and English is a significant advantage. Apply by January 8 for this exciting opportunity.",
+        "what_we_expect": [
+          "Previous experience with CNC machining, preferably with wood or sheet materials.",
+          "Ability to read blueprints, measurements and 3D models.",
+          "Safe working methods with machines and tools.",
+          "Willingness to move between Pori and Rauma factories if necessary.",
+          "Fluent Finnish language skills."
+        ],
+        "job_responsibilities": [
+          "Machining of plate parts and 5-axis machining with CNC machining centers.",
+          "Creating, modifying and optimizing machining programs with the Biesse bSolid software.",
+          "Tool change, machine settings and daily maintenance.",
+          "Checking the quality and dimensions before the next work phase.",
+          "Close cooperation with designers and other production and giving feedback on manufacturability."
+        ],
+        "what_we_offer": [
+          "Permanent and full-time employment.",
+          "Salary 15–17 €/h depending on your skills and experience.",
+          "Versatile and varied furniture projects.",
+          "A modern, constantly updated machine base.",
+          "Familiarization with machines and operating methods.",
+          "Close cooperation with designers and other production."
+        ],
+        "search_keywords": "CNC Machinist Pori furniture manufacturing",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/28.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:32:25",
+    "jobs": [
+      {
+        "id": "f5f1e7f1",
+        "job_id": "foreman-of-food-production-vantaa-f5f1e7f1",
+        "processed": true,
+        "title": "Foreman of Food Production",
+        "company": "HKFoods",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/elintarviketuotannon-tyonjohtaja-shsks-20797930",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/elintarviketuotannon-tyonjohtaja-shsks-20797930",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/foreman-of-food-production-vantaa-f5f1e7f1",
+        "date_posted": "2026-12-13",
+        "date_expires": "2027-01-12",
+        "scraped_at": "2026-12-13 20:32:25",
+        "open_positions": 1,
+        "salary_range": "salary is €3,816/month",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Foreman of Food Production at HKFoods in Vantaa. Check the requirements and apply today.",
+        "description": "Become a foreman at HKFoods in Vantaa, where you'll be responsible for the operation of your department and personnel planning in cooperation with the production manager and other supervisors. As a supervisor for your shift, you'll monitor operations, metrics, and goals, ensuring quality, hygiene, and product safety. You'll also develop staff well-being and skills, and work closely with maintenance, quality, and production planning. With experience in the food industry, a degree in food or process industry, excellent interaction skills, and experience in information systems like SAP and MS Office, you'll thrive in this full-time, permanent role.",
+        "what_we_expect": [
+          "Experience in the food industry.",
+          "Degree in the food industry, process industry or similar.",
+          "Excellent interaction and cooperation skills.",
+          "Ability to work independently and quickly react to changing situations and overall control of things even under pressure.",
+          "Experience in information systems, e.g. SAP, MS Office for management.",
+          "Previous experience as a supervisor is an advantage."
+        ],
+        "job_responsibilities": [
+          "Responsible for the operation of your department and personnel planning in cooperation with the production manager and other supervisors.",
+          "Act as a supervisor for the employees of your shift.",
+          "Monitor your department's operations, metrics and goals and are responsible for quality and self-monitoring, hygiene and product safety.",
+          "Responsible for your department's internal communication and the development of the staff's well-being and skills in cooperation with your supervisor and other stakeholders.",
+          "Work actively in cooperation with maintenance, quality and production planning."
+        ],
+        "what_we_offer": [
+          "Access to comprehensive employee benefits, such as occupational health care with dental benefits.",
+          "Employee store benefits.",
+          "Sports and culture pass benefits that support well-being.",
+          "Affordable meals in the staff restaurant.",
+          "The Vantaa location also has its own gym for staff use free of charge."
+        ],
+        "search_keywords": "foreman food production supervisor meat preparation Vantaa HKFoods",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/10.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:32:29",
+    "jobs": [
+      {
+        "id": "4d3bb8b1",
+        "job_id": "electrical-maintenance-expert-espoo-ja-2-muuta-4d3bb8b1",
+        "processed": true,
+        "title": "Electrical Maintenance Expert",
+        "company": "Gasgrid",
+        "job_category": "energy-and-utilities",
+        "jobLocation": [
+          "Espoo ja 2 muuta"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/sahkoasiantuntija-smsps-20798129",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/sahkoasiantuntija-smsps-20798129",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/energy-and-utilities/electrical-maintenance-expert-espoo-ja-2-muuta-4d3bb8b1",
+        "date_posted": "2026-12-11",
+        "date_expires": "2027-01-10",
+        "scraped_at": "2026-12-13 20:32:29",
+        "open_positions": 1,
+        "salary_range": "salary and bonus system, we offer you e",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "Start your next job as a Electrical Maintenance Expert at Gasgrid. Great opportunity in Espoo ja 2 muuta — apply now.",
+        "description": "Gasgrid, the network operator responsible for Finland's gas transmission system and the builder of the national hydrogen network, seeks a dedicated Electrical Maintenance Expert for a permanent, full-time position. As an Electrical Maintenance Expert, you will be responsible for the maintenance and development of electrical equipment, coordinating maintenance with service providers, and acting as the head of operation for electrical equipment. The role involves working with a diverse range of electrical systems, from low voltage to 20 kV equipment, ATEX environments, and high voltage frequency converter drives. You will work primarily in southern Finland, with some travel required.",
+        "what_we_expect": [
+          "Experience with various electrical equipment.",
+          "Background on maintenance.",
+          "Good interaction and cooperation skills.",
+          "A few years of work experience in similar positions.",
+          "A technical degree suitable for the position, e.g. Engineer, DI or technician.",
+          "S1 electrical qualification (or the possibility of obtaining it)."
+        ],
+        "job_responsibilities": [
+          "Responsible for the maintenance and development of electrical equipment and coordinate maintenance together with our service providers.",
+          "Act as the head of operation of electrical equipment."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "electrical maintenance expert, maintenance, electrical equipment, Finland, ATEX",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/23.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:32:32",
+    "jobs": [
+      {
+        "id": "64eeef53",
+        "job_id": "clinical-expert-in-pharmacy-cosmetics-vantaa-64eeef53",
+        "processed": true,
+        "title": "Clinical Expert in Pharmacy Cosmetics",
+        "company": "Tamro Oyj",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/tamro-kliininen-asiantuntija-apteekkikosmetiikka-sdsuu-20801642",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/tamro-kliininen-asiantuntija-apteekkikosmetiikka-sdsuu-20801642",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/clinical-expert-in-pharmacy-cosmetics-vantaa-64eeef53",
+        "date_posted": "2026-12-11",
+        "date_expires": "2027-01-10",
+        "scraped_at": "2026-12-13 20:32:32",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English",
+          "Swedish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Clinical Expert in Pharmacy Cosmetics at Tamro Oyj in Vantaa. Apply now and take the next step in your career.",
+        "description": "We are seeking a clinical expert in pharmacy cosmetics to strengthen Tamro Oyj's representative products unit. As a key player in the capital region and major Finnish cities, you will expertly sell pharmacy cosmetic brands to designated pharmacies and customer groups, open new customers, and develop their selections, visibility, and sales. You will train pharmacy cosmetics managers and other personnel on skin care, products, and recommendations, support Tamro's field salespeople, and implement product launches, campaigns, and store measures with customers. You will plan customer visits and growth measures, monitor goal achievement, and record customer work in the CRM system.",
+        "what_we_expect": [
+          "Master of Science (AMK) degree or other suitable training.",
+          "Strong skin care and dermocosmetics product knowledge.",
+          "Evidence of goal-oriented sales work.",
+          "Pharmacy or B2B field sales experience.",
+          "Ability to train and present convincingly.",
+          "Build long-term customer relationships."
+        ],
+        "job_responsibilities": [
+          "Expert sales of pharmacy cosmetic brands in designated pharmacies and customer groups.",
+          "Open new pharmacy customers and develop the selections, visibility, and sales of current customers.",
+          "Train pharmacy cosmetics managers and other personnel on skin care, products, and their recommendations.",
+          "Support the skills of Tamro's own field salespeople.",
+          "Put product launches, campaigns, and store measures into practice together with customers.",
+          "Plan customer visits and growth measures, monitor the achievement of goals, and record customer work in the CRM system."
+        ],
+        "what_we_offer": [
+          "Opportunity to combine skin care expertise with business development and visible customer work.",
+          "Responsible and independent task.",
+          "Work with growing top brands.",
+          "Influence the growth of pharmacy cosmetics.",
+          "Develop skills together with experienced sales and product group management professionals.",
+          "Promote sales together with a competent team, which includes pharmacy representatives and product group managers."
+        ],
+        "search_keywords": "clinical expert pharmacy cosmetics sales marketing dermocosmetics skin care",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/2.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:32:34",
+    "jobs": [
+      {
+        "id": "d47cc620",
+        "job_id": "electrical-project-manager-tampere-ja-1-muu-d47cc620",
+        "processed": true,
+        "title": "Electrical Project Manager",
+        "company": "Laiho Group",
+        "job_category": "management-and-leadership",
+        "jobLocation": [
+          "Tampere ja 1 muu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/laiho-group-sahkoalan-projektipaallikko-pirkanmaa-ja-kanta-hame-sdsuu-20801462",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/laiho-group-sahkoalan-projektipaallikko-pirkanmaa-ja-kanta-hame-sdsuu-20801462",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/management-and-leadership/electrical-project-manager-tampere-ja-1-muu-d47cc620",
+        "date_posted": "2026-12-11",
+        "date_expires": "2027-01-10",
+        "scraped_at": "2026-12-13 20:32:34",
+        "open_positions": 1,
+        "salary_range": "4 000–6 000 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Electrical Project Manager role at Laiho Group. Join the team and build your career in Tampere ja 1 muu.",
+        "description": "Laiho Group is seeking an Electrical Project Manager to lead versatile electrification projects and service and maintenance work in the Pirkanmaa and Kanta-Häme regions. Responsibilities include handling and implementing projects, monitoring progress, negotiating with customers, and managing personnel. Requirements are experience in electrical contracting, training in electrical engineering, project and personnel management skills, and good interaction and negotiation abilities. Join a close-knit team where you can make a significant impact on the company's operations. Apply now for a permanent, full-time position offering competitive salary and growth opportunities.",
+        "what_we_expect": [
+          "Experience in electrical contracting or electrical service and maintenance activities.",
+          "Training in the electrical engineering field.",
+          "A good understanding of the overall economics of projects and maintenance activities.",
+          "Project management experience.",
+          "Personnel management experience.",
+          "Good interaction and negotiation skills."
+        ],
+        "job_responsibilities": [
+          "Handling and implementation of electrical contracting projects and service and maintenance works.",
+          "Monitoring the progress of projects in terms of finances, schedules and quality.",
+          "Implementing project procurement related to projects.",
+          "Organizing service and maintenance work.",
+          "Negotiating in the customer interface.",
+          "Planning and being responsible for the implementation of project changes and additions."
+        ],
+        "what_we_offer": [
+          "Responsibility in the task according to your skill level.",
+          "Support of competent colleagues and management.",
+          "Impact on the company's operations with your own expertise."
+        ],
+        "search_keywords": "project manager electrical contracting maintenance Pirkanmaa Kanta-Häme",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/27.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:32:37",
+    "jobs": [
+      {
+        "id": "fabf6f36",
+        "job_id": "construction-contracting-manager-espoo-fabf6f36",
+        "processed": true,
+        "title": "Construction & Contracting Manager",
+        "company": "Steady Technology Oy",
+        "job_category": "security-and-safety",
+        "jobLocation": [
+          "Espoo"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/construction-contracting-manager-sdsuu-20801640",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/construction-contracting-manager-sdsuu-20801640",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/security-and-safety/construction-contracting-manager-espoo-fabf6f36",
+        "date_posted": "2026-12-13",
+        "date_expires": "2027-01-12",
+        "scraped_at": "2026-12-13 20:32:37",
+        "open_positions": 1,
+        "salary_range": "6 000–7 500 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Discover a new job opportunity as a Construction & Contracting Manager at Steady Technology Oy in Espoo. Apply now and take the next step in your career.",
+        "description": "Steady Technology Oy, a Finnish nuclear technology company developing the LDR-50 small modular reactor, seeks a Construction & Contracting Manager to shape project delivery strategies and execution approaches. Reporting to the Chief Delivery Officer, you will develop scalable plant delivery models, engage contractors, and lead contract negotiations. With a focus on integrity, cooperation, and innovation, this role requires a minimum of 8 years of experience in major industrial projects, a technical degree, and a solid understanding of construction planning and execution. Fluency in Finnish and English is essential. Join us in advancing clean energy solutions and contributing to our goal of launching zero-emission heating plants by 2030.",
+        "what_we_expect": [
+          "Bachelor's or Master's degree in Engineering, Construction Management, or a related technical field.",
+          "A minimum of 8 years of relevant experience in major industrial, energy, infrastructure, or other capital projects.",
+          "Experience in project development, project delivery, or construction management, with a solid understanding of construction planning, constructability, and execution.",
+          "Proven experience in tendering, contractor selection, contract preparation, a."
+        ],
+        "job_responsibilities": [
+          "Develop the company's construction execution and contracting strategies and contribute to the development of scalable plant delivery models, including EPC, EPCM, and other contracting arrangements.",
+          "Identify, evaluate, and engage potential contractors and strategic delivery partners, including their early involvement in project development.",
+          "Define contract packaging, scope boundaries, and interface responsibilities, and lead competitive tendering, contractor selection, and contract negotiations.",
+          "Work closely with engineering teams, contractors, and delivery partners to integrate constructability, installation, site logistics, safety, and quality requirements into project development.",
+          "Contribute to cost estimation, project scheduling, risk assessment, and execution planning in collaboration with internal and external stakeholders.",
+          "Develop construction and contracting processes, standards, and practices to support scalable plant deliveries."
+        ],
+        "what_we_offer": [
+          "Epassi benefits: lunch and flex benefit (incl. Culture, sports, health, massage, commuting, dental care)."
+        ],
+        "search_keywords": "construction management contracting strategies project development industrial projects",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/21.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:32:40",
+    "jobs": [
+      {
+        "id": "9272487f",
+        "job_id": "customer-account-manager-helsinki-ja-1-muu-9272487f",
+        "processed": true,
+        "title": "Customer Account Manager",
+        "company": "Netvisor Solutions",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Helsinki ja 1 muu"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/netvisor-solutions-customer-account-manager-netvisor-customer-success-helsinki-sdsuu-20800736",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/netvisor-solutions-customer-account-manager-netvisor-customer-success-helsinki-sdsuu-20800736",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/customer-account-manager-helsinki-ja-1-muu-9272487f",
+        "date_posted": "2026-12-11",
+        "date_expires": "2027-01-10",
+        "scraped_at": "2026-12-13 20:32:40",
+        "open_positions": 1,
+        "salary_range": "salary expectations as soon as possible, howeve",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "Netvisor Solutions is hiring a Customer Account Manager in Helsinki ja 1 muu. Explore the job responsibilities, benefits, and apply today.",
+        "description": "Customer Account Manager at Netvisor Solutions in Helsinki, you will manage and grow a portfolio of strategically important customers, using your strong financial management and Netvisor skills to improve their processes and solve challenges. You will act as a trusted advisor, coordinate with stakeholders, and organize customer events. Identifying opportunities for additional sales and handling contract negotiations are key. You will also contribute to product development and process improvements, measured by customer satisfaction and portfolio growth. Strong experience in customer management and a consultative approach are essential.",
+        "what_we_expect": [
+          "Strong financial management skills.",
+          "Strong Netvisor skills.",
+          "Experience in customer work, for example customer management, Customer Success tasks, consulting or accounting work.",
+          "Evidence of successful customer management.",
+          "Consultative approach.",
+          "A commercial eye."
+        ],
+        "job_responsibilities": [
+          "Coordinate the entirety of your own customer portfolio and hold the strings in your hands between the customer and various stakeholders.",
+          "Meet your customers according to their needs and wishes, and you organize and participate in customer events.",
+          "Act as the client's trusted advisor: help to improve processes and solve the everyday challenges of financial management with the help of Netvisor.",
+          "Identify where other products of Netvisor Solutions, wider use of Netvisor or integrations would bring added value to the customer, and handle additional sales or forward leads.",
+          "Be responsible for the contract negotiations of the clients in your portfolio.",
+          "Act as a sales substance expert and participate in sales demos if necessary."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "customer success, account management, financial management, software solutions, sales, consulting",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/29.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-13 20:32:43",
+    "jobs": [
+      {
+        "id": "e3fc7e12",
+        "job_id": "equipment-manager-vantaa-e3fc7e12",
+        "processed": true,
+        "title": "Equipment Manager",
+        "company": "Remeo Group Oy",
+        "job_category": "business-and-administration",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [],
+        "jobapply_link": "https://duunitori.fi/tyopaikat/tyo/kalustopaallikko-srsem-20800817",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/kalustopaallikko-srsem-20800817",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/business-and-administration/equipment-manager-vantaa-e3fc7e12",
+        "date_posted": "2026-12-11",
+        "date_expires": "2027-01-10",
+        "scraped_at": "2026-12-13 20:32:43",
+        "open_positions": 1,
+        "salary_range": "Competitive hourly wage based on Finnish collective agreements and other company and links",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "Join Remeo Group Oy as a Equipment Manager and grow your career in Vantaa. Check the job details and apply now.",
+        "description": "At Remeo Group Oy in Vantaa, we seek a development-oriented Equipment Manager to oversee the strategic planning, operational management, and long-term development of our fleet. This role involves planning investments, defining vehicle needs, supplier cooperation, cost monitoring, and fleet replacement planning. You will also optimize fleet utilization and ensure legal compliance. With a suitable university degree or practical experience, strong procurement expertise, financial acumen, and excellent communication skills, you will drive the efficient use of our fleet and contribute to the circular economy. Reporting to the optimization and development manager, you will have the opportunity to significantly impact fleet management and future solutions.",
+        "what_we_expect": [
+          "A suitable university degree and/or strong skills acquired through practice.",
+          "Solid procurement expertise and the ability to manage large and diverse fleets.",
+          "Vision, development approach and experience in the development of fleet management and related operating methods.",
+          "Financial understanding, analysis, and reporting skills.",
+          "Organizational ability, self-directed working attitude and good cooperation, interaction, and negotiation skills.",
+          "Finnish and English language skills."
+        ],
+        "job_responsibilities": [
+          "Planning of fleet investments and preparation of investment proposals.",
+          "Defining the need for new vehicles and procurement.",
+          "Supplier cooperation and its development.",
+          "Cost monitoring, budgeting, and fleet replacement planning.",
+          "Optimizing and developing the utilization rate of the fleet in cooperation with different partners.",
+          "Orders, maintenance, and inspections related to the fleet."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "equipment manager fleet management procurement operations",
+        "display_mode": "fallback",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/20.png"
+      }
+    ]
   }
 ]
