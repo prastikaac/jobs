@@ -77,6 +77,10 @@ PROCESSING_FIELDS = {
     "what_we_expect",
     "job_responsibilities",
     "what_we_offer",
+    "ai_data",
+    "unified_debug",
+    "source_title",
+    "source_jobcontent",
 }
 
 
