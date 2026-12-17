@@ -1,0 +1,69 @@
+IMPROVEMENT: AUTOMATIC EMPLOYER JOB DISCOVERY WITHOUT AI
+=======================================================
+
+Add a deterministic employer-portal discovery fallback to Step 2 of the existing five-step job processing system. Run this fallback when Työmarkkinatori, Duunitori or Jobly does not provide a direct employer portal link.
+
+1. EXTRACT SEARCH INFORMATION
+
+Use the original job board record to collect:
+- Employer/company name
+- Original job title (in its original language)
+- Job location
+- Publication date and application deadline, if available
+- Vacancy reference or external job ID, if available
+- Distinctive sentences from the original job description
+
+2. FIND THE ORIGINAL EMPLOYER JOB ADVERTISEMENT
+
+First follow the job board's application link and any redirects, when available. If this does not lead to an exact employer vacancy, search using a search engine API, the employer's careers website or a known recruitment platform.
+
+Example search:
+"Palvelupäällikkö" "digipalvelu" "Academic Work" "Helsinki"
+
+Use the employer name, original title, location and distinctive phrases to find candidate advertisements. Respect website access restrictions, API quotas and rate limits.
+
+3. SCRAPE CANDIDATE JOB PAGES
+
+Use HTTPX or Requests, BeautifulSoup and Playwright where JavaScript rendering is necessary.
+
+Extract the actual job advertisement, JSON-LD and relevant structured fields. Exclude navigation, marketing material, duplicated descriptions and unrelated vacancies.
+
+4. VERIFY THE EXACT JOB MATCH WITHOUT AI
+
+Use Python to compare:
+- Employer identity
+- Vacancy reference or external job ID
+- Original and normalized job title
+- Job location or advertised locations
+- Description similarity
+- Publication dates and deadlines, where available
+
+Use RapidFuzz for text matching and TF-IDF with cosine similarity for longer descriptions. Use a matching vacancy reference or strong distinctive-text evidence plus matching employer and location. Do not rely solely on employer and title, and do not accept contradictory or ambiguous candidates.
+
+5. SAVE ONLY CONFIRMED MATCHES
+
+If the original employer vacancy is confirmed and still active:
+- Save the employer's job details in employer_rawjobs.json using the same internal ID as the job board record.
+- Store the confirmed employer_portal_link, actual application destination, matching evidence, source URL and scraping timestamp.
+- Preserve the original rawjobs.json record.
+- Pass both records to Step 3 for source reconciliation and verification.
+
+If no exact match is found:
+- Do not create a placeholder employer record.
+- Record a status such as not_found, ambiguous_match, inaccessible or no_external_portal as appropriate.
+- Continue to Step 3 using the original job board record.
+- Never substitute an unrelated vacancy or invent missing details.
+
+IMPLEMENTATION NOTES
+
+Recommended tools:
+- Search engine API: discover candidate vacancies
+- Requests / HTTPX: fetch pages and follow redirects
+- BeautifulSoup: extract main HTML content
+- Playwright: render JavaScript-heavy sites when needed
+- JSON-LD parser: extract structured data
+- RapidFuzz and TF-IDF/cosine similarity: deterministic matching
+
+Performance: approximately 3–15 seconds per discovery attempt under favorable conditions; this is an estimate, not a measured benchmark. Slow websites, retries, rate limits and browser rendering may take longer. Use caching, bounded concurrency and timeouts.
+
+No AI or GPU processing is required for this discovery and matching stage. It cannot guarantee that every employer vacancy will be found. Prioritize accurate matches over maximum coverage.

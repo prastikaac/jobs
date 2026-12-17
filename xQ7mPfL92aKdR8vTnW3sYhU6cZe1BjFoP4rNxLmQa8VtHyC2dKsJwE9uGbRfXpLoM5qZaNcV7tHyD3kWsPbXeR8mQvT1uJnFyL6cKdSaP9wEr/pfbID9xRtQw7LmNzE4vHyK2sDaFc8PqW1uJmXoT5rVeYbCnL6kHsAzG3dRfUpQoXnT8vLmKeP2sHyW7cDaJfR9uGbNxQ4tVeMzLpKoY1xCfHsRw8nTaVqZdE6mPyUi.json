@@ -346268,7 +346268,7 @@
         "application_deadline": "2026-12-31",
         "scraped_at": "2026-12-17 23:34:33",
         "open_positions": 1,
-        "salary_range": "2,001–2,500 €/month",
+        "salary_range": "€12,59 gross per hour",
         "workTime": "Full-time",
         "continuityOfWork": "Permanent",
         "employment_relationship": "Employment relationship",
@@ -346278,12 +346278,12 @@
         "language_requirements": [
           "English"
         ],
-        "meta_description": "Get started in a new job as a Cleaner at Nirmata Oy in Loviisa. Check the requirements and apply today. Explore the full role overview and application link.",
-        "description": "Nirmata Oy is seeking a full-time, permanent cleaner to perform general cleaning tasks at apartments and other assigned premises in Loviisa. The role involves cleaning common areas, kitchens, bathrooms, and construction site cabins, as well as maintaining cleanliness across all assigned locations. The cleaner will also be responsible for emptying bins, sorting waste, replenishing supplies, and following cleaning schedules and safety instructions. The position offers a stable, long-term employment opportunity with a focus on safe and efficient cleaning practices.",
+        "meta_description": "Apply now for a Cleaner role at Nirmata Oy. Join the team and build your career in Loviisa. Review the full job details and submit your application today.",
+        "description": "Nirmata Oy is seeking a full-time, permanent cleaner to perform general cleaning tasks at apartments and other assigned premises in Loviisa. The role involves vacuuming and mopping floors, wiping surfaces, and cleaning kitchens, bathrooms, and common areas. Responsibilities also include construction site cabins and overall cleaning on construction sites. The cleaner will empty bins, sort waste, replenish supplies, follow cleaning schedules and safety instructions, use cleaning products and equipment safely, and report any maintenance issues. Working English is required to understand cleaning and safety instructions and communicate with the supervisor. The position offers a base pay of €12,59 gross per hour plus any applicable supplements under the Property Services Sector Collective Agreement. The planned start date is 11 January 2027.",
         "what_we_expect": [
-          "Working English is required. You must be able to understand cleaning and safety instructions and communicate with your supervisor in English.",
-          "Ability to carry out routine cleaning safely and follow a work schedule. We provide training on site procedures and cleaning products.",
-          "Chinese language is seen as a plus."
+          "Working English is required to understand cleaning and safety instructions and communicate with the supervisor.",
+          "Ability to carry out routine cleaning safely and follow a work schedule.",
+          "Training on site procedures and cleaning products will be provided."
         ],
         "job_responsibilities": [
           "Vacuum and mop floors, wipe surfaces, and clean kitchens, bathrooms and common areas.",
@@ -346292,10 +346292,11 @@
           "Follow cleaning schedules and safety instructions, use cleaning products and equipment safely, and report any maintenance issues."
         ],
         "what_we_offer": [
-          "Permanent, full-time employment, 40 hours per week.",
-          "Planned start: 11 January 2027."
+          "Permanent, full-time employment with 40 hours per week.",
+          "Base pay of €12,59 gross per hour plus any applicable supplements under the Property Services Sector Collective Agreement.",
+          "Training on site procedures, the proper use of cleaning products, and safe working practices."
         ],
-        "search_keywords": "cleaner, cleaning, maintenance, property services, Loviisa",
+        "search_keywords": "cleaner, cleaning, maintenance, property services, construction site",
         "field_evidence": {
           "title": {
             "value": "Cleaner",
@@ -346328,23 +346329,23 @@
             "verification_status": "missing"
           },
           "salary_range": {
-            "value": "2,001–2,500 €/month",
-            "source": "board_structured_data",
-            "supporting_text": "Job board structured salary_range: 2,001–2,500 €/month",
+            "value": "€12,59 gross per hour",
+            "source": "board_written_description",
+            "supporting_text": "- Base pay: **€12,59 gross per hour** plus any applicable supplements under the Property Services Sector Collective Agreement (_Kiinteistöpalvelualan TES_).",
             "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
-            "verification_status": "verified"
+            "verification_status": "reconciled_higher_priority"
           },
           "open_positions": {
             "value": 1,
             "source": "board_structured_data",
-            "supporting_text": "- Base pay: **€12,59 gross per hour** plus any applicable supplements under the Property Services Sector Collective Agreement (_Kiinteistöpalvelualan TES_).",
+            "supporting_text": "**Cleaner (Siivooja) | Full-time, permanent | Loviisa**",
             "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
             "verification_status": "verified"
           },
           "application_deadline": {
             "value": "2026-12-31",
             "source": "board_structured_data",
-            "supporting_text": "Job board structured application_deadline: 2026-12-31",
+            "supporting_text": "**Cleaner (Siivooja) | Full-time, permanent | Loviisa**",
             "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
             "verification_status": "verified"
           },
@@ -346388,7 +346389,7 @@
               "English"
             ],
             "source": "board_structured_data",
-            "supporting_text": "- **Working English is required.** You must be able to understand cleaning and safety instructions and communicate with your supervisor in English.",
+            "supporting_text": "**What youll need**",
             "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
             "verification_status": "verified"
           },
@@ -346484,25 +346485,25 @@
         "application_deadline": "2027-01-31",
         "scraped_at": "2026-12-17 23:34:37",
         "open_positions": 1,
-        "salary_range": "According to Finnish collective agreement (TES)",
+        "salary_range": "3 248 €/kk (minimipalkka), vähintään 65 % minimipalkasta (ei itsenäisiä näöntutkimuksia), vähintään 75 % (itsenäiset näöntutkimukset)",
         "workTime": "Full-time",
         "continuityOfWork": "Temporary, Summer job",
         "employment_relationship": "Employment relationship",
-        "duration_of_temporary": "May–August 2027",
-        "working_hours": "Approx. 15 h/month, Mon & Wed evenings",
+        "duration_of_temporary": "",
+        "working_hours": "",
         "application_instructions": "",
         "language_requirements": [
           "Finnish"
         ],
-        "meta_description": "Discover a new job opportunity as a Summer Job 2027 - Optometry Students at Specsavers Finland in Helsinki. Apply now and take the next step in your career. Read the full details and requirements.",
-        "description": "Specsavers is seeking summer workers across Finland! We are a family-run and entrepreneurial optician chain where you'll truly enjoy working with colleagues and customers. If you want to gain valuable work experience, develop your skills, and spend the summer as part of a top team, we're looking for optometry students for summer positions in our stores throughout Finland. At Specsavers, you'll be part of a local, entrepreneurial store where your support team consists of knowledgeable and encouraging colleagues. Together, we make meaningful work in the field of eye care and help more people see better. You can be either just starting your studies or further along, and you can work as an optician sales assistant or in optometry tasks, depending on your study progress. We offer you the opportunity to get to know the daily life of an optometrist and experience what it's like to work in a store. You'll have the chance to learn and grow with the support of experienced colleagues. Working hours are scheduled between May and August and can be arranged flexibly. The salary is at least 65% of the minimum wage if you don't perform independent eye exams, and at least 75% if you do.",
+        "meta_description": "A new job opportunity is available at Specsavers Finland as a Summer Job 2027 - Optometry Students in Helsinki. Learn more about the role and apply now. View key responsibilities and requirements.",
+        "description": "Specsavers is seeking summer workers across Finland! Are you looking to join our family-run, entrepreneurial optician chain? We offer a truly enjoyable work environment where colleagues and customers are valued. Would you like to gain valuable work experience, develop your skills, and spend the summer as part of a top-tier team? We are looking for optometry students for summer positions in our Specsavers stores throughout Finland. At Specsavers, you will be part of a local, entrepreneurial store where your support is provided by knowledgeable and encouraging colleagues. Together, we make a meaningful impact in the field of eye care and help more people see better. You can be either just starting your studies or further along, and you can work in the store as an optician salesperson or in optometry tasks, depending on your study progress. We offer you the opportunity to get to know the daily life of an optometrist and experience what it's like to work in a store. You will have the chance to learn and grow with the support of experienced colleagues. The work period falls between May and September and is flexible. Your pay is determined by your skills and responsibilities. The pay rate is based on the optometrist's TES minimum wage, 3 248 €/month.",
         "what_we_expect": [],
         "job_responsibilities": [
-          "You will gain valuable work experience and develop your skills.",
-          "You will work as an optician sales assistant or in optometry tasks, depending on your study progress.",
-          "You will have the opportunity to learn and grow with the support of experienced colleagues.",
-          "You will be part of a local, entrepreneurial store where your support team consists of knowledgeable and encouraging colleagues.",
-          "You will make meaningful work in the field of eye care and help more people see better."
+          "You will gain valuable work experience in a store environment.",
+          "You will develop your skills with the support of experienced colleagues.",
+          "You will have the opportunity to learn and grow in a supportive team.",
+          "You will be part of a top-tier team that values both colleagues and customers.",
+          "You will be involved in optometry tasks or optician sales, depending on your study progress."
         ],
         "what_we_offer": [],
         "search_keywords": "Summer Job 2027 - Optometry Students Specsavers Finland Helsinki other",
@@ -346551,7 +346552,7 @@
             "verification_status": "verified"
           },
           "salary_range": {
-            "value": "According to Finnish collective agreement (TES)",
+            "value": "3 248 €/kk (minimipalkka), vähintään 65 % minimipalkasta (ei itsenäisiä näöntutkimuksia), vähintään 75 % (itsenäiset näöntutkimukset)",
             "source": "employer_portal",
             "supporting_text": "Palkan perusteena on optometristien TES:n mukainen minimipalkka, 3 248 €/kk. Palkkataso on vähintään 65 % minimipalkasta, mikäli et tee itsenäisiä näöntutkimuksia, ja vähintään 75 %, mikäli teet näöntutkimuksia itsenäise",
             "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
@@ -346593,18 +346594,18 @@
             "verification_status": "verified"
           },
           "duration_of_temporary": {
-            "value": "May–August 2027",
-            "source": "ai_verified_extraction",
-            "supporting_text": "Verified from source (duunitori)",
-            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
-            "verification_status": "verified"
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
           },
           "working_hours": {
-            "value": "Approx. 15 h/month, Mon & Wed evenings",
-            "source": "ai_verified_extraction",
-            "supporting_text": "Verified from source (duunitori)",
-            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
-            "verification_status": "verified"
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
           },
           "language_requirements": {
             "value": [
@@ -346651,7 +346652,7 @@
         },
         "contradictions": [],
         "display_mode": "ideal",
-        "image_url": "https://findjobsinfinland.fi/images/jobs/other/21.png"
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/2.png"
       }
     ]
   },

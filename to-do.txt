@@ -48,8 +48,33 @@ duplicate jobs across tyomarikantori, duunitori and jobly
 fix duunitori and jobly scraper
 
 
-1. Convert thefinnish_dictionary JSONL dictionary into an indexed SQLite database once.
-2. Extract relevant Finnish words and phrases from each job listing during ai process.
-3. Retrieve their English definitions from the database of finnish dictionary.
-4. Include those definitions alongside the original job listing in the AI prompt.
-5. Instruct the AI to select the correct meaning based on context.
+
+
+
+
+
+Scraping problem
+The stored jobcontent includes:
+- The original advertisement twice.
+- Website navigation.
+- Company marketing information.
+- Recruiter profile content.
+- Three unrelated job advertisements.
+This unnecessarily increases AI processing time and creates a risk of mixing information from unrelated jobs. Extract only the relevant job advertisement, excluding duplicate content and unrelated jobs.
+
+
+Never default an unknown vacancy count to one.
+
+Never infer language requirements from the advertisement's language without source.
+
+Validate supporting evidence before assigning verified status.
+
+Lock fields only after factual validation succeeds.
+
+It also mixes mandatory qualifications with preferred qualifications. These should be stored separately.
+
+
+and also make : if no what we offer what we expect and job responsibilities not given than generate it from job content but not from your own words of ai, only put facts that are in the job content
+
+
+put this C:\Users\achar\Documents\Programming\HTML CSS JS\JobsInFinland\employer_job_discovery.txt improvements for our step of getting data from employer portal, use this method only if there is no link of the employer job portal in published ad in tyomarikantori duunitori or jobly

@@ -15,21 +15,13 @@ if not exist "%PYTHON_EXE%" (
     set "PYTHON_EXE=python"
 )
 
-echo [1/2] Running Scraper...
-"%PYTHON_EXE%" scraper\run_scraper.py %*
-if %ERRORLEVEL% NEQ 0 (
-    echo [ERROR] Scraper failed!
-    exit /b %ERRORLEVEL%
-)
-
-echo.
-echo [2/2] Running Pipeline (Translation + AI + Site Gen)...
-"%PYTHON_EXE%" scraper\run_pipeline.py
+echo [1/1] Running 5-Step Batched Job Workflow (25 fresh jobs/batch, verified + unified AI)...
+"%PYTHON_EXE%" scraper\run_pipeline.py --full-workflow --batch-size 25 --max-batches 1 %*
 if %ERRORLEVEL% NEQ 0 (
     echo [ERROR] Pipeline failed!
     exit /b %ERRORLEVEL%
 )
 
 echo.
-echo [DONE] Scraper and Pipeline completed successfully.
+echo [DONE] 5-Step Workflow completed successfully.
 exit 0
