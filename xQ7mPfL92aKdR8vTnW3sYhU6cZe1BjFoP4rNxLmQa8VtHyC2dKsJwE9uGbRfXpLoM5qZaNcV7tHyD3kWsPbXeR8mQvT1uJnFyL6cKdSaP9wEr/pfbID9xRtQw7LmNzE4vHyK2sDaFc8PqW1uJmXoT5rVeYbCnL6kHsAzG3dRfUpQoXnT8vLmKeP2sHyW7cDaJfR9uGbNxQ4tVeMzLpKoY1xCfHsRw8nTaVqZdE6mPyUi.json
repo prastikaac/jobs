@@ -346236,5 +346236,621 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/21.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-17 23:34:33",
+    "jobs": [
+      {
+        "id": "0006255c",
+        "job_id": "cleaner-loviisa-0006255c",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Cleaner",
+        "company": "Nirmata Oy",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Loviisa"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "mailto:a83b3tong@gmail.com?subject=Application%20for%20the%20Job%20-%20Cleaner&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Cleaner.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+        "job_employer_email": "a83b3tong@gmail.com",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/cleaner-loviisa-0006255c",
+        "date_posted": "2026-12-17",
+        "date_expires": "2026-12-31",
+        "application_deadline": "2026-12-31",
+        "scraped_at": "2026-12-17 23:34:33",
+        "open_positions": 1,
+        "salary_range": "2,001–2,500 €/month",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "40 hours per week",
+        "application_instructions": "Email your CV in English to a83b3tong@gmail.com with the subject line Cleaner – Loviisa",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "Get started in a new job as a Cleaner at Nirmata Oy in Loviisa. Check the requirements and apply today. Explore the full role overview and application link.",
+        "description": "Nirmata Oy is seeking a full-time, permanent cleaner to perform general cleaning tasks at apartments and other assigned premises in Loviisa. The role involves cleaning common areas, kitchens, bathrooms, and construction site cabins, as well as maintaining cleanliness across all assigned locations. The cleaner will also be responsible for emptying bins, sorting waste, replenishing supplies, and following cleaning schedules and safety instructions. The position offers a stable, long-term employment opportunity with a focus on safe and efficient cleaning practices.",
+        "what_we_expect": [
+          "Working English is required. You must be able to understand cleaning and safety instructions and communicate with your supervisor in English.",
+          "Ability to carry out routine cleaning safely and follow a work schedule. We provide training on site procedures and cleaning products.",
+          "Chinese language is seen as a plus."
+        ],
+        "job_responsibilities": [
+          "Vacuum and mop floors, wipe surfaces, and clean kitchens, bathrooms and common areas.",
+          "Clean construction site cabins and perform overall cleaning on construction sites.",
+          "Empty bins, sort waste and replenish supplies.",
+          "Follow cleaning schedules and safety instructions, use cleaning products and equipment safely, and report any maintenance issues."
+        ],
+        "what_we_offer": [
+          "Permanent, full-time employment, 40 hours per week.",
+          "Planned start: 11 January 2027."
+        ],
+        "search_keywords": "cleaner, cleaning, maintenance, property services, Loviisa",
+        "field_evidence": {
+          "title": {
+            "value": "Cleaner",
+            "source": "board_structured_data",
+            "supporting_text": "**Cleaner (Siivooja) | Full-time, permanent | Loviisa**",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Nirmata Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Nirmata Oy is hiring a cleaner for general cleaning work at apartments and other assigned premises in Loviisa.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Loviisa"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "**Cleaner (Siivooja) | Full-time, permanent | Loviisa**",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "2,001–2,500 €/month",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured salary_range: 2,001–2,500 €/month",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "- Base pay: **€12,59 gross per hour** plus any applicable supplements under the Property Services Sector Collective Agreement (_Kiinteistöpalvelualan TES_).",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2026-12-31",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2026-12-31",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "**Cleaner (Siivooja) | Full-time, permanent | Loviisa**",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "**Cleaner (Siivooja) | Full-time, permanent | Loviisa**",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "40 hours per week",
+            "source": "board_written_description",
+            "supporting_text": "- Permanent, full-time employment, 40 hours per week.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "verified"
+          },
+          "language_requirements": {
+            "value": [
+              "English"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "- **Working English is required.** You must be able to understand cleaning and safety instructions and communicate with your supervisor in English.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "manage routine waste",
+              "maintain inventory of cleaning supplies",
+              "clean glass surfaces",
+              "follow organisational guidelines in the cleaning industry",
+              "maintain cleaning equipment",
+              "cleaning industry health and safety measures",
+              "remove dust",
+              "maintain personal hygiene standards when cleaning",
+              "perform cleaning duties",
+              "perform cleaning activities in an environmentally friendly way"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured skills_and_qualifications: ['manage routine waste', 'maintain inventory of cleaning supplies', 'clean glass surfaces', 'follow organisational guidelines in the cleaning industry', 'maintain cleaning equipment', 'cleaning industry health and safety measures', 'remove dust', 'maintain personal hygiene standards when cleaning', 'perform cleaning duties', 'perform cleaning activities in an environmentally friendly way', 'clean particular areas manually', 'operate floor cleaning equipment', 'clean surfaces', 'clean toilet facilities', \"restock toilet facilities' supplies\", 'clean building floors', 'operate janitorial tools', 'sort waste']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "mailto:a83b3tong@gmail.com?subject=Application for the Job - Cleaner",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: mailto:a83b3tong@gmail.com?subject=Application for the Job - Cleaner",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0fba3dda-5123-44cc-a6a7-fd1c4571bbd5/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/cleaning-and-facility-services/4.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-17 23:34:37",
+    "jobs": [
+      {
+        "id": "e4387a69",
+        "job_id": "summer-job-2027-optometry-students-helsinki-e4387a69",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Summer Job 2027 - Optometry Students",
+        "company": "Specsavers Finland",
+        "job_category": "other",
+        "jobLocation": [
+          "Helsinki",
+          "Espoo",
+          "Tampere",
+          "Ylöjärvi",
+          "Hyvinkää",
+          "Turku",
+          "Vaasa",
+          "Kouvola",
+          "Oulu",
+          "Kotka",
+          "Jyväskylä",
+          "Kuopio",
+          "Lappeenranta",
+          "Seinäjoki"
+        ],
+        "jobRegions": [
+          "Uusimaa",
+          "Southwest Finland",
+          "South Karelia",
+          "Kymenlaakso",
+          "Pirkanmaa",
+          "Central Finland",
+          "South Ostrobothnia",
+          "Ostrobothnia",
+          "North Ostrobothnia",
+          "North Savo"
+        ],
+        "workplace_address": "Koko Suomi",
+        "employer_portal_link": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+        "jobapply_link": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/kesatyo-2027-optometristiopiskelijat-ssspe-20805971",
+        "job_employer_email": "paula.glad1@specsavers.com",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/other/summer-job-2027-optometry-students-helsinki-e4387a69",
+        "date_posted": "2026-12-14",
+        "date_expires": "2027-01-31",
+        "application_deadline": "2027-01-31",
+        "scraped_at": "2026-12-17 23:34:37",
+        "open_positions": 1,
+        "salary_range": "According to Finnish collective agreement (TES)",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary, Summer job",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "May–August 2027",
+        "working_hours": "Approx. 15 h/month, Mon & Wed evenings",
+        "application_instructions": "",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Summer Job 2027 - Optometry Students at Specsavers Finland in Helsinki. Apply now and take the next step in your career. Read the full details and requirements.",
+        "description": "Specsavers is seeking summer workers across Finland! We are a family-run and entrepreneurial optician chain where you'll truly enjoy working with colleagues and customers. If you want to gain valuable work experience, develop your skills, and spend the summer as part of a top team, we're looking for optometry students for summer positions in our stores throughout Finland. At Specsavers, you'll be part of a local, entrepreneurial store where your support team consists of knowledgeable and encouraging colleagues. Together, we make meaningful work in the field of eye care and help more people see better. You can be either just starting your studies or further along, and you can work as an optician sales assistant or in optometry tasks, depending on your study progress. We offer you the opportunity to get to know the daily life of an optometrist and experience what it's like to work in a store. You'll have the chance to learn and grow with the support of experienced colleagues. Working hours are scheduled between May and August and can be arranged flexibly. The salary is at least 65% of the minimum wage if you don't perform independent eye exams, and at least 75% if you do.",
+        "what_we_expect": [],
+        "job_responsibilities": [
+          "You will gain valuable work experience and develop your skills.",
+          "You will work as an optician sales assistant or in optometry tasks, depending on your study progress.",
+          "You will have the opportunity to learn and grow with the support of experienced colleagues.",
+          "You will be part of a local, entrepreneurial store where your support team consists of knowledgeable and encouraging colleagues.",
+          "You will make meaningful work in the field of eye care and help more people see better."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "Summer Job 2027 - Optometry Students Specsavers Finland Helsinki other",
+        "field_evidence": {
+          "title": {
+            "value": "Kesätyö 2027 - Optometristiopiskelijat",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Kesätyö 2027 - Optometristiopiskelijat",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Specsavers Finland",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Specsavers Finland",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki",
+              "Espoo",
+              "Tampere",
+              "Ylöjärvi",
+              "Hyvinkää",
+              "Turku",
+              "Vaasa",
+              "Kouvola",
+              "Oulu",
+              "Kotka",
+              "Jyväskylä",
+              "Kuopio",
+              "Lappeenranta",
+              "Seinäjoki"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured jobLocation: ['Koko Suomi']",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workplace_address": {
+            "value": "Koko Suomi",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Koko Suomi",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "According to Finnish collective agreement (TES)",
+            "source": "employer_portal",
+            "supporting_text": "Palkan perusteena on optometristien TES:n mukainen minimipalkka, 3 248 €/kk. Palkkataso on vähintään 65 % minimipalkasta, mikäli et tee itsenäisiä näöntutkimuksia, ja vähintään 75 %, mikäli teet näöntutkimuksia itsenäise",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "employer_portal",
+            "supporting_text": "Haemme nyt optometristiopiskelijoita kesätöihin näihin myymälöihimme",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-31",
+            "source": "employer_portal",
+            "supporting_text": "Hakuaika päättyy 31.1.2027",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://duunitori.fi/tyopaikat/tyo/kesatyo-2027-optometristiopiskelijat-ssspe-20805971",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary, Summer job",
+            "source": "employer_portal",
+            "supporting_text": "Kesätyö 2027 - Optometristiopiskelijat",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "ai_verified_extraction",
+            "supporting_text": "Verified from source (duunitori)",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "May–August 2027",
+            "source": "ai_verified_extraction",
+            "supporting_text": "Verified from source (duunitori)",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "Approx. 15 h/month, Mon & Wed evenings",
+            "source": "ai_verified_extraction",
+            "supporting_text": "Verified from source (duunitori)",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "verified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Specsavers hakee kesäntyöntekijöitä ympäri Suomea!",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Optometristiopiskelija",
+              "Ystävällinen, innostunut ja välittävä",
+              "Tiimipelaaja, ja sinulla on positiivinen asenne ja hyvät viestintätaidot",
+              "Haluat tarjota asiakkaille parhaan mahdollisen asiakaskokemuksen",
+              "Innostunut uuden oppimisesta"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "• Optometristiopiskelija",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Kattavan perehdytyksen",
+              "Yhtenäisen tiimin, joka viihtyy työssään ja kannustaa kehittymään",
+              "Alan edistyksellisimmän tutkimuslaitteiston, kuten OCT:n ja funduskameran",
+              "Vastavalmistuneille optometristeille tarkoitetun vuoden mittaisen Graduate Program koulutuksen",
+              "Mahdollisuuden ilmaiseen, kuukausittaiseen verkkovalmennukseen, optometristeille"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Tarjoamme sinulle mahdollisuuden tutustua optometristin arkeen ja kokea millaista on työskennellä myymälässä. Saat mahdollisuuden oppia ja kehittyä ammattimaisten kollegojen tukemana.",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "source_url": "https://join.specsavers.com/fi/job/kesaetyoe-2027-optometristiopiskelijat-in-koko-suomi-jid-1950",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/21.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-17 23:34:39",
+    "jobs": [
+      {
+        "id": "e729d96c",
+        "job_id": "service-manager-helsinki-e729d96c",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Service Manager",
+        "company": "Academic Work",
+        "job_category": "other",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "https://www.jobly.fi/node/2816073/apply-external",
+        "jobLink": "https://www.jobly.fi/tyopaikka/palvelupaallikko-digipalvelu-helsinki-2816073",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/other/service-manager-helsinki-e729d96c",
+        "date_posted": "2026-12-17",
+        "date_expires": "2027-02-09",
+        "application_deadline": "2027-02-09",
+        "scraped_at": "2026-12-17 23:34:39",
+        "open_positions": null,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "",
+        "employment_relationship": "",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Rekrytointiprosessimme: Academic",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Service Manager at Academic Work in Helsinki. Apply now and take the next step in your career. Read the full details and requirements.",
+        "description": "Academic Work is seeking a skilled and customer-focused Service Manager to oversee our client's digital service portfolio. As the Service Manager, you will act as the central link between the client, end-users, and two technical subcontractors. While the subcontractors handle the technical implementation and first-line support, you will ensure the service operates seamlessly and in accordance with agreed-upon standards. The role will become available upon retirement, allowing you to continue smooth collaboration in a key societal context. You will manage stakeholder relationships, monitor service performance, and handle financial and administrative tasks, with potential for additional responsibilities in the future.",
+        "what_we_expect": [
+          "Evidence of successful service management experience, with a track record of smoothly running daily operations and satisfied clients.",
+          "Ability to communicate technical matters clearly and in a way that is accessible to non-IT professionals.",
+          "Proven experience in project management roles and successful project completions.",
+          "Experience in the healthcare sector.",
+          "At least a secondary-level higher education qualification and excellent Finnish language communication and interpersonal skills."
+        ],
+        "job_responsibilities": [
+          "Facilitating regular service meetings with end-users (1–2 times per month per customer) and weekly monitoring sessions with subcontractors and the client.",
+          "Monitoring and analyzing service requests and subcontractor-provided monthly ticket reports.",
+          "Tracking and recording orders, verifying and receiving invoices, and producing monthly billing and volume reports for the client.",
+          "Managing stakeholder relationships and ensuring seamless service delivery.",
+          "Coordinating with subcontractors and the client to maintain service quality and alignment with agreed-upon standards."
+        ],
+        "what_we_offer": [
+          "A dynamic and challenging role in a key societal context.",
+          "Opportunity to work with a diverse range of stakeholders and technical teams.",
+          "A supportive and collaborative work environment.",
+          "Professional development opportunities and training.",
+          "A competitive salary and benefits package."
+        ],
+        "search_keywords": "Service Manager Academic Work Helsinki other",
+        "field_evidence": {
+          "title": {
+            "value": "Palvelupäällikkö (digipalvelu) / Helsinki",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Palvelupäällikkö (digipalvelu) / Helsinki",
+            "source_url": "https://www.jobly.fi/tyopaikka/palvelupaallikko-digipalvelu-helsinki-2816073",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Academic Work",
+            "source": "board_structured_data",
+            "supporting_text": "Academic Work hoitaa tätä hakua asiakkaansa puolesta, jonka toiveena on kaikkien tehtävää koskevien kysymysten osoittaminen Academic Workille.",
+            "source_url": "https://www.jobly.fi/tyopaikka/palvelupaallikko-digipalvelu-helsinki-2816073",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Helsinki']",
+            "source_url": "https://www.jobly.fi/tyopaikka/palvelupaallikko-digipalvelu-helsinki-2816073",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": null,
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_deadline": {
+            "value": "2027-02-09",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-02-09",
+            "source_url": "https://www.jobly.fi/tyopaikka/palvelupaallikko-digipalvelu-helsinki-2816073",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://www.jobly.fi/tyopaikka/palvelupaallikko-digipalvelu-helsinki-2816073",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "employment_relationship": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Vähintään alempaa korkeakoulututkintoa sekä erinomaisia suomen kielen viestintä- ja vuorovaikutustaitoja",
+            "source_url": "https://www.jobly.fi/tyopaikka/palvelupaallikko-digipalvelu-helsinki-2816073",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "terveydenhuollon toimialakokemusta",
+              "vähintään alempaa korkeakoulututkintoa",
+              "erinomaisia suomen kielen viestintä- ja vuorovaikutustaitoja",
+              "projektipäällikön tehtävistä kokemusta",
+              "onnistuneista projektien läpivienneistä",
+              "sosiaali- ja terveysalan lainsäädännön tuntemusta",
+              "passiivisen datan hyödyntämisestä ja tulkinnasta osana arviointia ja päätöksentekoa",
+              "kotiin vietävistä digitaalisista palveluista kokemuksen"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Vähintään alempaa korkeakoulututkintoa sekä erinomaisia suomen kielen viestintä- ja vuorovaikutustaitoja.",
+            "source_url": "https://www.jobly.fi/tyopaikka/palvelupaallikko-digipalvelu-helsinki-2816073",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://www.jobly.fi/node/2816073/apply-external",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://www.jobly.fi/node/2816073/apply-external",
+            "source_url": "https://www.jobly.fi/tyopaikka/palvelupaallikko-digipalvelu-helsinki-2816073",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/5.png"
+      }
+    ]
   }
 ]
