@@ -46,3 +46,10 @@ modify landing page
 duplicate jobs across tyomarikantori, duunitori and jobly
 
 fix duunitori and jobly scraper
+
+
+1. Convert thefinnish_dictionary JSONL dictionary into an indexed SQLite database once.
+2. Extract relevant Finnish words and phrases from each job listing during ai process.
+3. Retrieve their English definitions from the database of finnish dictionary.
+4. Include those definitions alongside the original job listing in the AI prompt.
+5. Instruct the AI to select the correct meaning based on context.

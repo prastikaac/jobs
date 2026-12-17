@@ -130,8 +130,8 @@
     var locText   = buildLocationText(job);
     var locSlug   = buildLocationSlug(job);
     var published = job.date_posted || (job.scraped_at || "").substring(0, 10);
-    var workTime  = (job.workTime || "full-time").toLowerCase();
-    var continuity = (job.continuityOfWork || "permanent").toLowerCase();
+    var workTime  = (job.workTime || "").toLowerCase();
+    var continuity = (job.continuityOfWork || "").toLowerCase();
     var langs = (job.language_requirements || []).map(function (l) {
       return l.trim();
     }).join(" ");

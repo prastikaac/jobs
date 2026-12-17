@@ -1,0 +1,77 @@
+JOB SCRAPING PIPELINE -  IMPROVEMENTS
+
+1. SOURCE PRIORITY
+
+Use the following order when verifying job details:
+
+Priority 1: Original employer's job-specific recruitment page.
+Priority 2: Employer-written description on the job board.
+Priority 3: Structured API and webpage data.
+Priority 4: AI extraction from verified source text.
+
+AI should never be treated as an independent source of facts.
+Prefer explicit, current, job-specific employer information. 
+
+
+2. DATA QUALITY AND RELIABILITY IMPROVEMENTS
+
+CRITICAL
+- Exact job matching: Prevent scraping a different vacancy from the employer's website.
+- Source evidence per field: Record where each salary, deadline and requirement came from.
+- Live vacancy status check: Prevent publishing closed or expired jobs.
+- Cross-platform duplicate detection: Avoid publishing the same job multiple times.
+
+HIGH PRIORITY.
+- Contradiction detection: Flag conflicting details instead of guessing.
+- Retry and checkpoint system: Prevent one failed job from stopping an entire batch.
+
+4. STORE SOURCE EVIDENCE FOR EVERY IMPORTANT FIELD
+
+For every important verified job field, store:
+- Normalized value.
+- Source type.
+- Original supporting text or structured source value.
+- Exact source URL.
+- Verification status.
+
+Example based on the previously audited Framery trainee advertisement:
+
+{
+  "salary_range": {
+    "value": "2250–2550 EUR/month",
+    "source": "employer_portal",
+    "source_url": "https://ats.talentadore.com/apply/customer-operations-trainee/mBy02d",
+    "verification_status": "verified"
+  },
+  "open_positions": {
+    "value": 2,
+    "source": "employer_portal",
+    "source_url": "https://ats.talentadore.com/apply/customer-operations-trainee/mBy02d",
+    "verification_status": "verified"
+  },
+  "application_deadline": {
+    "value": "2027-01-17T23:59:00+02:00",
+    "source": "employer_portal",
+    "source_url": "https://ats.talentadore.com/apply/customer-operations-trainee/mBy02d",
+    "verification_status": "verified"
+  }
+}
+
+The example illustrates the field structure. Production records must also store the exact supporting text or structured source value.
+
+6. EMPLOYER PORTAL LINK HANDLING
+
+An employer application link may lead to:
+- A direct employer job advertisement.
+- A Talentadore, Teamtailor, Workday or Kuntarekry recruitment page.
+- A general careers page.
+- An application form without a job description.
+- Email applications.
+- An inaccessible, expired or closed page.
+
+The scraper must support these cases gracefully and use permitted access methods.
+If the exact matching employer vacancy cannot be retrieved, fall back to the original job board data and continue processing.
+Do not match jobs simply because they have similar titles.
+Never invent employer data or create placeholder employer records.
+
+Also, Lock the verified structured fields before generating the English description so that the AI cannot accidentally change them.

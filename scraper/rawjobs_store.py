@@ -13,11 +13,35 @@ Compatibility:
 import json
 import logging
 import os
+import tempfile
 from datetime import datetime
 
 import config
 
 logger = logging.getLogger("rawjobs_store")
+
+
+def atomic_write_json(path: str, payload, *, indent: int = 2) -> None:
+    """
+    Atomically write JSON to `path` via a temporary file in the same directory + `os.replace`.
+    Prevents corrupted checkpoint files if the process crashes or is interrupted mid-write.
+    """
+    directory = os.path.dirname(os.path.abspath(path))
+    os.makedirs(directory, exist_ok=True)
+    fd, tmp_path = tempfile.mkstemp(prefix=".tmp_", suffix=".json", dir=directory)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False, indent=indent, default=str)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp_path, path)
+    except Exception:
+        if os.path.exists(tmp_path):
+            try:
+                os.remove(tmp_path)
+            except OSError:
+                pass
+        raise
 
 BLACKLIST_PATH = os.path.join(os.path.dirname(__file__), "data", "blacklisted_jobs.json")
 
@@ -63,10 +87,25 @@ def add_to_blacklist(job_id: str, reason: str = "") -> None:
 PROCESSING_FIELDS = {
     "translated",
     "translated_at",
+    "translated_content",
     "bulk_translated",       # supplementary fields translated via bulk API
     "bulk_translated_at",
+    "vacancy_status",
+    "closure_reason",
+    "employer_scraped",
+    "employer_status",
+    "employer_verification",
+    "verified",
+    "verified_at",
+    "verified_data",
+    "field_evidence",
+    "contradictions",
+    "contradictions_count",
+    "reconciliation_notes",
+    "_locked_verified_fields",
     "ai_processed",
     "ai_status",
+    "failed_step",
     "retry_count",
     "max_retries",
     "ai_retry_needed",
@@ -119,10 +158,95 @@ def save_raw_jobs(jobs: list[dict]) -> None:
             item.pop(field, None)
         cleaned.append(item)
 
-    with open(config.RAWJOBS_JSON_PATH, "w", encoding="utf-8") as f:
-        json.dump(cleaned, f, ensure_ascii=False, indent=2, default=str)
-
+    atomic_write_json(config.RAWJOBS_JSON_PATH, cleaned)
     logger.info("Saved %d raw jobs to rawjobs.json", len(cleaned))
+
+
+# ── Load / Save employer_rawjobs.json (Step 2) ───────────────────────────────
+
+def load_employer_raw_jobs() -> list[dict]:
+    """Load extracted employer portal job records from employer_rawjobs.json."""
+    os.makedirs(config.DATA_DIR, exist_ok=True)
+    path = config.EMPLOYER_RAWJOBS_JSON_PATH
+    if not os.path.exists(path) or os.path.getsize(path) == 0:
+        return []
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if not isinstance(data, list):
+            logger.warning("employer_rawjobs.json root is not a list — resetting.")
+            return []
+        # Never allow placeholder or empty records without an id and real content
+        valid = [
+            r for r in data
+            if isinstance(r, dict) and r.get("id") and (r.get("jobcontent") or r.get("has_jsonld"))
+        ]
+        return valid
+    except (json.JSONDecodeError, OSError) as exc:
+        logger.error("Failed to load employer_rawjobs.json: %s", exc)
+        return []
+
+
+def save_employer_raw_jobs(records: list[dict]) -> None:
+    """Save valid extracted employer portal job records to employer_rawjobs.json.
+    Never writes placeholder or empty records."""
+    os.makedirs(config.DATA_DIR, exist_ok=True)
+    valid = [
+        r for r in records
+        if isinstance(r, dict) and r.get("id") and (r.get("jobcontent") or r.get("has_jsonld"))
+    ]
+    atomic_write_json(config.EMPLOYER_RAWJOBS_JSON_PATH, valid)
+    logger.info("Saved %d employer portal job record(s) to employer_rawjobs.json", len(valid))
+
+
+def upsert_employer_raw_jobs(new_records: list[dict]) -> list[dict]:
+    """Upsert newly scraped employer records by unique job ID into employer_rawjobs.json."""
+    existing = load_employer_raw_jobs()
+    by_id = {str(r["id"]): r for r in existing if r.get("id")}
+    for rec in new_records:
+        if not isinstance(rec, dict) or not rec.get("id"):
+            continue
+        if not (rec.get("jobcontent") or rec.get("has_jsonld")):
+            continue
+        by_id[str(rec["id"])] = rec
+    merged = list(by_id.values())
+    save_employer_raw_jobs(merged)
+    return merged
+
+
+# ── Load / Save verified_jobs.json (Step 3) ──────────────────────────────────
+
+def load_verified_jobs() -> list[dict]:
+    """Load reconciled & verified job records from verified_jobs.json."""
+    os.makedirs(config.DATA_DIR, exist_ok=True)
+    path = config.VERIFIED_JOBS_JSON_PATH
+    if not os.path.exists(path) or os.path.getsize(path) == 0:
+        return []
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, list) else []
+    except (json.JSONDecodeError, OSError) as exc:
+        logger.error("Failed to load verified_jobs.json: %s", exc)
+        return []
+
+
+def save_verified_jobs(records: list[dict]) -> None:
+    """Save reconciled & verified job records to verified_jobs.json."""
+    atomic_write_json(config.VERIFIED_JOBS_JSON_PATH, records)
+    logger.info("Saved %d verified job record(s) to verified_jobs.json", len(records))
+
+
+def upsert_verified_jobs(new_records: list[dict]) -> list[dict]:
+    """Upsert Step 3 verified job records by unique job ID into verified_jobs.json."""
+    existing = load_verified_jobs()
+    by_id = {str(r["id"]): r for r in existing if isinstance(r, dict) and r.get("id")}
+    for rec in new_records:
+        if isinstance(rec, dict) and rec.get("id"):
+            by_id[str(rec["id"])] = rec
+    merged = list(by_id.values())
+    save_verified_jobs(merged)
+    return merged
 
 
 # ── Load / Save processing_state.json ─────────────────────────────────────────
@@ -155,14 +279,12 @@ def load_processing_state() -> dict[str, dict]:
 
 
 def save_processing_state(state: dict[str, dict]) -> None:
-    os.makedirs(config.DATA_DIR, exist_ok=True)
     payload = {
         "version": config.PROCESSING_STATE_VERSION,
         "updated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         "jobs": state,
     }
-    with open(config.PROCESSING_STATE_JSON_PATH, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2, default=str)
+    atomic_write_json(config.PROCESSING_STATE_JSON_PATH, payload)
     logger.info("Saved processing state for %d jobs", len(state))
 
 
@@ -175,12 +297,20 @@ def _default_processing_state(job: dict | None = None) -> dict:
         translated_at = (job or {}).get("translated_at", "") or datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
     return {
+        "vacancy_status": "open",
+        "closure_reason": "",
+        "employer_scraped": False,
+        "employer_status": "pending",
+        "verified": False,
+        "verified_at": "",
+        "contradictions_count": 0,
         "translated": translated,
         "translated_at": translated_at,
         "bulk_translated": False,    # True once supplementary fields are bulk-API translated
         "bulk_translated_at": "",
         "ai_processed": False,
         "ai_status": "pending",
+        "failed_step": "",
         "retry_count": 0,
         "max_retries": config.AI_MAX_RETRIES,
         "ai_retry_needed": True,
@@ -259,6 +389,14 @@ def sync_processing_state_from_jobs(jobs: list[dict], state: dict[str, dict] | N
             continue
 
         ps = state.get(jid, _default_processing_state(job))
+        ps["vacancy_status"] = job.get("vacancy_status", ps.get("vacancy_status", "open"))
+        ps["closure_reason"] = job.get("closure_reason", ps.get("closure_reason", ""))
+        ps["employer_scraped"] = bool(job.get("employer_scraped", ps.get("employer_scraped", False)))
+        ps["employer_status"] = job.get("employer_status", ps.get("employer_status", "pending"))
+        ps["verified"] = bool(job.get("verified", ps.get("verified", False)))
+        ps["verified_at"] = job.get("verified_at", ps.get("verified_at", ""))
+        ps["contradictions_count"] = int(job.get("contradictions_count", ps.get("contradictions_count", 0)))
+        ps["failed_step"] = job.get("failed_step", ps.get("failed_step", ""))
         ps["translated"] = bool(job.get("translated", ps.get("translated", False)) or job.get("translated_content"))
         ps["translated_at"] = job.get("translated_at", ps.get("translated_at", ""))
         ps["bulk_translated"] = bool(job.get("bulk_translated", ps.get("bulk_translated", False)))
@@ -300,6 +438,10 @@ def reset_processing_state(
         state[jid]["formatted_at"] = ""
 
         if reset_translation:
+            state[jid]["employer_scraped"] = False
+            state[jid]["employer_status"] = "pending"
+            state[jid]["verified"] = False
+            state[jid]["verified_at"] = ""
             state[jid]["translated"] = False
             state[jid]["translated_at"] = ""
             state[jid]["bulk_translated"] = False
@@ -324,6 +466,9 @@ def get_unprocessed_jobs(raw_jobs: list[dict], state: dict[str, dict] | None = N
     result = []
     for job in raw_jobs:
         jid = job.get("id")
+        v_status = job.get("vacancy_status") or ((state or {}).get(jid, {}).get("vacancy_status", "open"))
+        if v_status in ("closed", "expired", "duplicate"):
+            continue
         embedded = "ai_processed" in job or "processed" in job
 
         if embedded:

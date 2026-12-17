@@ -1,0 +1,55 @@
+
+
+STEP 1 - PRIMARY JOB SCRAPING
+
+- Scrape 25 fresh job advertisements from Työmarkkinatori, Duunitori or Jobly per batch.
+- Store the original extracted job data in rawjobs.json.
+- Extract and store the original employer's career portal or recruitment system URL in a separate field named employer_portal_link.
+- Assign each job a unique ID.
+- Once the batch is complete, proceed to Step 2.
+
+STEP 2 - EMPLOYER PORTAL SCRAPING
+
+- Use the employer_portal_link to scrape the corresponding job advertisement directly from the employer's recruitment portal.
+- Store the extracted employer data in employer_rawjobs.json, using the same unique job ID as the corresponding record in rawjobs.json.
+- If the employer's portal link is unavailable, inaccessible or does not contain the corresponding advertisement, skip this step for that particular job.
+- Continue processing using the original data from rawjobs.json.
+- Never create placeholder or invented employer records.
+
+STEP 3 - AI VERIFICATION AND DATA RECONCILIATION
+
+- Compare the corresponding job records from employer_rawjobs.json and rawjobs.json using their unique IDs.
+- Treat the original employer's recruitment portal as the highest-priority source.
+- Verify all available job information, including:
+  * Job title and company name
+  * Job location
+  * Salary and benefits
+  * Employment relationship
+  * Permanent or temporary employment
+  * Full-time or part-time work
+  * Contract duration and working hours
+  * Number of vacancies
+  * Skills, qualifications and language requirements
+  * Application deadline and application instructions
+  * And other information...
+- Resolve discrepancies using explicit source evidence.
+- Use the original job board information when employer portal data is unavailable.
+- Never assume, guess or invent information that is not provided by either source.
+
+STEP 4 - AI JOB PROCESSING
+
+Once verification is complete, process only the verified job data:
+
+- Generate a natural and accurate job English job title if the already given finnish job title is good than keep it no need to change it .
+- Assign the appropriate job category.
+- Generate a professional English job description.
+- Extract job responsibilities, what we offer, what we expect and other...
+- Generate relevant search keywords and SEO metadata.
+- Preserve all verified employment details without changing their meaning.
+- Perform a final factual accuracy and English language quality check.
+
+STEP 5 - WEBPAGE GENERATION AND Other steps..
+
+CORE PRINCIPLE
+
+Accuracy takes priority over completeness. Missing information is acceptable; incorrect or invented information is not.
