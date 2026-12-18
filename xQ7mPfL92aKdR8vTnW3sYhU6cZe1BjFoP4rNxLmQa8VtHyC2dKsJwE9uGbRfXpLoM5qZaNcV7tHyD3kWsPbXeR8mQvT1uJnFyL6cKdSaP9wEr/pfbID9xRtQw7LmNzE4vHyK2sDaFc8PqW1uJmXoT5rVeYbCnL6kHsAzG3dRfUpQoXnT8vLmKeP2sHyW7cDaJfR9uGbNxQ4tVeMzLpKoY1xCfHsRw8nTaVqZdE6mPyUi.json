@@ -324880,6 +324880,189 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/accounting-and-finance/13.png"
+      },
+      {
+        "id": "e58317da",
+        "job_id": "librarian-temporary-position-kajaani-e58317da",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Librarian Temporary Position",
+        "company": "Kajaanin kaupunki, konsernipalvelut",
+        "job_category": "education",
+        "jobLocation": [
+          "Kajaani"
+        ],
+        "jobRegions": [
+          "Kainuu"
+        ],
+        "workplace_address": "Pohjolankatu 13, 87100, Kajaani, Kainuu",
+        "employer_portal_link": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+        "jobapply_link": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/4a3f6514-4706-4638-8254-0ca36cea2873/en",
+        "job_employer_email": "etunimi.sukunimi@kajaani.fi",
+        "job_employer_name": "Joni Rahja",
+        "job_employer_phone_no": "0447100431",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/librarian-temporary-position-kajaani-e58317da",
+        "date_posted": "2026-12-18",
+        "date_expires": "2027-01-10",
+        "application_deadline": "2027-01-10T15:00:00+02:00",
+        "scraped_at": "2026-12-18 09:00:22",
+        "open_positions": 1,
+        "salary_range": "According to Finnish collective agreement (TES)",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "6 - 12 months",
+        "working_hours": "Daytime work",
+        "application_instructions": "",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Kajaanin kaupunki, konsernipalvelut is looking for a Librarian Temporary Position in Kajaani. Don't miss this opportunity — apply today. Check the full job description, key tasks, and application details.",
+        "description": "The role involves providing engaging library services for children and young people, working with all age groups, and contributing to a dynamic team that brings creative ideas to life. Responsibilities include organizing events, guiding information retrieval, and designing new activities for children and youth. The position also involves customer service, collection management, and maintaining a positive service attitude, even on busy days. The ideal candidate should have relevant higher education or vocational training, along with additional studies in library and information science or a related field. The role requires the ability to work efficiently in fast-paced customer service environments, interact with large groups of students and daycare children, and maintain a positive service attitude. Strong communication and teamwork skills are essential. We value initiative, courage to innovate, customer service orientation, flexibility, and good IT skills. The position offers a varied workload where you can develop new activities and services. Salary and employment conditions are based on KVTES guidelines. The hourly wage is 2658,52 €/month, with a weekly work schedule of 36 hours and 15 minutes, including regular evening and weekend work.",
+        "what_we_expect": [
+          "Relevant higher education or vocational training with additional studies in library and information science or related fields.",
+          "Ability to work efficiently in fast-paced customer service environments.",
+          "Strong communication and teamwork skills.",
+          "Experience interacting with large groups of students and daycare children.",
+          "Positive customer service attitude."
+        ],
+        "job_responsibilities": [
+          "Provide engaging library services for children and young people.",
+          "Organize events and design new activities for children and youth.",
+          "Guide information retrieval and offer library assistance.",
+          "Maintain a positive customer service attitude, even on busy days.",
+          "Manage collections and monitor incoming materials."
+        ],
+        "what_we_offer": [
+          "Varied workload where you can develop new activities and services.",
+          "Opportunity to work in a dynamic and creative team.",
+          "Competitive salary based on KVTES guidelines.",
+          "Regular evening and weekend work schedule.",
+          "Four-month trial period."
+        ],
+        "search_keywords": "librarian, temporary, library services, children, youth, Kajaani",
+        "field_evidence": {
+          "title": {
+            "value": "Kirjastovirkailijan määräaikainen tehtävä",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Kirjastovirkailijan määräaikainen tehtävä",
+            "source_url": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Kajaanin kaupunki, konsernipalvelut",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Kajaanin kaupunki, konsernipalvelut",
+            "source_url": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "jobLocation": {
+            "value": [
+              "Kajaani"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured jobLocation: ['Kajaani']",
+            "source_url": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Pohjolankatu 13, 87100, Kajaani, Kainuu",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Pohjolankatu 13, 87100, Kajaani, Kainuu",
+            "source_url": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "KVTES:in mukaan EUR",
+            "source": "employer_portal",
+            "supporting_text": "JSON-LD baseSalary: KVTES:in mukaan EUR",
+            "source_url": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "employer_portal",
+            "supporting_text": "Haemme Kajaanin kaupungin kirjastolle kirjastovirkailijaa määräaikaiseen tehtävään ajalle 1.2.-31.12.2027.Haluatko tarjota lapsille ja nuorille elämyksellisiä kirjastopalveluja ja toimit mielelläsi ka",
+            "source_url": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-10T15:00:00+02:00",
+            "source": "employer_portal",
+            "supporting_text": "Hakuaika päättyy 10.1.2027 klo 15:00",
+            "source_url": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "employer_portal",
+            "supporting_text": "employmentType: Kokoaikatyö, Työpaikka, Määräaikainen, Työsuhde",
+            "source_url": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "employer_portal",
+            "supporting_text": "employmentType: Kokoaikatyö, Työpaikka, Määräaikainen, Työsuhde",
+            "source_url": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/4a3f6514-4706-4638-8254-0ca36cea2873/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "6 - 12 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 6 - 12 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/4a3f6514-4706-4638-8254-0ca36cea2873/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "Daytime work",
+            "source": "ai_verified_extraction",
+            "supporting_text": "Verified from source (tyomarkkinatori)",
+            "source_url": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "verification_status": "verified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/4a3f6514-4706-4638-8254-0ca36cea2873/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "source_url": "https://kuntarekry.fi/fi/tyopaikat/kirjastovirkailijan-maaraaikainen-tehtava-758130/",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/education/24.png"
       }
     ]
   },
@@ -330697,6 +330880,197 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/engineering-and-design/1.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-18 09:52:00",
+    "jobs": [
+      {
+        "id": "117f0665",
+        "job_id": "elintarvike-worker-jyväskylä-117f0665",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Elintarvike Worker",
+        "company": "Total-Henkilöstöpalvelut Oy",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Jyväskylä"
+        ],
+        "jobRegions": [
+          "Central Finland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "https://www.jobly.fi/node/2820337/apply-external",
+        "jobLink": "https://www.jobly.fi/tyopaikka/elintarviketyontekija-keikka-2820337",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/elintarvike-worker-jyväskylä-117f0665",
+        "date_posted": "2026-12-18",
+        "date_expires": "2027-01-01",
+        "application_deadline": "2027-01-01T00:00:00+02:00",
+        "scraped_at": "2026-12-18 09:52:00",
+        "open_positions": null,
+        "salary_range": "According to Finnish collective agreement (TES)",
+        "workTime": "Part-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Kerro meille osaamisestasi! Laita hakemus tulemaan nettisivustomme kautta. Mikäli sinulla on ajokortti ja auto käytössäsi, pystymme tarjoamaan vuoroja myös laajemmin Keski-Suomen alueelta.",
+        "language_requirements": [],
+        "meta_description": "Total-Henkilöstöpalvelut Oy is hiring a Elintarvike Worker in Jyväskylä. Explore the job responsibilities, benefits, and apply today. View the full listing for requirements and details.",
+        "description": "Total-Henkilöstöpalvelut Oy is seeking energetic and motivated individuals for various food industry roles in Jyväskylä. The position involves tasks such as preparing, packaging, and handling food products in both small and large-scale operations. Responsibilities include maintaining cleanliness, organizing goods for transport, and ensuring a tidy work environment. The role offers flexible shifts that can be tailored to your personal circumstances, with opportunities to learn new skills and gain experience. It is ideal for students, part-time workers, or those seeking additional income. The work is dynamic and can be arranged quickly, with the possibility of planning shifts in advance.",
+        "what_we_expect": [
+          "Hygieniapassia.",
+          "Täysi-ikäisyyttä.",
+          "Flexibility in accepting shifts.",
+          "Active work attitude and positive mindset.",
+          "Ability to work diligently under pressure."
+        ],
+        "job_responsibilities": [
+          "Prepare and package food products in various food industry settings.",
+          "Maintain a clean and organized work environment.",
+          "Organize goods for transportation and ensure proper handling of products.",
+          "Work on different shifts that can be adjusted to your personal schedule.",
+          "Support the team in maintaining hygiene standards and operational efficiency."
+        ],
+        "what_we_offer": [
+          "Flexible shifts tailored to your lifestyle.",
+          "Competitive pay according to the Finnish collective agreement (TES) and based on experience.",
+          "Opportunity to learn new skills and gain experience."
+        ],
+        "search_keywords": "food-worker, part-time, temporary, flexible-shifts, Jyväskylä",
+        "field_evidence": {
+          "title": {
+            "value": "Elintarviketyöntekijä (keikka)",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Elintarviketyöntekijä (keikka)",
+            "source_url": "https://www.jobly.fi/tyopaikka/elintarviketyontekija-keikka-2820337",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Total-Henkilöstöpalvelut Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Total-Henkilöstöpalvelut Oy",
+            "source_url": "https://www.jobly.fi/tyopaikka/elintarviketyontekija-keikka-2820337",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Jyväskylä"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme keikkapooliimme lisää ahkeria tekijöitä elintarvikealan tehtäviin Jyväskylään!",
+            "source_url": "https://www.jobly.fi/tyopaikka/elintarviketyontekija-keikka-2820337",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "According to Finnish collective agreement (TES)",
+            "source": "board_written_description",
+            "supporting_text": "Palkan vähintään TES ja kokemuksesi mukaan",
+            "source_url": "https://www.jobly.fi/tyopaikka/elintarviketyontekija-keikka-2820337",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": null,
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_deadline": {
+            "value": "2027-01-01T00:00:00+02:00",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-01",
+            "source_url": "https://www.jobly.fi/tyopaikka/elintarviketyontekija-keikka-2820337",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Part-time",
+            "source": "board_structured_data",
+            "supporting_text": "Työ on keikkaluontoista ja sopii erinomaisesti esimerkiksi opiskelijalle, osa-aikatyöntekijälle tai muuten lisäansioita etsivälle. Kutsut työvuoroihin voivat tulla nopeallakin varoitusajalla. Välillä ",
+            "source_url": "https://www.jobly.fi/tyopaikka/elintarviketyontekija-keikka-2820337",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary",
+            "source_url": "https://www.jobly.fi/tyopaikka/elintarviketyontekija-keikka-2820337",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://www.jobly.fi/tyopaikka/elintarviketyontekija-keikka-2820337",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Hygieniapassia",
+              "Täysi-ikäisyyttä",
+              "Salmonellatodistusta eli tartuntatautilain mukaista terveydentilan selvitystä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Hygieniapassia",
+            "source_url": "https://www.jobly.fi/tyopaikka/elintarviketyontekija-keikka-2820337",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Joustavat työvuorot elämäntilanteeseesi",
+              "Mahdollisuuden päästä oppimaan myös uutta",
+              "Total Henkilöstöpalveluiden yhteyshenkilön tuen"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Tarjoamme sinulle:",
+            "source_url": "https://www.jobly.fi/tyopaikka/elintarviketyontekija-keikka-2820337",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://www.jobly.fi/node/2820337/apply-external",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://www.jobly.fi/node/2820337/apply-external",
+            "source_url": "https://www.jobly.fi/tyopaikka/elintarviketyontekija-keikka-2820337",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/food-and-restaurant/16.png"
       }
     ]
   },
