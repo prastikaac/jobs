@@ -323633,6 +323633,238 @@
   },
 
   {
+    "scrape_timestamp": "2026-12-19 09:11:47",
+    "jobs": [
+      {
+        "id": "dc73b72a",
+        "job_id": "registered-nurse-youth-psychiatry-outpatient-clinic-helsinki-dc73b72a",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Registered Nurse - Youth Psychiatry Outpatient Clinic",
+        "company": "Hus",
+        "job_category": "healthcare",
+        "jobLocation": [
+          "Helsinki",
+          "Uusimaa"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "Ratapihantie 11, 00520 Helsinki",
+        "employer_portal_link": "",
+        "jobapply_link": "https://www.jobly.fi/node/2816776/apply-external",
+        "jobLink": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/healthcare/registered-nurse-youth-psychiatry-outpatient-clinic-helsinki-dc73b72a",
+        "date_posted": "2026-12-19",
+        "date_expires": "2027-02-10",
+        "application_deadline": "2027-02-10",
+        "scraped_at": "2026-12-19 09:11:47",
+        "open_positions": null,
+        "salary_range": "3250 - 3400€/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "",
+        "employment_relationship": "",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Haastatteluihin voidaan kutsua jo hakuajan aikana.",
+        "language_requirements": [
+          "Finnish",
+          "Swedish"
+        ],
+        "meta_description": "Start your next job as a Registered Nurse - Youth Psychiatry Outpatient Clinic at HUS. Great opportunity in Helsinki — apply now to review the key duties, expectations, and full job details.",
+        "description": "HUS Helsinki Open Care Services is seeking a qualified registered nurse to join their multidisciplinary team in providing support for young people and their families. The role focuses on psychiatric care and active collaboration with young people and their families. The nurse will work in a supportive environment with a team of 43 nurses and mental health professionals. The position involves both independent outpatient care and teamwork in multidisciplinary settings, including remote consultations. The nurse will be part of an active and collaborative network with basic care providers. The role offers excellent training and development opportunities, work guidance, and comprehensive onboarding. The position is full-time with a work schedule based on a shift bank. The work with young people is both challenging and rewarding, and the candidate will become part of a skilled and supportive team.",
+        "what_we_expect": [
+          "A qualified registered nurse with experience in youth psychiatry or psychiatry.",
+          "Ability to work independently and make decisions.",
+          "Strong teamwork and communication skills.",
+          "Interest in working with young people and their families.",
+          "Excellent spoken and written Finnish, with satisfactory Swedish proficiency or vice versa."
+        ],
+        "mandatory_qualifications": [
+          "Laillistettu sairaanhoitaja"
+        ],
+        "preferred_qualifications": [
+          "Nuorisopsykiatrian tai psykiatrian työkokemusta",
+          "Kykyä itsenäiseen työskentelyyn ja päätöksentekoon",
+          "Hyvät yhteistyö- ja vuorovaikutustaidot",
+          "Kiinnostus nuorten ja perheiden kohtaamiseen"
+        ],
+        "job_responsibilities": [
+          "The nurse will provide independent outpatient care for young people aged 13-17.",
+          "The nurse will assess, investigate, and manage the needs of young people in specialized psychiatric care.",
+          "The nurse will collaborate with families and basic care providers through active and close network cooperation.",
+          "The nurse will participate in multidisciplinary team work and remote consultations.",
+          "The nurse will contribute to the care of young people through individual or group interventions."
+        ],
+        "what_we_offer": [
+          "Excellent training and development opportunities within HUS.",
+          "Work guidance and comprehensive onboarding.",
+          "Competitive salary ranging from 3250 to 3400€ per month.",
+          "Potential for additional experience-based and other benefits."
+        ],
+        "search_keywords": "registered nurse, youth psychiatry, outpatient care, mental health, Helsinki",
+        "field_evidence": {
+          "title": {
+            "value": "Sairaanhoitaja Nuorisopsykiatrian Pasilan vastaanotolle",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Sairaanhoitaja Nuorisopsykiatrian Pasilan vastaanotolle",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "HUS",
+            "source": "board_structured_data",
+            "supporting_text": "HUS Helsingin avohoitopalvelut vastaavat 13-17 -vuotiaiden nuorten erikoissairaanhoidon tarpeen arviosta, tutkimuksesta ja hoidosta. Tarvittaessa nuorten hoito jatkuu vastaanotoilla määrämittaisena va",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki",
+              "Uusimaa"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Toimipisteen käyntiosoite: Ratapihantie 11, 00520 Helsinki.",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Ratapihantie 11, 00520 Helsinki",
+            "source": "board_written_description",
+            "supporting_text": "Toimipisteen käyntiosoite: Ratapihantie 11, 00520 Helsinki.",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "3250 - 3400€/kk",
+            "source": "board_written_description",
+            "supporting_text": "Palkkaus: Tehtäväkohtaisen palkan vaihteluväli on 3250 - 3400€/kk sekä mahdolliset kokemus- ja muut lisät.",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": null,
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_deadline": {
+            "value": "2027-02-10",
+            "source": "board_structured_data",
+            "supporting_text": "Työt alkavat 18.1.2027 tai sopimuksen mukaan.",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Kokoaikainen",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "employment_relationship": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish",
+              "Swedish"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Kielitaitovaatimuksena on suomen kielen hyvä suullinen ja kirjallinen taito ja ruotsin kielen tyydyttävä suullinen ja kirjallinen taito taikka ruotsin kielen hyvä suullinen ja kirjallinen taito ja suo",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Laillistettu sairaanhoitaja",
+              "Nuorisopsykiatrian tai psykiatrian työkokemusta",
+              "Kykyä itsenäiseen työskentelyyn ja päätöksentekoon",
+              "Hyvät yhteistyö- ja vuorovaikutustaidot",
+              "Kiinnostus nuorten ja perheiden kohtaamiseen"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Toivomme Sinulla olevan hyvän ammattitaidon lisäksi nuorisopsykiatrian tai psykiatrian työkokemusta, kykyä itsenäiseen työskentelyyn ja päätöksentekoon sekä hyvät yhteistyö- ja vuorovaikutustaidot ja ",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Laillistettu sairaanhoitaja"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Laillistettu sairaanhoitaja.",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Nuorisopsykiatrian tai psykiatrian työkokemusta",
+              "Kykyä itsenäiseen työskentelyyn ja päätöksentekoon",
+              "Hyvät yhteistyö- ja vuorovaikutustaidot",
+              "Kiinnostus nuorten ja perheiden kohtaamiseen"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Toivomme Sinulla olevan hyvän ammattitaidon lisäksi nuorisopsykiatrian tai psykiatrian työkokemusta, kykyä itsenäiseen työskentelyyn ja päätöksentekoon sekä hyvät yhteistyö- ja vuorovaikutustaidot ja ",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Hyvät koulutus- ja kehittymismahdollisuudet",
+              "Työnohjauksen",
+              "Hyvä perehdytyksen"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Sairaanhoitajan perehdytyspolku alkaa nuorisopsykiatrian vastaanotolla tutkimuspainotteista työstä. Perehdytyksen sisältö räätälöidään työntekijäkohtaisesti opetushoitajan tuella. Hoitotyön tueksi tar",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://www.jobly.fi/node/2816776/apply-external",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://www.jobly.fi/node/2816776/apply-external",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-nuorisopsykiatrian-pasilan-vastaanotolle-2816776",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/healthcare/22.png"
+      }
+    ]
+  },
+
+  {
     "scrape_timestamp": "2026-12-19 09:11:49",
     "jobs": [
       {
