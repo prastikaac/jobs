@@ -235,11 +235,6 @@ function validateEmail(email) {
   return re.test(email);
 }
 
-function validatePhone(phone) {
-  const re = /^[0-9+\-() ]{6,20}$/;
-  return re.test(phone);
-}
-
 function validatePassword(password) {
   return password.length >= 6;
 }
@@ -370,13 +365,11 @@ window.goToJobPreferenceStep = () => {
   clearAllErrors();
 
   const nameInput = document.getElementById("popupName");
-  const phoneInput = document.getElementById("popupPhone");
   const emailInput = document.getElementById("popupEmail");
   const passInput = document.getElementById("popupPasswordNew");
   const confirmPassInput = document.getElementById("popupConfirmPassword");
 
   const name = nameInput.value.trim();
-  const phone = phoneInput.value.trim();
   const email = emailInput.value.trim();
   const password = passInput.value;
   const confirmPassword = confirmPassInput.value;
@@ -386,12 +379,6 @@ window.goToJobPreferenceStep = () => {
   if (!validateName(name)) {
     showFieldError(nameInput, "Please enter your full name.");
     nameInput.focus();
-    hasError = true;
-  }
-
-  if (!validatePhone(phone)) {
-    showFieldError(phoneInput, "Please enter a valid phone number.");
-    if (!hasError) phoneInput.focus();
     hasError = true;
   }
 
@@ -433,7 +420,6 @@ window.goToJobPreferenceStep = () => {
 function showFieldError(inputElement, message) {
   const errorIdMap = {
     "popupName": "popupNameError",
-    "popupPhone": "popupPhoneError",
     "popupPasswordNew": "popupPasswordError",
     "popupConfirmPassword": "popupConfirmPasswordError",
     "popupEmail": "popupEmailError",
@@ -457,7 +443,6 @@ function clearAllErrors() {
   // Clear all existing known error divs by ID
   const errorDivs = [
     "popupNameError",
-    "popupPhoneError",
     "popupPasswordError",
     "popupConfirmPasswordError",
     "popupEmailError",
@@ -484,13 +469,11 @@ window.signupUser = async () => {
   clearAllErrors();
 
   const nameInput = document.getElementById("popupName");
-  const phoneInput = document.getElementById("popupPhone");
   const emailInput = document.getElementById("popupEmail");
   const passInput = document.getElementById("popupPasswordNew");
   const confirmPassInput = document.getElementById("popupConfirmPassword");
 
   const name = nameInput.value.trim();
-  const phone = phoneInput.value.trim();
   const email = emailInput.value.trim();
   const password = passInput.value;
   const confirmPassword = confirmPassInput.value;
@@ -501,12 +484,6 @@ window.signupUser = async () => {
   if (!validateName(name)) {
     showFieldError(nameInput, "Please enter your full name.");
     nameInput.focus();
-    hasError = true;
-  }
-
-  if (!validatePhone(phone)) {
-    showFieldError(phoneInput, "Please enter a valid phone number.");
-    if (!hasError) phoneInput.focus();
     hasError = true;
   }
 
@@ -629,7 +606,6 @@ window.signupUser = async () => {
     await setDoc(doc(db, "users", user.uid), {
       uid: user.uid,
       email: user.email,
-      phoneNumber: phone,
       fullName: name,
       jobCategory: jobCategory,
       jobLocation: jobLocation,
@@ -769,7 +745,7 @@ window.loginUser = async () => {
         uid: user.uid,
         email: user.email,
         fullName: userData.fullName,
-        phoneNumber: userData.phoneNumber,
+        ...(userData.phoneNumber ? { phoneNumber: userData.phoneNumber } : {}),
         createdAt: userData.createdAt,
         lastLogin: Timestamp.now()
 
@@ -1186,14 +1162,13 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // 3. Enter on Signup Info Step 1 (popupStep3Signup1 → name, phone, pass)
+  // 3. Enter on Signup Info Step 1 (popupStep3Signup1 → name, pass)
   const nameInput = document.getElementById("popupName");
-  const phoneInput = document.getElementById("popupPhone");
   const passInput = document.getElementById("popupPasswordNew");
   const confirmInput = document.getElementById("popupConfirmPassword");
 
-  if (nameInput && phoneInput && passInput && confirmInput) {
-    [nameInput, phoneInput, passInput, confirmInput].forEach(input => {
+  if (nameInput && passInput && confirmInput) {
+    [nameInput, passInput, confirmInput].forEach(input => {
       input.addEventListener("keydown", (e) => {
         if (e.key === "Enter") {
           e.preventDefault();

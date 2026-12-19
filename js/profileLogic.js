@@ -98,7 +98,14 @@ document.addEventListener("DOMContentLoaded", () => {
       profileImage.src = data.profilePictureUrl?.trim() || "https://findjobsinfinland.fi/images/user.png";
       document.getElementById("nameText").textContent = data.fullName || "No Name";
       document.getElementById("emailText").textContent = data.email || "No Email";
-      document.getElementById("phoneText").textContent = data.phoneNumber || "No Phone";
+      const userPhoneEl = document.getElementById("userPhone");
+      const phoneTextEl = document.getElementById("phoneText");
+      if (data.phoneNumber) {
+        if (phoneTextEl) phoneTextEl.textContent = data.phoneNumber;
+        if (userPhoneEl) userPhoneEl.style.display = "";
+      } else if (userPhoneEl) {
+        userPhoneEl.style.display = "none";
+      }
     }
   });
 

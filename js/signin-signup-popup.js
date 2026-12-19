@@ -61,19 +61,6 @@ wrapper.innerHTML = `
       </div>
 
       <div class="input-group">
-        <label for="popupPhone">Phone Number</label>
-        <div class="input-wrapper">
-         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                                    class="bi bi-telephone" viewBox="0 0 16 16">
-                                    <path
-                                      d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58z" />
-                                  </svg>
-          <input type="tel" id="popupPhone" placeholder="Enter your phone number" required />
-        </div>
-        <div id="popupPhoneError" class="error-message"></div>
-      </div>
-
-      <div class="input-group">
         <label for="popupPasswordNew">Password</label>
         <div class="input-wrapper">
            <svg style="width: 20px; height: 20px;" xmlns="http://www.w3.org/2000/svg"
