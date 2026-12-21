@@ -434743,5 +434743,449 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/healthcare/28.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-21 22:15:33",
+    "jobs": [
+      {
+        "id": "4c980f07",
+        "job_id": "dismantling-and-repair-worker-helsinki-4c980f07",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Dismantling and Repair Worker",
+        "company": "Saneerauspalvelu Salmi Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Helsinki",
+          "Espoo",
+          "Vantaa"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "Helsinki, Uusimaa; Espoo, Uusimaa; Vantaa, Uusimaa",
+        "employer_portal_link": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+        "jobapply_link": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8d214f64-03c7-4c1a-898c-ed6fbd5358c0/en",
+        "job_employer_email": "toimisto@saneerauspalvelusalmi.fi",
+        "job_employer_name": "Jaakko Salmi",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/dismantling-and-repair-worker-helsinki-4c980f07",
+        "date_posted": "2026-12-21",
+        "date_expires": "2027-01-03",
+        "application_deadline": "2027-01-03",
+        "scraped_at": "2026-12-21 22:15:33",
+        "open_positions": 2,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "Daytime work",
+        "application_instructions": "Lähetä hakemus sähköpostilla toimisto@saneerauspalvelusalmi.fi ja ilmoita myös palkkatoiveesi",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Dismantling and Repair Worker at Saneerauspalvelu Salmi Oy in Helsinki. Check the requirements and apply today. Explore the full role overview and application link.",
+        "description": "Saneerauspalvelu Salmi Oy is seeking a proactive and reliable individual with experience in dismantling and repair work, as well as renovation construction. The role involves working with people and performing tasks in residential areas. Work sites are located in the metropolitan area, and a driver's license is required. Experience in asbestos removal and asbestos removal training are considered an advantage. Daily tasks include safety work, dismantling, waste handling, and disposal to landfill sites, among other responsibilities.",
+        "what_we_expect": [
+          "A proactive and reliable attitude is expected.",
+          "Experience in dismantling and repair work is required.",
+          "Renovation construction experience is preferred."
+        ],
+        "mandatory_qualifications": [
+          "ajokortti"
+        ],
+        "preferred_qualifications": [
+          "kokemus asbestipurkutöistä",
+          "asbestipurkajan koulutus"
+        ],
+        "job_responsibilities": [
+          "Safety work is part of the daily tasks.",
+          "Dismantling activities are a core responsibility.",
+          "Waste handling and disposal to landfill sites are required.",
+          "Work is carried out in residential areas.",
+          "Tasks involve collaboration with people on-site."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "dismantling worker asbestos abatement demolition worker construction repair",
+        "field_evidence": {
+          "title": {
+            "value": "Vahinkosaneeraaja",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Vahinkosaneeraaja",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Saneerauspalvelu Salmi Oy",
+            "source": "employer_portal",
+            "supporting_text": "Työnantaja: Saneerauspalvelu Salmi Oy",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki",
+              "Espoo",
+              "Vantaa"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Sijainti: Helsinki , Espoo , Vantaa",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Helsinki, Uusimaa; Espoo, Uusimaa; Vantaa, Uusimaa",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Helsinki, Uusimaa; Espoo, Uusimaa; Vantaa, Uusimaa",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 2,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 2",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8d214f64-03c7-4c1a-898c-ed6fbd5358c0/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-03",
+            "source": "employer_portal",
+            "supporting_text": "Hakuaika päättyy: 3.1.2027",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "employer_portal",
+            "supporting_text": "Työaika: Kokoaikainen",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8d214f64-03c7-4c1a-898c-ed6fbd5358c0/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8d214f64-03c7-4c1a-898c-ed6fbd5358c0/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Daytime work",
+            "source": "employer_portal",
+            "supporting_text": "Työaika: Kokoaikainen",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "verification_status": "verified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish', 'English']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8d214f64-03c7-4c1a-898c-ed6fbd5358c0/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "ajokortti",
+              "kokemus asbestipurkutöistä",
+              "asbestipurkajan koulutus"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Haemme porukkaamme vahinkosaneerauspurkutöistä ja korjausrakentamisesta kokemusta omaavaa oma-aloitteista ja reippaan asenteen omaavaa henkilöä, joka tulee toimeen ihmisten kanssa. Töitä tehdään myös ",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "ajokortti"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Haemme porukkaamme vahinkosaneerauspurkutöistä ja korjausrakentamisesta kokemusta omaavaa oma-aloitteista ja reippaan asenteen omaavaa henkilöä, joka tulee toimeen ihmisten kanssa. Töitä tehdään myös ",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "kokemus asbestipurkutöistä",
+              "asbestipurkajan koulutus"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Haemme porukkaamme vahinkosaneerauspurkutöistä ja korjausrakentamisesta kokemusta omaavaa oma-aloitteista ja reippaan asenteen omaavaa henkilöä, joka tulee toimeen ihmisten kanssa. Töitä tehdään myös ",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/vahinkosaneeraaja-8d214f64/",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/1.png"
+      },
+      {
+        "id": "e5e2e572",
+        "job_id": "cook-oulu-e5e2e572",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Cook",
+        "company": "Tarkastamo",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Oulu"
+        ],
+        "jobRegions": [
+          "North Ostrobothnia"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "mailto:rekry@tarkastamo-oulu.fi?subject=Application%20for%20the%20Job%20-%20Cook&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Cook.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+        "job_employer_email": "rekry@tarkastamo-oulu.fi",
+        "job_employer_name": "Jarkko Huhtela",
+        "job_employer_phone_no": "040 832 3690",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/cook-oulu-e5e2e572",
+        "date_posted": "2026-12-21",
+        "date_expires": "2027-01-31",
+        "application_deadline": "2027-01-31",
+        "scraped_at": "2026-12-21 22:15:33",
+        "open_positions": 1,
+        "salary_range": "According to Finnish collective agreement (TES)",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "keskimäärin 30 t / vko; Shift work",
+        "application_instructions": "Write application and CV, explain why you are the right person for Tarkastamo, and mention your referee.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Tarkastamo is hiring a Cook in Oulu. Explore the job responsibilities, benefits, and apply today. View the full listing for requirements and details.",
+        "description": "As a cook, you will be an integral part of a team that creates a cohesive and lively dining experience through food, drink, and service. You will be expected to demonstrate strong professional skills and experience in kitchen tasks, manage basic kitchen equipment, and maintain a hygiene pass. We value your interest in seasonal cooking, ingredients, and food culture, including international cuisines, as well as your commitment to continuous skill development. We offer a welcoming and inspiring work environment with a team that works with heart and professionalism, providing valuable work experience and opportunities to develop your skills.",
+        "what_we_expect": [
+          "You will prepare food with professional skill, care, and enthusiasm as part of a team where collaboration is evident in daily work.",
+          "You will work systematically and take responsibility for your own tasks, being ready to contribute to the team, assist others, and take responsibility for the team's overall outcome.",
+          "You will have the required qualifications and a hygiene pass, with appreciation for interest in seasonal cooking, ingredients, and our food culture, including international cuisines, as well as a commitment to continuously developing your skills.",
+          "You will communicate openly, honestly, and constructively. A good atmosphere and functional collaboration are important values to us: together we are more and stronger."
+        ],
+        "mandatory_qualifications": [
+          "vahva alan ammatillinen osaaminen ja kokemus kokin tehtävistä",
+          "perustekemisen hallinta",
+          "hygieniapassi"
+        ],
+        "preferred_qualifications": [
+          "kiinnostus sesonkiajatteluun",
+          "raaka-aineisiin",
+          "ruokakulttuuriin",
+          "kansainvälisiin ruokakulttuureihin",
+          "osaamisen kehittäminen"
+        ],
+        "job_responsibilities": [
+          "You will prepare food with professional skill, care, and enthusiasm as part of a team where collaboration is evident in daily work.",
+          "You will work systematically and take responsibility for your own tasks, being ready to contribute to the team, assist others, and take responsibility for the team's overall outcome.",
+          "You will have the required qualifications and a hygiene pass, with appreciation for interest in seasonal cooking, ingredients, and our food culture, including international cuisines, as well as a commitment to continuously developing your skills.",
+          "You will communicate openly, honestly, and constructively. A good atmosphere and functional collaboration are important values to us: together we are more and stronger."
+        ],
+        "what_we_offer": [
+          "We offer you a welcoming and inspiring work environment with a team that works with heart and professionalism.",
+          "You will receive valuable work experience and opportunities to develop your skills as part of a new and ambitious restaurant and event venue.",
+          "We offer you a permanent position as part of a new and ambitious venue where teamwork is evident in daily work."
+        ],
+        "search_keywords": "cook, restaurant, Oulu, food, kitchen, hospitality, event, team, hygiene, seasonal, international cuisine",
+        "field_evidence": {
+          "title": {
+            "value": "Kokki, Tarkastamo, Oulu Torinranta",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Kokki, Tarkastamo, Oulu Torinranta",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Tarkastamo",
+            "source": "board_structured_data",
+            "supporting_text": "Haemme kokkia vakituiseen työsuhteeseen tapahtuma- ja ravintolakokonaisuus Tarkastamon ruokaravintolaan, Oulun Torinrantaan.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Oulu"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Haemme kokkia vakituiseen työsuhteeseen tapahtuma- ja ravintolakokonaisuus Tarkastamon ruokaravintolaan, Oulun Torinrantaan.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "According to Finnish collective agreement (TES)",
+            "source": "board_written_description",
+            "supporting_text": "- **Palkka: MaRa TES:n mukainen.**",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-31",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-31",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Part-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Part-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "keskimäärin 30 t / vko; Shift work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured working_hours: keskimäärin 30 t / vko",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "vahva alan ammatillinen osaaminen ja kokemus kokin tehtävistä",
+              "perustekemisen hallinta",
+              "hygieniapassi",
+              "kiinnostus sesonkiajatteluun",
+              "raaka-aineisiin",
+              "ruokakulttuuriin",
+              "kansainvälisiin ruokakulttuureihin",
+              "osaamisen kehittäminen"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "- Sinulla on tehtävään vaadittavat pätevyydet sekä hygieniapassi. Arvostamme kiinnostusta sesonkiajatteluun, raaka-aineisiin ja ruokakulttuuriimme, myös kansainvälisiin ruokakulttuureihin sekä halua k",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "vahva alan ammatillinen osaaminen ja kokemus kokin tehtävistä",
+              "perustekemisen hallinta",
+              "hygieniapassi"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "- Sinulla on tehtävään vaadittavat pätevyydet sekä hygieniapassi. Arvostamme kiinnostusta sesonkiajatteluun, raaka-aineisiin ja ruokakulttuuriimme, myös kansainvälisiin ruokakulttuureihin sekä halua k",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "kiinnostus sesonkiajatteluun",
+              "raaka-aineisiin",
+              "ruokakulttuuriin",
+              "kansainvälisiin ruokakulttuureihin",
+              "osaamisen kehittäminen"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "- Sinulla on tehtävään vaadittavat pätevyydet sekä hygieniapassi. Arvostamme kiinnostusta sesonkiajatteluun, raaka-aineisiin ja ruokakulttuuriimme, myös kansainvälisiin ruokakulttuureihin sekä halua k",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "mukavat ja innostavat työkaverit",
+              "työyhteisön, jossa tehdään töitä suurella sydämellä ja ammattiylpeydellä",
+              "arvokasta työkokemusta",
+              "mahdollisuuden kehittää osaamista"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Sinulle tarjoamme",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "mailto:rekry@tarkastamo-oulu.fi?subject=Application for the Job - Kokki, Tarkastamo, Oulu Torinranta",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: mailto:rekry@tarkastamo-oulu.fi?subject=Application for the Job - Kokki, Tarkastamo, Oulu Torinranta",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/e930fe57-bfe1-4f4c-938e-a082ad16ae99/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/food-and-restaurant/5.png"
+      }
+    ]
   }
 ]
