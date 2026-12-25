@@ -733549,6 +733549,244 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/installation-and-maintenance/5.png"
+      },
+      {
+        "id": "c89a785a",
+        "job_id": "head-of-marketing-helsinki-c89a785a",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Head of Marketing",
+        "company": "Tallink Grupp AS",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+        "jobapply_link": "https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9195262a-805f-4a9a-b232-b996175a27e4/en",
+        "job_employer_email": "marko.mannimets@tallinksilja.com",
+        "job_employer_name": "Marko Männimets",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/head-of-marketing-helsinki-c89a785a",
+        "date_posted": "2026-12-22",
+        "date_expires": "2027-01-22",
+        "application_deadline": "2027-01-22",
+        "scraped_at": "2026-12-25 19:46:26",
+        "open_positions": 1,
+        "salary_range": "Kilpailukykyinen, yhdessä sovittava palkkaus.",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "Daytime work",
+        "application_instructions": "",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "A new job opportunity is available at Tallink Grupp AS as a Head of Marketing in Helsinki. Learn more about the role and apply now. View key responsibilities and requirements.",
+        "description": "Tallink Silja Oy is seeking a results-driven and strategically minded Head of Marketing to lead the practical implementation and development of their marketing efforts. The role involves strengthening brand appeal, increasing passenger demand, and promoting commercial success. Responsibilities include strategic marketing leadership, leveraging customer understanding, and driving sales and customer experience development. The ideal candidate will support the company's competitive edge and profitable growth. The Head of Marketing reports to the Sales & Marketing Director.",
+        "what_we_expect": [
+          "Strong commercial thinking and evidence of successful marketing outcomes.",
+          "Ability to translate strategic goals into concrete actions and measurable results.",
+          "Practical, participatory, and goal-oriented leadership approach.",
+          "Experience in leading a marketing team and developing expertise.",
+          "Strong understanding of digital marketing, customer behavior, and measuring marketing effectiveness."
+        ],
+        "mandatory_qualifications": [
+          "Markkina- ja kuluttajaymmärrys",
+          "Brändijohtaminen",
+          "Data-analyysin ja suorituskyvyn seurannan taidot",
+          "Yhteistyö- ja viestintätaidot",
+          "Paineensietokyky",
+          "Joustava työskentelytapa",
+          "Tiimityö ja poikkifunktionaalinen yhteistyö",
+          "Johtamis- ja tiimin kehittämistaidot",
+          "Liiketoimintalähtöinen ja tulosorientoitunut ajattelutapa",
+          "Budjetinhallintataidot"
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Strengthen brand appeal and increase passenger demand.",
+          "Promote commercial success through strategic marketing leadership.",
+          "Leverage customer understanding to drive sales and customer experience development.",
+          "Support the company's competitive edge and profitable growth.",
+          "Ensure that strategic plans are translated into actionable results."
+        ],
+        "what_we_offer": [
+          "Join an international travel world where every day offers new opportunities.",
+          "Work with a top-performing team and organization, where success is built together.",
+          "Work in a diverse and fast-paced role where ideas become actions and results.",
+          "Enjoy a relaxed and inspiring work environment that values collaboration, expertise, and initiative.",
+          "Receive comprehensive occupational health care and favorable employment conditions."
+        ],
+        "search_keywords": "Head of Marketing, Marketing Manager, Strategic Marketing, Brand Management, Digital Marketing, Customer Experience, Sales Leadership, Team Leadership, Commercial Strategy",
+        "field_evidence": {
+          "title": {
+            "value": "Head of Marketing",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Head of Marketing",
+            "source_url": "https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Tallink Grupp AS",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Tallink Grupp AS",
+            "source_url": "https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Helsinki']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9195262a-805f-4a9a-b232-b996175a27e4/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "Kilpailukykyinen, yhdessä sovittava palkkaus.",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured salary_range: Kilpailukykyinen, yhdessä sovittava palkkaus.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9195262a-805f-4a9a-b232-b996175a27e4/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9195262a-805f-4a9a-b232-b996175a27e4/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-22",
+            "source": "employer_portal",
+            "supporting_text": "Hae 22.1.2027 mennessä, mutta toimithan ripeästi, sillä aloitamme haastattelut jo hakuaikana.",
+            "source_url": "https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9195262a-805f-4a9a-b232-b996175a27e4/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9195262a-805f-4a9a-b232-b996175a27e4/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9195262a-805f-4a9a-b232-b996175a27e4/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Daytime work",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+            "verification_status": "unverified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish",
+              "English"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Matkustamisen halukkuus; lähimarkkinat (Viro, Ruotsi)",
+            "source_url": "https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Markkina- ja kuluttajaymmärrys",
+              "Brändijohtaminen",
+              "Data-analyysin ja suorituskyvyn seurannan taidot",
+              "Yhteistyö- ja viestintätaidot",
+              "Paineensietokyky",
+              "Joustava työskentelytapa",
+              "Tiimityö ja poikkifunktionaalinen yhteistyö",
+              "Johtamis- ja tiimin kehittämistaidot",
+              "Liiketoimintalähtöinen ja tulosorientoitunut ajattelutapa",
+              "Budjetinhallintataidot"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Markkina- ja kuluttajaymmärrys, brändijohtaminen sekä data-analyysin ja suorituskyvyn seurannan taidot",
+            "source_url": "https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Markkina- ja kuluttajaymmärrys",
+              "Brändijohtaminen",
+              "Data-analyysin ja suorituskyvyn seurannan taidot",
+              "Yhteistyö- ja viestintätaidot",
+              "Paineensietokyky",
+              "Joustava työskentelytapa",
+              "Tiimityö ja poikkifunktionaalinen yhteistyö",
+              "Johtamis- ja tiimin kehittämistaidot",
+              "Liiketoimintalähtöinen ja tulosorientoitunut ajattelutapa",
+              "Budjetinhallintataidot"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Markkina- ja kuluttajaymmärrys, brändijohtaminen sekä data-analyysin ja suorituskyvyn seurannan taidot",
+            "source_url": "https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "Rinnallesi huippuosaavan tiimin ja organisaation",
+              "Monipuolinen ja vauhdikkaan tehtävän",
+              "Rennon ja innostavan työilmapiirin"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Huolehdimme hyvinvoinnistasi kattavalla työterveyshuollolla ja hyvillä työsuhde-eduilla.",
+            "source_url": "https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+            "source_url": "https://tallinksilja.teamdash.com/p/job/wWQnZ1ZK/head-of-marketing",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/sales-and-marketing/20.png"
       }
     ]
   },
@@ -741759,6 +741997,226 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/education/16.png"
+      },
+      {
+        "id": "4456e342",
+        "job_id": "locksmith-installer-salon-4456e342",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Locksmith Installer",
+        "company": "Click Henkilöstöpalvelut Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Salon",
+          "Turku"
+        ],
+        "jobRegions": [
+          "Southwest Finland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "https://www.click-hp.fi/hakemus/24579",
+        "jobapply_link": "https://www.click-hp.fi/hakemus/24579",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+        "job_employer_email": "etunimi.sukunimi@click-hp.fi",
+        "job_employer_name": "Riku Koski",
+        "job_employer_phone_no": "+358504110470",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/locksmith-installer-salon-4456e342",
+        "date_posted": "2026-12-22",
+        "date_expires": "2027-01-12",
+        "application_deadline": "2027-01-12",
+        "scraped_at": "2026-12-25 21:09:25",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Commission",
+        "duration_of_temporary": "",
+        "working_hours": "Weekdays, 8-16",
+        "application_instructions": "Hakuprosessi toteutetaan yhteistyössä kumppanimme Click Henkilöstöpalvelut Oy:n kanssa, mutta työsuhteesi alkaa suoraan ANV Lukkopalvelut Oy:ssä.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Locksmith Installer at Click Henkilöstöpalvelut Oy. Great opportunity in Salon — apply now to review the key duties, expectations, and full job details.",
+        "description": "The role involves installing mechanical and electronic lock systems, surveillance systems, alarm systems, and access control solutions. You will work independently or as part of a team, handling projects of varying sizes from small to large. Work locations include Salo, Turku, Lohja, and southern Finland, with occasional travel to other parts of Finland. Work hours are weekdays from 8 to 16, with flexible scheduling. The position is full-time and permanent.",
+        "what_we_expect": [
+          "Ability to learn and adopt new skills quickly.",
+          "Self-sufficiency in completing tasks.",
+          "Commitment to a long-term employment relationship.",
+          "Customer service and communication skills.",
+          "Problem-solving abilities."
+        ],
+        "mandatory_qualifications": [
+          "Aikaisempaa kokemusta vastaavista edellä mainituista asennustehtävistä tai muuta tehtävään soveltuvaa kokemusta esim. sähkö- ja automaatioalan peruskoulutus"
+        ],
+        "preferred_qualifications": [
+          "Sähköistyksiin liittyvän osaamisen",
+          "Mekaanisen ja elektronisen ymmärryksen",
+          "Kykyä sitoutua pitkäaikaiseen työsuhteeseen",
+          "Asiakaspalvelu-kyky"
+        ],
+        "job_responsibilities": [
+          "Installing mechanical and electronic lock systems.",
+          "Setting up surveillance systems.",
+          "Configuring alarm systems.",
+          "Implementing access control solutions.",
+          "Maintaining and repairing security equipment."
+        ],
+        "what_we_offer": [
+          "Permanent employment in a modern security company.",
+          "Skilled and professional work environment.",
+          "Training to support your professional development.",
+          "Competitive salary."
+        ],
+        "search_keywords": "locksmith, security installer, electrical systems, mechanical systems, access control, alarm systems",
+        "field_evidence": {
+          "title": {
+            "value": "Turvajärjestelmäasentaja, ANV Lukkopalvelu Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Turvajärjestelmäasentaja, ANV Lukkopalvelu Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Click Henkilöstöpalvelut Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Hakuprosessi toteutetaan yhteistyössä kumppanimme Click Henkilöstöpalvelut Oy:n kanssa, mutta työsuhteesi alkaa suoraan ANV Lukkopalvelut Oy:ssä.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Salon",
+              "Turku"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "ANV Lukkopalvelu Oy on vuonna 2014 perustettu salolainen turvallisuusalan asiantuntijayritys. Yrityksen henkilöstö omaa vuosikymmenien kokemuksen, joka näkyy vahvana ammattitaitona, luotettavana palve",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "ANV Lukkopalvelu Oy on vuonna 2014 perustettu salolainen turvallisuusalan asiantuntijayritys. Yrityksen henkilöstö omaa vuosikymmenien kokemuksen, joka näkyy vahvana ammattitaitona, luotettavana palve",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-12",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-12",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Commission",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Commission",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Weekdays, 8-16",
+            "source": "board_written_description",
+            "supporting_text": "Työtehtäviisi kuuluvat monipuoliset asennustehtävät liittyen mekaanisiin ja elektronisiin lukitusjärjestelmiin, kulunvalvontaan, kameravalvontaan, hälytysjärjestelmiin, paloilmoitinratkaisuihin ja ava",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "verified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Aikaisempaa kokemusta vastaavista edellä mainituista asennustehtävistä tai muuta tehtävään soveltuvaa kokemusta esim. sähkö- ja automaatioalan peruskoulutus",
+              "Sähköistyksiin liittyvän osaamisen",
+              "Mekaanisen ja elektronisen ymmärryksen",
+              "Kykyä sitoutua pitkäaikaiseen työsuhteeseen",
+              "Asiakaspalvelu-kyky"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "\\- Eduksi katsomme sähköistyksiin liittyvän osaamisen, sekä muun mekaanisen ja elektronisen ymmärryksen.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Aikaisempaa kokemusta vastaavista edellä mainituista asennustehtävistä tai muuta tehtävään soveltuvaa kokemusta esim. sähkö- ja automaatioalan peruskoulutus"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "\\- Aikaisempaa kokemusta vastaavista edellä mainituista asennustehtävistä tai muuta tehtävään soveltuvaa kokemusta esim. sähkö- ja automaatioalan peruskoulutus. Tehtävään saa normaalisti perehdytyksen",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Sähköistyksiin liittyvän osaamisen",
+              "Mekaanisen ja elektronisen ymmärryksen",
+              "Kykyä sitoutua pitkäaikaiseen työsuhteeseen",
+              "Asiakaspalvelu-kyky"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "\\- Eduksi katsomme sähköistyksiin liittyvän osaamisen, sekä muun mekaanisen ja elektronisen ymmärryksen.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://www.click-hp.fi/hakemus/24579",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://www.click-hp.fi/hakemus/24579",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/be481e75-3791-45de-8ebf-d6aab72e0703/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/installation-and-maintenance/19.png"
       }
     ]
   }
