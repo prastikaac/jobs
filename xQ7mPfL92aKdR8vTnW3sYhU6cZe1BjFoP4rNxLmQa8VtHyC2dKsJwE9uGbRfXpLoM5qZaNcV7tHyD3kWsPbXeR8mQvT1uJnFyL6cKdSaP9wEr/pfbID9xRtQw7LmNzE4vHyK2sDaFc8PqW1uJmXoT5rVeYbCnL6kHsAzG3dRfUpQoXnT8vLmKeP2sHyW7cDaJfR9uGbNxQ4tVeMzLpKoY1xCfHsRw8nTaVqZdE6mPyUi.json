@@ -491577,6 +491577,227 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/healthcare/7.png"
+      },
+      {
+        "id": "4f498c33",
+        "job_id": "construction-general-supervisor-rovaniemi-4f498c33",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Construction General Supervisor",
+        "company": "Carrot Pohjanmaa Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Rovaniemi"
+        ],
+        "jobRegions": [
+          "Lapland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://carrot.likeit.fi/apply/92802572",
+        "jobapply_link": "http://carrot.likeit.fi/apply/92802572",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+        "job_employer_email": "janne.tauriainen@carrot.fi",
+        "job_employer_name": "Janne Tauriainen",
+        "job_employer_phone_no": "+358400406633",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-general-supervisor-rovaniemi-4f498c33",
+        "date_posted": "2026-12-23",
+        "date_expires": "2026-12-31",
+        "application_deadline": "2026-12-31",
+        "scraped_at": "2026-12-23 08:40:01",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "over 12 months",
+        "working_hours": "",
+        "application_instructions": "Apply via the provided link. Existing applicants can update their application form using their login credentials.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Construction General Supervisor at Carrot Pohjanmaa Oy in Rovaniemi. Apply now and take the next step in your career. Read the full details and requirements.",
+        "description": "Carrot Pohjanmaa Oy is seeking an experienced construction general supervisor for a demanding renovation and construction project in Rovaniemi. The role involves leading a complex renovation and construction project, allowing the candidate to utilize their strong construction expertise and experience in managing demanding projects. The estimated project duration is two years. The ideal candidate will have at least five years of experience in similar supervisory roles, a minimum of a technical master builder qualification, experience with PJU construction contracts and demanding construction projects, as well as prior experience with demanding renovation construction sites. The position requires specific qualifications for supervising particularly demanding renovation construction projects. We are looking for a responsible and solution-oriented professional with a strong overall view of construction project execution and the ability to manage demanding renovation construction sites effectively and systematically. Good communication and collaboration skills, as well as the ability to manage different areas of the project, are valued. We are primarily seeking a local candidate.",
+        "what_we_expect": [
+          "A responsible and solution-oriented professional.",
+          "A strong overall view of construction project execution.",
+          "The ability to manage demanding renovation construction sites effectively and systematically."
+        ],
+        "mandatory_qualifications": [
+          "vähintään viiden vuoden kokemus vastaavan työnjohtajan tehtävistä",
+          "vähintään rakennusmestari (tekn.) -tasoinen koulutus",
+          "kokemusta PJU-urakkamuodosta ja vaativista rakennushankkeista",
+          "kokemusta vaativista korjausrakennuskohteista",
+          "erityisen vaativan korjausrakentamiskohteen vastaavan työnjohtajan kelpoisuus"
+        ],
+        "preferred_qualifications": [
+          "hyviä vuorovaikutus- ja yhteistyötaitoja",
+          "kykyä hallita hankkeen eri osa-alueita"
+        ],
+        "job_responsibilities": [
+          "Lead a complex renovation and construction project.",
+          "Utilize strong construction expertise and experience in managing demanding projects.",
+          "Manage different areas of the project.",
+          "Ensure the project is executed effectively and systematically.",
+          "Collaborate with various stakeholders throughout the project."
+        ],
+        "what_we_offer": [
+          "Temporary agency work.",
+          "Full-time employment.",
+          "Opportunity to work on a demanding renovation and construction project in Rovaniemi."
+        ],
+        "search_keywords": "construction supervisor, renovation project, construction management, technical master builder, PJU contract",
+        "field_evidence": {
+          "title": {
+            "value": "Vastaava työnjohtaja Rovaniemelle",
+            "source": "board_structured_data",
+            "supporting_text": "Vastaava työnjohtaja Rovaniemelle",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Carrot Pohjanmaa Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Carrot Pohjanmaa Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Rovaniemi"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Rovaniemi']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2026-12-31",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2026-12-31",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "over 12 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: over 12 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "vähintään viiden vuoden kokemus vastaavan työnjohtajan tehtävistä",
+              "vähintään rakennusmestari (tekn.) -tasoinen koulutus",
+              "kokemusta PJU-urakkamuodosta ja vaativista rakennushankkeista",
+              "kokemusta vaativista korjausrakennuskohteista",
+              "erityisen vaativan korjausrakentamiskohteen vastaavan työnjohtajan kelpoisuus",
+              "hyviä vuorovaikutus- ja yhteistyötaitoja",
+              "kykyä hallita hankkeen eri osa-alueita"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Etsimällämme henkilöllä on vähintään viiden vuoden kokemus vastaavan työnjohtajan tehtävistä sekä vähintään rakennusmestari (tekn.) -tasoinen koulutus. Lisäksi edellytämme kokemusta PJU-urakkamuodosta",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "vähintään viiden vuoden kokemus vastaavan työnjohtajan tehtävistä",
+              "vähintään rakennusmestari (tekn.) -tasoinen koulutus",
+              "kokemusta PJU-urakkamuodosta ja vaativista rakennushankkeista",
+              "kokemusta vaativista korjausrakennuskohteista",
+              "erityisen vaativan korjausrakentamiskohteen vastaavan työnjohtajan kelpoisuus"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Etsimällämme henkilöllä on vähintään viiden vuoden kokemus vastaavan työnjohtajan tehtävistä sekä vähintään rakennusmestari (tekn.) -tasoinen koulutus. Lisäksi edellytämme kokemusta PJU-urakkamuodosta",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "hyviä vuorovaikutus- ja yhteistyötaitoja",
+              "kykyä hallita hankkeen eri osa-alueita"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Etsimme vastuuntuntoista ja ratkaisukeskeistä ammattilaista, jolla on vahva kokonaisnäkemys rakennushankkeiden toteutuksesta ja kyky johtaa vaativia korjausrakennuskohteita laadukkaasti ja suunnitelma",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "http://carrot.likeit.fi/apply/92802572",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://carrot.likeit.fi/apply/92802572",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/405c2840-b74c-44e1-966c-8d19fbbf68ea/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/4.png"
       }
     ]
   },
@@ -494186,6 +494407,228 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/social-care-services/29.png"
+      },
+      {
+        "id": "e3c88f09",
+        "job_id": "building-construction-worker-jyväskylä-e3c88f09",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Building Construction Worker",
+        "company": "Worker Jyväskylä",
+        "job_category": "construction",
+        "jobLocation": [
+          "Jyväskylä"
+        ],
+        "jobRegions": [
+          "Central Finland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://worker.likeit.fi/apply/128070327",
+        "jobapply_link": "http://worker.likeit.fi/apply/128070327",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+        "job_employer_email": "ella.itkonen@worker.fi",
+        "job_employer_name": "Ella Itkonen",
+        "job_employer_phone_no": "0505540401",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/building-construction-worker-jyväskylä-e3c88f09",
+        "date_posted": "2026-12-23",
+        "date_expires": "2027-01-07",
+        "application_deadline": "2027-01-07",
+        "scraped_at": "2026-12-23 08:40:40",
+        "open_positions": 2,
+        "salary_range": "€12,60-15,56 gross per hour (TES collective agreement)",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "11 days - 1 month",
+        "working_hours": "",
+        "application_instructions": "Apply via the Employer Portal Link: http://worker.likeit.fi/apply/128070327",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Worker Jyväskylä is looking for a Building Construction Worker in Jyväskylä. Don't miss this opportunity — apply today. Check the full job description, key tasks, and application details.",
+        "description": "Worker Jyväskylä is seeking building construction assistants for a temporary agency position in Jyväskylä. The role involves a variety of supportive tasks on the construction site, including basic maintenance, cleaning, and handling of materials. Additional responsibilities include assisting with construction tasks such as setting up formwork, installing support structures, and preparing foundations. The work will begin in January or February according to the contract. The ideal candidate should have a good attitude, initiative, and the ability to work independently. A valid safety card, physical fitness, and fluent Finnish language skills are required. A B-license and personal vehicle are also necessary. While not mandatory, prior education in construction or experience in the field is advantageous. The position offers competitive hourly wages under the TES collective agreement, ranging from €12.60 to €15.56, along with good work attire and equipment, a pleasant and relaxed work team, and a dedicated contact person for all work-related matters.",
+        "what_we_expect": [
+          "A good attitude and initiative.",
+          "Ability to work independently.",
+          "Valid safety card.",
+          "Physical fitness.",
+          "Fluent Finnish language skills."
+        ],
+        "mandatory_qualifications": [
+          "Hyvä asenne ja oma-aloitteinen työote",
+          "Voimassaoleva työturvakortti",
+          "Fyysistä kuntoa",
+          "Sujuvaa suomen kielen taitoa",
+          "B-luokan ajokorttia ja oman auton käyttömahdollisuutta"
+        ],
+        "preferred_qualifications": [
+          "Rakennusalan koulutus ja/tai aiempaa työkokemusta rakennusalan töistä"
+        ],
+        "job_responsibilities": [
+          "Supportive tasks on the construction site including cleaning, maintenance, and material handling.",
+          "Assisting with construction tasks such as setting up formwork, installing support structures, and preparing foundations."
+        ],
+        "what_we_offer": [
+          "Competitive hourly wages under the TES collective agreement, ranging from €12.60 to €15.56.",
+          "Good work attire and equipment.",
+          "A pleasant and relaxed work team.",
+          "A dedicated contact person for all work-related matters."
+        ],
+        "search_keywords": "building construction worker, temporary agency, construction assistant, Jyväskylä, Finnish language, safety card, B-license",
+        "field_evidence": {
+          "title": {
+            "value": "Rakennusaputyöntekijä",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Rakennusaputyöntekijä",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Worker Jyväskylä",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Worker Jyväskylä",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Jyväskylä"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme asiakasyrityksellemme rakennusapulaisia Jyväskylän alueelle. Rakennusapulaisen työtehtäviin kuuluu monipuolisesti erilaisia avustavia tehtäviä työmaalla. Työnkuvaan kuuluu perustöitä, kuten si",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "€12,60-15,56 gross per hour (TES collective agreement)",
+            "source": "board_written_description",
+            "supporting_text": "Tässä työssä tuntipalkkasi asettuu 12,60-15,56 euron välille, ja se määritellään osaamisesi ja kokemuksesi mukaan.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 2,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 2",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-07",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-07",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "11 days - 1 month",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 11 days - 1 month",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Hyvä asenne ja oma-aloitteinen työote",
+              "Voimassaoleva työturvakortti",
+              "Fyysistä kuntoa",
+              "Sujuvaa suomen kielen taitoa",
+              "B-luokan ajokorttia ja oman auton käyttömahdollisuutta",
+              "Rakennusalan koulutus ja/tai aiempaa työkokemusta rakennusalan töistä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Hyvä asenne ja oma-aloitteinen työote: olet ajoissa paikalla, teet sen minkä lupaat, uskallat kysyä apua ja olet valmis ottamaan vastaan ohjeita ja uusia oppeja",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Hyvä asenne ja oma-aloitteinen työote",
+              "Voimassaoleva työturvakortti",
+              "Fyysistä kuntoa",
+              "Sujuvaa suomen kielen taitoa",
+              "B-luokan ajokorttia ja oman auton käyttömahdollisuutta"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Hyvä asenne ja oma-aloitteinen työote: olet ajoissa paikalla, teet sen minkä lupaat, uskallat kysyä apua ja olet valmis ottamaan vastaan ohjeita ja uusia oppeja",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Rakennusalan koulutus ja/tai aiempaa työkokemusta rakennusalan töistä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Rakennusalan koulutus ja/tai aiempaa työkokemusta rakennusalan töistä",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Hyvät työvaatteet ja muut työssä tarvittavat varusteet",
+              "Mukavan ja rennon työporukan",
+              "Oman Workerin yhteyshenkilön, joka on helposti tavoitettavissa ja auttaa sinua henkilökohtaisesti kaikissa työsuhteeseesi liittyvissä asioissa"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Me tarjoamme sinulle:",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "http://worker.likeit.fi/apply/128070327",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://worker.likeit.fi/apply/128070327",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/01d8212c-529e-4f78-8cbd-c5d209e980fa/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/20.png"
       }
     ]
   },
@@ -502402,6 +502845,239 @@
   },
 
   {
+    "scrape_timestamp": "2026-12-23 11:14:25",
+    "jobs": [
+      {
+        "id": "9a3c9b5b",
+        "job_id": "compensation-specialist-legal-claims-specialist-helsinki-9a3c9b5b",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Compensation Specialist / Legal Claims Specialist",
+        "company": "Fennia",
+        "job_category": "healthcare",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "https://www.jobly.fi/node/2819159/apply-external",
+        "jobLink": "https://www.jobly.fi/tyopaikka/vakituisia-ja-maaraaikaisia-korvausratkaisijoita-tyotapaturmavahinkoihin-helsinkiin",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/healthcare/compensation-specialist-legal-claims-specialist-helsinki-9a3c9b5b",
+        "date_posted": "2026-12-23",
+        "date_expires": "2027-02-14",
+        "application_deadline": "2027-02-14",
+        "scraped_at": "2026-12-23 11:14:25",
+        "open_positions": null,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "Fennia is hiring a Compensation Specialist / Legal Claims Specialist in Helsinki. Explore the job responsibilities, benefits, and apply today. View the full listing for requirements and details.",
+        "description": "Fennia is building the future together with our customers, so that our customers and owners can try and live. Our vision is to be the most attractive, responsible actor. Our four values, fair, responsibly brave, developing and together, guide how we achieve our goals. People make the change. At Fennia, we work with brave promoters in different fields, from devaajat to customer service experts. If you are a responsibly brave and fair team player who wants to develop things together, you could fit into our team. Do you feel your heart beating for us? Read the detailed job description below and get started. Your future. Fennia. Compensation Specialists / Legal Claims Specialists. We are currently looking for customer-oriented and solution-focused compensation specialists to strengthen our team in Helsinki. We have open positions for various-length temporary employment contracts as well as several permanent positions. You will work in a meaningful role where you help our customers in case of an incident and ensure a smooth customer experience in every encounter. If you enjoy helping customers, solving problems, and working as part of an encouraging team, you may be the person we are looking for.",
+        "what_we_expect": [
+          "You will be able to succeed with a variety of experience – the most important thing is motivation and willingness to learn.",
+          "You are the person we are looking for if you have a genuine desire to help customers and are enthusiastic about solving even challenging cases.",
+          "You are able to serve customers fluently and naturally, also by phone.",
+          "You serve customers fluently in Finnish and English, and your proficiency in Swedish is an advantage.",
+          "You are able to handle customer cases in a customer-oriented manner and get things done even under pressure."
+        ],
+        "mandatory_qualifications": [
+          "Motivation and willingness to help customers.",
+          "Ability to serve customers fluently in Finnish and English.",
+          "Ability to handle demanding cases.",
+          "Experience in customer service.",
+          "Ability to work under pressure."
+        ],
+        "preferred_qualifications": [
+          "Proficiency in Swedish."
+        ],
+        "job_responsibilities": [
+          "You will work in a meaningful role where you help our customers in case of an incident and ensure a smooth customer experience in every encounter.",
+          "You will handle independent, diverse claim cases and prepare and justify compensation decisions.",
+          "You will serve private and business customers, as well as their employees, through multiple channels, such, as by phone and via electronic channels.",
+          "In addition, you will collaborate with various stakeholders, such as healthcare facilities."
+        ],
+        "what_we_offer": [
+          "You will get a varied task where you can get to know the insurance sector in depth.",
+          "You will be part of an enthusiastic team where we encourage each other to achieve excellent results together.",
+          "In addition to comprehensive training, we encourage our employees to continuously develop themselves and offer opportunities for additional training.",
+          "You will work with good travel connections in the vicinity of Triplan in Western Pasila.",
+          "Your salary is based on the Insurance Sector Collective Agreement, and you will also have access to Fennia's comprehensive employee benefits."
+        ],
+        "search_keywords": "compensation specialist legal claims specialist insurance customer service Helsinki",
+        "field_evidence": {
+          "title": {
+            "value": "Vakituisia ja määräaikaisia korvausratkaisijoita työtapaturmavahinkoihin Helsinkiin",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Vakituisia ja määräaikaisia korvausratkaisijoita työtapaturmavahinkoihin Helsinkiin",
+            "source_url": "https://www.jobly.fi/tyopaikka/vakituisia-ja-maaraaikaisia-korvausratkaisijoita-tyotapaturmavahinkoihin-helsinkiin",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Fennia",
+            "source": "board_structured_data",
+            "supporting_text": "Rakennamme yhdessä tulevaisuuden Fenniaa asiakasarvo edellä, jotta asiakkaamme, omistajamme, voivat yrittää ja elää. Visiomme on olla vetovoimaisin, vastuullinen toimija.",
+            "source_url": "https://www.jobly.fi/tyopaikka/vakituisia-ja-maaraaikaisia-korvausratkaisijoita-tyotapaturmavahinkoihin-helsinkiin",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Helsinki']",
+            "source_url": "https://www.jobly.fi/tyopaikka/vakituisia-ja-maaraaikaisia-korvausratkaisijoita-tyotapaturmavahinkoihin-helsinkiin",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": null,
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_deadline": {
+            "value": "2027-02-14",
+            "source": "board_structured_data",
+            "supporting_text": "Pyrimme löytämään sopivat henkilöt mahdollisimman pian, joten hakemus kannattaa jättää heti. Haastattelemme kandidaatteja jo hakuaikana sekä teemme päätöksiä nopeasti. Hae paikkaa kuitenkin viimeistää",
+            "source_url": "https://www.jobly.fi/tyopaikka/vakituisia-ja-maaraaikaisia-korvausratkaisijoita-tyotapaturmavahinkoihin-helsinkiin",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://www.jobly.fi/tyopaikka/vakituisia-ja-maaraaikaisia-korvausratkaisijoita-tyotapaturmavahinkoihin-helsinkiin",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Meillä on nyt avoimia eri pituisia määräaikaisia työsuhteita sekä useampi vakituinen työsuhde.",
+            "source_url": "https://www.jobly.fi/tyopaikka/vakituisia-ja-maaraaikaisia-korvausratkaisijoita-tyotapaturmavahinkoihin-helsinkiin",
+            "verification_status": "flagged_contradiction"
+          },
+          "employment_relationship": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "English"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Tehtävässä voit menestyä hyvinkin monenlaisella kokemuksella – tärkeintä on motivaatio ja halu oppia. Olet etsimämme henkilö, jos sinulla on aito halu auttaa asiakasta ja innostut vaativienkin tapaust",
+            "source_url": "https://www.jobly.fi/tyopaikka/vakituisia-ja-maaraaikaisia-korvausratkaisijoita-tyotapaturmavahinkoihin-helsinkiin",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Motivation and willingness to help customers",
+              "Ability to serve customers fluently in Finnish and English",
+              "Ability to handle demanding cases",
+              "Proficiency in Swedish",
+              "Experience in customer service",
+              "Ability to work under pressure"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://www.jobly.fi/tyopaikka/vakituisia-ja-maaraaikaisia-korvausratkaisijoita-tyotapaturmavahinkoihin-helsinkiin",
+            "verification_status": "unverified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Motivation and willingness to help customers",
+              "Ability to serve customers fluently in Finnish and English",
+              "Ability to handle demanding cases"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://www.jobly.fi/tyopaikka/vakituisia-ja-maaraaikaisia-korvausratkaisijoita-tyotapaturmavahinkoihin-helsinkiin",
+            "verification_status": "unverified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Proficiency in Swedish",
+              "Experience in customer service",
+              "Ability to work under pressure"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://www.jobly.fi/tyopaikka/vakituisia-ja-maaraaikaisia-korvausratkaisijoita-tyotapaturmavahinkoihin-helsinkiin",
+            "verification_status": "unverified"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://www.jobly.fi/node/2819159/apply-external",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://www.jobly.fi/node/2819159/apply-external",
+            "source_url": "https://www.jobly.fi/tyopaikka/vakituisia-ja-maaraaikaisia-korvausratkaisijoita-tyotapaturmavahinkoihin-helsinkiin",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [
+          {
+            "field": "continuityOfWork",
+            "detail": "Conflicting Permanent and Temporary tags without multi-role explanation",
+            "resolution": "flagged_contradiction"
+          }
+        ],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/healthcare/21.png"
+      }
+    ]
+  },
+
+  {
     "scrape_timestamp": "2026-12-23 11:14:27",
     "jobs": [
       {
@@ -504216,6 +504892,236 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/cleaning-and-facility-services/28.png"
+      },
+      {
+        "id": "6a33f62a",
+        "job_id": "demolition-worker-espoo-6a33f62a",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Demolition Worker",
+        "company": "WorkPower Rakennus Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Vantaa"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "Espoo, Uusimaa; Helsinki, Uusimaa; Vantaa, Uusimaa",
+        "employer_portal_link": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+        "jobapply_link": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+        "jobLink": "https://www.jobly.fi/tyopaikka/piikkaustyontekija-pk-seutu-2823263",
+        "job_employer_email": "nina.koski@workpower.fi",
+        "job_employer_name": "Nina Koski",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/demolition-worker-espoo-6a33f62a",
+        "date_posted": "2026-12-23",
+        "date_expires": "2027-01-11",
+        "application_deadline": "2027-01-11",
+        "scraped_at": "2026-12-23 11:14:29",
+        "open_positions": null,
+        "salary_range": "14,19-15,55€/h",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "",
+        "duration_of_temporary": "",
+        "working_hours": "Kokoaikainen",
+        "application_instructions": "Jätä hakemuksesi hakulinkin kautta ja kerro, millaisia purkutöitä olet tehnyt. Käsittelemme hakemuksia jo hakuaikana, haastattelut pidämme pääasiassa etäykteyksien välityksellä.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join WorkPower Rakennus Oy as a Demolition Worker and grow your career in Espoo. Check the job details and apply now. Explore what the role offers, key tasks, and how to apply.",
+        "description": "WorkPower Rakennus Oy is seeking experienced demolition workers for various demolition projects across Helsinki, Espoo, and Vantaa. The role involves both internal demolition work and operating demolition equipment. Tasks include removing floor and wall surfaces, sorting and transporting demolition waste, cleaning work areas, and performing other demolition tasks based on experience and interest. The work is project-based, with varying durations depending on site needs.",
+        "what_we_expect": [
+          "Previous experience in demolition work.",
+          "Familiarity with demolition tools and equipment.",
+          "Good physical condition and willingness to perform physically demanding tasks occasionally.",
+          "Attention to detail and adherence to safety instructions.",
+          "Valid safety certificate."
+        ],
+        "mandatory_qualifications": [
+          "Aikaisempaa kokemusta purkutöistä",
+          "Purkutöissä käytettävien työkalujen käyttötaitoa",
+          "Hyvää fyysistä kuntoa ja valmiutta ajoittain raskaaseen työhön",
+          "Huolellista työotetta ja työturvallisuusohjeiden noudattamista",
+          "Voimassa olevaa työturvallisuuskorttia",
+          "Suomen kielen taitoa työohjeiden ymmärtämiseen"
+        ],
+        "preferred_qualifications": [
+          "Ajokortti ja oma auto"
+        ],
+        "job_responsibilities": [
+          "Internal demolition work and operation of demolition equipment.",
+          "Removal of floor and wall surfaces.",
+          "Sorting, carrying, and transporting demolition waste.",
+          "Cleaning of work areas.",
+          "Performing other demolition tasks based on experience and interest."
+        ],
+        "what_we_offer": [
+          "Provided work and safety equipment.",
+          "Support from our team throughout the entire employment period.",
+          "Opportunity to apply expertise in various demolition and renovation projects."
+        ],
+        "search_keywords": "demolition worker, demolition, internal demolition, renovation, Helsinki, Espoo, Vantaa, construction",
+        "field_evidence": {
+          "title": {
+            "value": "Piikkaustyöntekijä pk-seutu",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Piikkaustyöntekijä pk-seutu",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "WorkPower Rakennus Oy",
+            "source": "employer_portal",
+            "supporting_text": "Työnantaja: WorkPower Rakennus Oy",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "jobLocation": {
+            "value": [
+              "Espoo",
+              "Helsinki",
+              "Vantaa"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Sijainti: Espoo , Helsinki , Vantaa (Helsinki)",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Espoo, Uusimaa; Helsinki, Uusimaa; Vantaa, Uusimaa",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Espoo, Uusimaa; Helsinki, Uusimaa; Vantaa, Uusimaa",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "14,19-15,55€/h",
+            "source": "employer_portal",
+            "supporting_text": "Palkkaus määräytyy rakennusalan työehtosopimuksen mukaisesti alkaen 14,19-15,55€/h kokemuksesi ja osaamisesi perusteella.",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": null,
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_deadline": {
+            "value": "2027-01-11",
+            "source": "employer_portal",
+            "supporting_text": "Hakuaika päättyy: 11.1.2027",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "employer_portal",
+            "supporting_text": "Työaika: Kokoaikainen",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary",
+            "source_url": "https://www.jobly.fi/tyopaikka/piikkaustyontekija-pk-seutu-2823263",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Kokoaikainen",
+            "source": "employer_portal",
+            "supporting_text": "Työaika: Kokoaikainen",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "verified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Suomen kielen taitoa työohjeiden ymmärtämiseen",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Aikaisempaa kokemusta purkutöistä",
+              "Purkutöissä käytettävien työkalujen käyttötaitoa",
+              "Hyvää fyysistä kuntoa ja valmiutta ajoittain raskaaseen työhön",
+              "Huolellista työotetta ja työturvallisuusohjeiden noudattamista",
+              "Voimassa olevaa työturvallisuuskorttia",
+              "Suomen kielen taitoa työohjeiden ymmärtämiseen",
+              "Ajokortti ja oma auto"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Aikaisempaa kokemusta purkutöistä",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Aikaisempaa kokemusta purkutöistä",
+              "Purkutöissä käytettävien työkalujen käyttötaitoa",
+              "Hyvää fyysistä kuntoa ja valmiutta ajoittain raskaaseen työhön",
+              "Huolellista työotetta ja työturvallisuusohjeiden noudattamista",
+              "Voimassa olevaa työturvallisuuskorttia",
+              "Suomen kielen taitoa työohjeiden ymmärtämiseen"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Aikaisempaa kokemusta purkutöistä",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Ajokortti ja oma auto"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Ajokortti ja oma auto ovat eduksi, mutta moniin kohteisiin pääsee myös julkisilla.",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "työ- ja suojavarusteet",
+              "raksatiimimme tuen koko työsuhteesi ajaksi"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Mitä tarjoamme?",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "source_url": "https://www.uudet-tyopaikat.com/tyopaikka/piikkaustyontekija-pk-seutu-e0e249a8/",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/1.png"
       }
     ]
   },
@@ -516486,6 +517392,239 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/information-technology/12.png"
+      },
+      {
+        "id": "32a0573b",
+        "job_id": "sales-executive-helsinki-32a0573b",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Sales Executive",
+        "company": "HiQ",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "Runeberginkatu 5b, 00100, Helsinki",
+        "employer_portal_link": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+        "jobapply_link": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8853610f-756c-46e9-bf46-2ccea1af28af/en",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/sales-executive-helsinki-32a0573b",
+        "date_posted": "2026-12-23",
+        "date_expires": "2027-01-17",
+        "application_deadline": "2027-01-17T00:00:00+02:00",
+        "scraped_at": "2026-12-23 15:00:26",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "Daytime work, Weekdays",
+        "application_instructions": "Hae paikkaa helpon hakumme kautta tai vinkkaa rooliin sopivalle kaverille. Täytämme paikan heti sopivan henkilön löydyttyä.",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Discover a new job opportunity as a Sales Executive at HiQ in Helsinki. Apply now and take the next step in your career. Read the full details and requirements.",
+        "description": "HiQ is seeking a motivated and results-driven Sales Executive to join our team and deliver our expertise in IT consulting and solutions to clients. As a Sales Executive, you will be responsible for generating new business, maintaining existing client relationships, and contributing to the growth of our sales portfolio. The role requires a strong understanding of technical concepts, excellent communication skills, and a genuine passion for sales. You will work closely with our pre-sales team and experienced colleagues to provide tailored solutions that meet the needs of our clients across various industries. The ideal candidate will have a proven track record in IT consulting and solutions sales, rather than just product sales, and will be able to demonstrate success in closing deals. We are looking for someone who values collaboration, has a positive attitude, and is committed to delivering high-quality results. The role offers a dynamic and challenging environment within a growing IT company, where you will have the opportunity to work independently and take ownership of your responsibilities.",
+        "what_we_expect": [
+          "A motivated and results-driven individual with a proven track record in IT consulting and solutions sales.",
+          "A strong understanding of technical concepts to effectively engage with clients.",
+          "Excellent communication skills and the ability to build and maintain long-term client relationships.",
+          "A genuine passion for sales and a commitment to delivering high-quality results.",
+          "Collaborative mindset and a positive attitude towards teamwork and a good work environment."
+        ],
+        "mandatory_qualifications": [
+          "Erityisesti kokemusta ja näyttöjä IT-alan konsultointi-/ratkaisumyynnistä, ei pelkästään tuotemyynnistä",
+          "Riittävää teknistä ymmärrystä",
+          "Erinomaisia keskustelutaitoja",
+          "Sosiaalista silmää",
+          "Aitoa motivaatiota myyntityötä kohtaan"
+        ],
+        "preferred_qualifications": [
+          "Liiketoiminnan tarpeiden ja teknologian yhteensovittamisesta",
+          "Useammasta toimialasta",
+          "Uusasiakashankinnasta",
+          "Pankki-, vakuutus- ja finanssisektorilta"
+        ],
+        "job_responsibilities": [
+          "You will be responsible for generating new business and maintaining existing client relationships.",
+          "You will contribute to the growth of our sales portfolio through effective sales strategies.",
+          "You will work closely with our pre-sales team to provide tailored solutions that meet client needs.",
+          "You will be tasked with new business acquisition and client relationship development.",
+          "Your role will involve building and maintaining long-term relationships with clients across various industries."
+        ],
+        "what_we_offer": [
+          "A dynamic and challenging work environment within a growing IT company.",
+          "Opportunity to work independently and take ownership of your responsibilities.",
+          "Collaboration with experienced colleagues and a supportive pre-sales team.",
+          "Professional development and growth opportunities.",
+          "A high-quality work environment with a focus on innovation and excellence."
+        ],
+        "search_keywords": "sales executive, IT sales, consulting sales, solutions sales, client relations",
+        "field_evidence": {
+          "title": {
+            "value": "Sales Executive",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Sales Executive",
+            "source_url": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "HiQ",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: HiQ",
+            "source_url": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Location: Helsinki",
+            "source_url": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Runeberginkatu 5b, 00100, Helsinki",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Runeberginkatu 5b, 00100, Helsinki",
+            "source_url": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "employer_portal",
+            "supporting_text": "Etsimme nyt joukkoomme konsultti- ja ratkaisumyyjää välittämään asiantuntevaa osaamistamme asiakkaille. Laajasta tarjoamastamme IT-konsultoinnin ja projektitoimitusten parissa löytyy koko kirjo palvel",
+            "source_url": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-17T00:00:00+02:00",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-17",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8853610f-756c-46e9-bf46-2ccea1af28af/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "employer_portal",
+            "supporting_text": "employmentType: FULL_TIME",
+            "source_url": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8853610f-756c-46e9-bf46-2ccea1af28af/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8853610f-756c-46e9-bf46-2ccea1af28af/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Daytime work, Weekdays",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "verification_status": "unverified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish",
+              "English"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish', 'English']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8853610f-756c-46e9-bf46-2ccea1af28af/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Erityisesti kokemusta ja näyttöjä IT-alan konsultointi-/ratkaisumyynnistä, ei pelkästään tuotemyynnistä",
+              "Riittävää teknistä ymmärrystä",
+              "Erinomaisia keskustelutaitoja",
+              "Sosiaalista silmää",
+              "Aitoa motivaatiota myyntityötä kohtaan",
+              "Liiketoiminnan tarpeiden ja teknologian yhteensovittamisesta",
+              "Useammasta toimialasta",
+              "Uusasiakashankinnasta",
+              "Pankki-, vakuutus- ja finanssisektorilta"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Erityisesti kokemusta ja näyttöjä IT-alan konsultointi-/ratkaisumyynnistä, ei pelkästään tuotemyynnistä",
+            "source_url": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Erityisesti kokemusta ja näyttöjä IT-alan konsultointi-/ratkaisumyynnistä, ei pelkästään tuotemyynnistä",
+              "Riittävää teknistä ymmärrystä",
+              "Erinomaisia keskustelutaitoja",
+              "Sosiaalista silmää",
+              "Aitoa motivaatiota myyntityötä kohtaan"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Erityisesti kokemusta ja näyttöjä IT-alan konsultointi-/ratkaisumyynnistä, ei pelkästään tuotemyynnistä",
+            "source_url": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Liiketoiminnan tarpeiden ja teknologian yhteensovittamisesta",
+              "Useammasta toimialasta",
+              "Uusasiakashankinnasta",
+              "Pankki-, vakuutus- ja finanssisektorilta"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Liiketoiminnan tarpeiden ja teknologian yhteensovittamisesta",
+            "source_url": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "source_url": "https://careers.hiq.fi/jobs/8940190-sales-executive",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/sales-and-marketing/16.png"
       }
     ]
   },
