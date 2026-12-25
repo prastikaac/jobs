@@ -710602,6 +710602,226 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/management-and-leadership/3.png"
+      },
+      {
+        "id": "fefa3d93",
+        "job_id": "cook-savonlinna-fefa3d93",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Cook",
+        "company": "Eezy Henkilöstöpalvelut",
+        "job_category": "food-and-restaurant",
+        "jobLocation": [
+          "Savonlinna"
+        ],
+        "jobRegions": [
+          "South Savo"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "https://www.jobly.fi/node/2820762/apply-external",
+        "jobLink": "https://www.jobly.fi/tyopaikka/kokkeja-savonlinnaan-2820762",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/food-and-restaurant/cook-savonlinna-fefa3d93",
+        "date_posted": "2026-12-25",
+        "date_expires": "2027-01-18",
+        "application_deadline": "2027-01-18",
+        "scraped_at": "2026-12-25 13:14:09",
+        "open_positions": null,
+        "salary_range": "",
+        "workTime": "Part-time",
+        "continuityOfWork": "Temporary, Summer job",
+        "employment_relationship": "",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Jätä hakemuksesi mahdollisimman pian. Hakuaika päättyy 17.1.2027, mutta käsittelemme hakemuksia jo hakuaikana.",
+        "language_requirements": [
+          "English"
+        ],
+        "meta_description": "A new job opportunity is available at Eezy Henkilöstöpalvelut as a Cook in Savonlinna. Learn more about the role and apply now. View key responsibilities and requirements.",
+        "description": "Eezy Henkilöstöpalvelut is seeking cooks for their customer business Osuuskauppa Suur-Savon locations in Savonlinna for the summer season of 2027. Savonlinna comes alive in the summer with its beautiful lake landscapes, diverse cultural offerings, and vibrant summer atmosphere, attracting visitors from near and far. As a cook, you will work in the varied kitchen tasks of our à la carte restaurants, handling both cold and hot kitchen duties. Your responsibilities will include food preparation and cooking, as well as maintaining kitchen cleanliness and dish hygiene. The summer season is a busy time in the restaurants, so we expect flexibility, initiative, and the ability to adapt to fast-paced environments.",
+        "what_we_expect": [
+          "Cooking education or prior practical experience in cooking roles in Finland.",
+          "Independent and self-starting work ethic.",
+          "Good stress tolerance and flexibility in varying situations.",
+          "Ability to commit to working throughout the entire summer season.",
+          "Fluent Finnish or English language skills."
+        ],
+        "mandatory_qualifications": [
+          "Kokin koulutusta tai aikaisempaa vahvaa käytännön kokemusta kokin tehtävistä Suomesta",
+          "Sujuvaa suomen tai englannin kielen taitoa",
+          "Oma-aloitteista ja itsenäistä työotetta",
+          "Hyvää paineensietokykyä ja joustavuutta vaihtelevissa tilanteissa",
+          "Mahdollisuutta sitoutua työskentelemään koko kesäkauden ajaksi"
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "You will work in the varied kitchen tasks of our à la carte restaurants, handling both cold and hot kitchen duties.",
+          "Your responsibilities will include food preparation and cooking, as well as maintaining kitchen cleanliness and dish hygiene.",
+          "The summer season is a busy time in the restaurants, so we expect flexibility, initiative, and the ability to adapt to fast-paced environments."
+        ],
+        "what_we_offer": [
+          "We offer a varied and fast-paced summer job.",
+          "You will work in different restaurant environments, gaining experience and developing your professional skills.",
+          "You will receive comprehensive training at the start of your employment and support from experienced colleagues in the restaurants.",
+          "We provide full support in all employment-related matters and answer any questions you may have throughout your employment.",
+          "We can also assist you in finding accommodation or a rental car, so that starting your summer job in Savonlinna is as stress-free as possible."
+        ],
+        "search_keywords": "cook, summer job, restaurant, Savonlinna, Finland",
+        "field_evidence": {
+          "title": {
+            "value": "Kokkeja Savonlinnaan",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Kokkeja Savonlinnaan",
+            "source_url": "https://www.jobly.fi/tyopaikka/kokkeja-savonlinnaan-2820762",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Eezy Henkilöstöpalvelut",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Eezy Henkilöstöpalvelut",
+            "source_url": "https://www.jobly.fi/tyopaikka/kokkeja-savonlinnaan-2820762",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Savonlinna"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Savonlinnaan asiakasyrityksemme Osuuskauppa Suur-Savon toimipisteisiin kesäkaudelle 2027!",
+            "source_url": "https://www.jobly.fi/tyopaikka/kokkeja-savonlinnaan-2820762",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": null,
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_deadline": {
+            "value": "2027-01-18",
+            "source": "board_structured_data",
+            "supporting_text": "Hakuaika päättyy 17.1.2027",
+            "source_url": "https://www.jobly.fi/tyopaikka/kokkeja-savonlinnaan-2820762",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Part-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Part-time",
+            "source_url": "https://www.jobly.fi/tyopaikka/kokkeja-savonlinnaan-2820762",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary, Summer job",
+            "source": "board_structured_data",
+            "supporting_text": "Tarjoamme sinulle monipuolisen ja vauhdikkaan kesätyön. Pääset työskentelemään erilaisissa ravintolaympäristöissä, kartuttamaan kokemustasi ja kehittämään ammatillista osaamistasi. Saat työsuhteesi al",
+            "source_url": "https://www.jobly.fi/tyopaikka/kokkeja-savonlinnaan-2820762",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "English"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Sujuvaa suomen tai englannin kielen taitoa.",
+            "source_url": "https://www.jobly.fi/tyopaikka/kokkeja-savonlinnaan-2820762",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Kokin koulutusta tai aikaisempaa vahvaa käytännön kokemusta kokin tehtävistä Suomesta",
+              "Sujuvaa suomen tai englannin kielen taitoa",
+              "Oma-aloitteista ja itsenäistä työotetta",
+              "Hyvää paineensietokykyä ja joustavuutta vaihtelevissa tilanteissa",
+              "Mahdollisuutta sitoutua työskentelemään koko kesäkauden ajaksi"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Kokin koulutusta tai aikaisempaa vahvaa käytännön kokemusta kokin tehtävistä Suomesta.",
+            "source_url": "https://www.jobly.fi/tyopaikka/kokkeja-savonlinnaan-2820762",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Kokin koulutusta tai aikaisempaa vahvaa käytännön kokemusta kokin tehtävistä Suomesta",
+              "Sujuvaa suomen tai englannin kielen taitoa",
+              "Oma-aloitteista ja itsenäistä työotetta",
+              "Hyvää paineensietokykyä ja joustavuutta vaihtelevissa tilanteissa",
+              "Mahdollisuutta sitoutua työskentelemään koko kesäkauden ajaksi"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Kokin koulutusta tai aikaisempaa vahvaa käytännön kokemusta kokin tehtävistä Suomesta.",
+            "source_url": "https://www.jobly.fi/tyopaikka/kokkeja-savonlinnaan-2820762",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "kattavan perehdytyksen",
+              "työsi tueksi ravintoloiden ammattitaitoiset kollegat",
+              "täyden tuen kaikissa työsuhdeasioissa",
+              "asunnon tai kimppakämpän etsimisessä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Mitä tarjoamme Sinulle?",
+            "source_url": "https://www.jobly.fi/tyopaikka/kokkeja-savonlinnaan-2820762",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://www.jobly.fi/node/2820762/apply-external",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://www.jobly.fi/node/2820762/apply-external",
+            "source_url": "https://www.jobly.fi/tyopaikka/kokkeja-savonlinnaan-2820762",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/food-and-restaurant/12.png"
       }
     ]
   },
