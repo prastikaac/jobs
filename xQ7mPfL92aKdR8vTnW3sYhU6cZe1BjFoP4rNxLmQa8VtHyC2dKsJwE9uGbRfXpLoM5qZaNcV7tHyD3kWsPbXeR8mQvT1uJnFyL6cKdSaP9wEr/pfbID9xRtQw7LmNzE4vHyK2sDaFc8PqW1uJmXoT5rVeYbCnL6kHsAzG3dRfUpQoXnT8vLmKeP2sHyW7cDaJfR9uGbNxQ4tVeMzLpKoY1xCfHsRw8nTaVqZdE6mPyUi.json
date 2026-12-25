@@ -586088,6 +586088,236 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/construction/12.png"
+      },
+      {
+        "id": "3e5cae6c",
+        "job_id": "building-construction-worker-kaarina-3e5cae6c",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Building Construction Worker",
+        "company": "Wulff Works Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Kaarina",
+          "Lieto",
+          "Naantali",
+          "Raisio",
+          "Turku"
+        ],
+        "jobRegions": [
+          "Southwest Finland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://wulffworks.likeit.fi/apply/60022958",
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/60022958",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+        "job_employer_email": "joona.soini@wulff.fi",
+        "job_employer_name": "Joona Soini",
+        "job_employer_phone_no": "+358449013354",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/building-construction-worker-kaarina-3e5cae6c",
+        "date_posted": "2026-12-23",
+        "date_expires": "2026-12-30",
+        "application_deadline": "2026-12-30",
+        "scraped_at": "2026-12-24 07:31:16",
+        "open_positions": 2,
+        "salary_range": "€12,59-15,55 gross per hour",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Hae paikkaa heti, koska käsittelemme hakemuksia jo hakuaikana. Olemme Wulff Worksillä halunneet tehdä työnhaun mahdollisimman helpoksi, joten jos sinulla on jo valmis CV, voit antaa tekoälyapurimme täyttää tiedot siitä puolestasi klikkaamalla tätä linkkiä <http://wulffworks.likeit.fi/apply/easyapply/60022958> . Muussa tapauksessa klikkaa hae-painiketta.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Wulff Works Oy as a Building Construction Worker in Kaarina. Learn more about the role and apply now. View key responsibilities and requirements.",
+        "description": "Wulff Works Oy is seeking dynamic building construction workers for various construction sites across the Turku area. This role offers the opportunity to be part of a team, see the direct results of your work, and gain valuable experience in the construction industry. Daily tasks vary depending on the project and phase of work, making this position ideal for those who enjoy diverse and hands-on responsibilities. The role requires a strong work ethic, good physical condition, and the ability to work collaboratively within a team.",
+        "what_we_expect": [
+          "Strong and proactive work ethic.",
+          "Good physical condition.",
+          "Attention to detail and reliability.",
+          "Ability to work as part of a team.",
+          "Valid safety card."
+        ],
+        "mandatory_qualifications": [
+          "Voimassa olevaa työturvallisuuskorttia"
+        ],
+        "preferred_qualifications": [
+          "Reipasta ja oma-aloitteista työotetta",
+          "Hyvää fyysistä kuntoa",
+          "Täsmällisyyttä ja luotettavuutta",
+          "Kykyä työskennellä osana porukkaa"
+        ],
+        "job_responsibilities": [
+          "Ensuring safety and performing demolition tasks.",
+          "Assisting professionals in various construction activities.",
+          "Maintaining cleanliness and order on the construction site.",
+          "Transporting and moving construction materials."
+        ],
+        "what_we_offer": [
+          "Opportunity to develop your skills in various tasks.",
+          "Professional and pleasant work environment.",
+          "Competitive salary based on your skills.",
+          "Varied and diverse tasks."
+        ],
+        "search_keywords": "construction worker, building site, safety card, physical labor, team work",
+        "field_evidence": {
+          "title": {
+            "value": "Avoin hakemus: Rakennusapulainen",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Avoin hakemus: Rakennusapulainen",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Wulff Works Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Wulff Works Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Kaarina",
+              "Lieto",
+              "Naantali",
+              "Raisio",
+              "Turku"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Kaarina', 'Lieto', 'Naantali', 'Raisio', 'Turku']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "€12,59-15,55 gross per hour",
+            "source": "board_written_description",
+            "supporting_text": "Palkka määräytyy rakennusalan TES:n mukaan. Työntekijän osaamista vastaavasta palkkaryhmästä riippuen palkkahaitari tehtävässä on 12,59-15,55 €/h.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 2,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 2",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2026-12-30",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2026-12-30",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Voimassa olevaa työturvallisuuskorttia",
+              "Reipasta ja oma-aloitteista työotetta",
+              "Hyvää fyysistä kuntoa",
+              "Täsmällisyyttä ja luotettavuutta",
+              "Kykyä työskennellä osana porukkaa"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Reipasta ja oma-aloitteista työotetta",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Voimassa olevaa työturvallisuuskorttia"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Voimassa olevaa työturvallisuuskorttia",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Reipasta ja oma-aloitteista työotetta",
+              "Hyvää fyysistä kuntoa",
+              "Täsmällisyyttä ja luotettavuutta",
+              "Kykyä työskennellä osana porukkaa"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Reipasta ja oma-aloitteista työotetta",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Mahdollisuuden kehittää omaa osaamistasi erilaisissa työtehtävissä",
+              "Ammattitaitoisen ja mukavan työyhteisön",
+              "Kilpailukykyisen palkan osaamisesi mukaan",
+              "Monipuoliset ja vaihtelevat työtehtävät"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Tarjoamme sinulle:",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "http://wulffworks.likeit.fi/apply/60022958",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://wulffworks.likeit.fi/apply/60022958",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/25fcedd1-a04f-43b9-a4f9-ff2f91c19b8e/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/18.png"
       }
     ]
   },
@@ -621308,6 +621538,228 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/industry-manufacturing-and-production/23.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-24 16:08:19",
+    "jobs": [
+      {
+        "id": "01092d83",
+        "job_id": "summer-2027-trainee-positions-helsinki-01092d83",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Summer 2027 Trainee Positions",
+        "company": "Aktia",
+        "job_category": "information-technology",
+        "jobLocation": [
+          "Helsinki",
+          "Karjaa",
+          "Turku",
+          "Vaasa"
+        ],
+        "jobRegions": [
+          "Uusimaa",
+          "Southwest Finland",
+          "Ostrobothnia"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "https://www.jobly.fi/node/2807124/apply-external",
+        "jobLink": "https://www.jobly.fi/tyopaikka/aktiasummer-2027-kesatyot-2807124",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/information-technology/summer-2027-trainee-positions-helsinki-01092d83",
+        "date_posted": "2026-12-17",
+        "date_expires": "2027-02-15",
+        "application_deadline": "2027-02-15",
+        "scraped_at": "2026-12-24 16:08:19",
+        "open_positions": null,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary, Summer job",
+        "employment_relationship": "",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Submit CV and application by 10.1.2027, specifying the most interested position. Early applications are encouraged as interviews will start in January 2027.",
+        "language_requirements": [],
+        "meta_description": "Discover a new job opportunity as a Summer 2027 Trainee Positions at Aktia in Helsinki. Apply now and take the next step in your career. Read the full details and requirements.",
+        "description": "Aktia is seeking several summer workers for various roles across different locations in 2027. The positions offer diverse opportunities in different parts of the organization. The application deadline is January 10, 2027, and early applications are encouraged as interviews will begin in January 2027. The positions are temporary and full-time.",
+        "what_we_expect": [
+          "Candidates with strong communication skills.",
+          "Individuals who are proactive and solution-oriented.",
+          "Those who enjoy tackling complex challenges."
+        ],
+        "mandatory_qualifications": [
+          "Active engagement.",
+          "Good communication skills.",
+          "Experience in project management and/or IT development.",
+          "Experience with Jira (or similar task management system)."
+        ],
+        "preferred_qualifications": [
+          "Experience with data handling."
+        ],
+        "job_responsibilities": [
+          "Supporting PMO activities in project management and IT development.",
+          "Handling loan applications as a Presales specialist.",
+          "Developing SQL interfaces and Power BI reports for financial systems.",
+          "Conducting data quality reviews.",
+          "Defining interface requirements as part of the financial data team."
+        ],
+        "what_we_offer": [
+          "Opportunities to work on diverse projects.",
+          "Training and development.",
+          "Exposure to different departments within Aktia."
+        ],
+        "search_keywords": "summer job, trainee, project management, IT development, financial systems",
+        "field_evidence": {
+          "title": {
+            "value": "AktiaSummer 2027 - Kesätyöt",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: AktiaSummer 2027 - Kesätyöt",
+            "source_url": "https://www.jobly.fi/tyopaikka/aktiasummer-2027-kesatyot-2807124",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Aktia",
+            "source": "board_structured_data",
+            "supporting_text": "Aktia etsii nyt useita kesätyöntekijöitä kesälle 2027 eri tehtäviin! Tarjolla on monipuolisia mahdollisuuksia eri puolilla organisaatiotamme – tutustu tehtäviin alta ja löydä oma 2027 kesätyö.",
+            "source_url": "https://www.jobly.fi/tyopaikka/aktiasummer-2027-kesatyot-2807124",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki",
+              "Karjaa",
+              "Turku",
+              "Vaasa"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Tammikuussa käymme esihaastatteluja ja kutsumme jatkoon valitut kandidaatit helmikuun alussa järjestettäviin live-tilaisuuksiin Helsingissä. Vaasan jatkohaastatteluihin saat erillisen kutsun rekrytoiv",
+            "source_url": "https://www.jobly.fi/tyopaikka/aktiasummer-2027-kesatyot-2807124",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": null,
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_deadline": {
+            "value": "2027-02-15",
+            "source": "board_structured_data",
+            "supporting_text": "Aktia etsii nyt useita kesätyöntekijöitä kesälle 2027 eri tehtäviin! Tarjolla on monipuolisia mahdollisuuksia eri puolilla organisaatiotamme – tutustu tehtäviin alta ja löydä oma 2027 kesätyö.",
+            "source_url": "https://www.jobly.fi/tyopaikka/aktiasummer-2027-kesatyot-2807124",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://www.jobly.fi/tyopaikka/aktiasummer-2027-kesatyot-2807124",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary, Summer job",
+            "source": "board_structured_data",
+            "supporting_text": "1. PMO support / Summer Trainee - Pääkaupunkiseutu",
+            "source_url": "https://www.jobly.fi/tyopaikka/aktiasummer-2027-kesatyot-2807124",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "active engagement",
+              "good communication skills",
+              "experience in project management and/or IT development",
+              "experience with Jira (or similar task management system)"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://www.jobly.fi/tyopaikka/aktiasummer-2027-kesatyot-2807124",
+            "verification_status": "unverified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "active engagement",
+              "good communication skills",
+              "experience in project management and/or IT development",
+              "experience with Jira (or similar task management system)"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://www.jobly.fi/tyopaikka/aktiasummer-2027-kesatyot-2807124",
+            "verification_status": "unverified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://www.jobly.fi/node/2807124/apply-external",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://www.jobly.fi/node/2807124/apply-external",
+            "source_url": "https://www.jobly.fi/tyopaikka/aktiasummer-2027-kesatyot-2807124",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/information-technology/1.png"
       }
     ]
   },
