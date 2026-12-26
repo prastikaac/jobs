@@ -742267,5 +742267,1318 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/cleaning-and-facility-services/27.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-26 09:00:20",
+    "jobs": [
+      {
+        "id": "c80dbce9",
+        "job_id": "head-of-production-procurement-jyväskylä-c80dbce9",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Head of Production & Procurement",
+        "company": "Team TimeOut Oy Ab",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Jyväskylä"
+        ],
+        "jobRegions": [
+          "Central Finland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+        "jobapply_link": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/580ea298-539b-49f1-b1ef-6334dba0504e/en",
+        "job_employer_email": "jarno@teamtimeout.fi",
+        "job_employer_name": "Jarno Dahl",
+        "job_employer_phone_no": "0401829228",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/head-of-production-procurement-jyväskylä-c80dbce9",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-01-09",
+        "application_deadline": "2027-01-09T00:00:00+02:00",
+        "scraped_at": "2026-12-26 09:00:20",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Head of Production & Procurement at Team TimeOut Oy Ab in Jyväskylä. Apply now and take the next step in your career. Read the full details and requirements.",
+        "description": "Team TimeOut Oy Ab, a technology company based in Jyväskylä, is seeking a Head of Production & Procurement to lead its production and procurement operations. The company specializes in designing and manufacturing complex systems for international energy and process industry clients, with a strong order book and plans for significant revenue growth over the next two years. The role involves managing production and procurement to create scalable processes, working closely with a team of 15 people, and reporting directly to the Chief Operating Officer. The ideal candidate will have experience in leading production and procurement, preferably in project-based manufacturing or supply chain projects, along with strong negotiation skills and a proven ability to maintain reliable supplier relationships. A university degree in production management or a similar field is required, and fluency in English is essential, with knowledge of Swedish or German being an advantage. The position offers the opportunity to shape the company's future and grow within a dynamic, innovative environment.",
+        "what_we_expect": [
+          "Ability to see the big picture: the business is more important than fine-tuning details.",
+          "Relevant university degree, such as a Master's in Production Management or equivalent.",
+          "Fluency in English; knowledge of Swedish or German is an advantage."
+        ],
+        "mandatory_qualifications": [
+          "Kokemusta tuotannon ja/tai hankinnan johtamisesta, mieluiten projektiluonteisesta teollisuudesta tai toimitusprojekteista",
+          "Vahvaa hankintaosaamista: osaat neuvotella ja kilpailuttaa niin, että toimittajasuhteet pysyvät hyvinä",
+          "Soveltuvaa korkeakoulututkintoa, esimerkiksi DI (tuotantotalous) tai vastaava"
+        ],
+        "preferred_qualifications": [
+          "Sujuvaa englantia; ruotsin tai saksan osaaminen on eduksi",
+          "Yrittäjähenkisyyttä ja nälkää kasvaa vastuun mukana"
+        ],
+        "job_responsibilities": [
+          "You are responsible for production, quality, procurement, subcontracting, and logistics. Your team consists of approximately 15 people, and you report directly to the Chief Operating Officer.",
+          "In your first year, you will focus on making procurement professional, including contracts, tendering, and monitoring supplier reliability.",
+          "You will ensure production flow and scalability by optimizing lead times, modularization, and pre-assembly in collaboration with product development as volumes grow and production transitions to batch production.",
+          "Quality and metrics are central to your role, with a focus on delivery reliability, profitability, and recording internal deviations to base development on data rather than assumptions.",
+          "You will develop and implement processes that are not dependent on individual key personnel."
+        ],
+        "what_we_offer": [
+          "A leadership role with a clear growth path within the company.",
+          "Opportunity to contribute to an exceptional growth phase and its outcomes.",
+          "Support from the Chief Operating Officer and leadership team.",
+          "A central location in Jyväskylä with good public transport links.",
+          "Excellent occupational health care."
+        ],
+        "search_keywords": "production manager procurement manager industrial production leadership supply chain management",
+        "field_evidence": {
+          "title": {
+            "value": "Head of Production & Procurement – Jyväskylä",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Head of Production & Procurement – Jyväskylä",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Team TimeOut Oy Ab",
+            "source": "employer_portal",
+            "supporting_text": "Rekrytoinnin toteuttaa Team TimeOut Oy Ab. Lisätietoja antavat Team TimeOutin headhunterit:",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Jyväskylä"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Asiakkaamme on jyväskyläläinen teknologiayritys, joka suunnittelee ja valmistaa vaativia järjestelmiä kansainvälisille energia- ja prosessiteollisuuden asiakkaille. Tilauskanta on yrityksen historian ",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/580ea298-539b-49f1-b1ef-6334dba0504e/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-09T00:00:00+02:00",
+            "source": "employer_portal",
+            "supporting_text": "9.1.2027",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/580ea298-539b-49f1-b1ef-6334dba0504e/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/580ea298-539b-49f1-b1ef-6334dba0504e/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/580ea298-539b-49f1-b1ef-6334dba0504e/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Sujuvaa englantia; ruotsin tai saksan osaaminen on eduksi",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Kokemusta tuotannon ja/tai hankinnan johtamisesta, mieluiten projektiluonteisesta teollisuudesta tai toimitusprojekteista",
+              "Vahvaa hankintaosaamista: osaat neuvotella ja kilpailuttaa niin, että toimittajasuhteet pysyvät hyvinä",
+              "Soveltuvaa korkeakoulututkintoa, esimerkiksi DI (tuotantotalous) tai vastaava",
+              "Sujuvaa englantia; ruotsin tai saksan osaaminen on eduksi",
+              "Yrittäjähenkisyyttä ja nälkää kasvaa vastuun mukana"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Kokemusta tuotannon ja/tai hankinnan johtamisesta, mieluiten projektiluonteisesta teollisuudesta tai toimitusprojekteista",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Kokemusta tuotannon ja/tai hankinnan johtamisesta, mieluiten projektiluonteisesta teollisuudesta tai toimitusprojekteista",
+              "Vahvaa hankintaosaamista: osaat neuvotella ja kilpailuttaa niin, että toimittajasuhteet pysyvät hyvinä",
+              "Soveltuvaa korkeakoulututkintoa, esimerkiksi DI (tuotantotalous) tai vastaava"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Kokemusta tuotannon ja/tai hankinnan johtamisesta, mieluiten projektiluonteisesta teollisuudesta tai toimitusprojekteista",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Sujuvaa englantia; ruotsin tai saksan osaaminen on eduksi",
+              "Yrittäjähenkisyyttä ja nälkää kasvaa vastuun mukana"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Sujuvaa englantia; ruotsin tai saksan osaaminen on eduksi",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=64&jbid=15",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/industry-manufacturing-and-production/12.png"
+      },
+      {
+        "id": "7aa821c1",
+        "job_id": "commercial-sales-representative-espoo-7aa821c1",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Commercial Sales Representative",
+        "company": "Team TimeOut Oy Ab",
+        "job_category": "sales-and-marketing",
+        "jobLocation": [
+          "Espoo",
+          "Kempele",
+          "Lempäälä",
+          "Pyhäntä",
+          "Rovaniemi"
+        ],
+        "jobRegions": [
+          "Uusimaa",
+          "Pirkanmaa",
+          "Lapland",
+          "North Ostrobothnia"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=63&jbid=15",
+        "jobapply_link": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=63&jbid=15",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1781e58-1c4d-49d0-8dcd-f8508840e22f/en",
+        "job_employer_email": "",
+        "job_employer_name": "Jarno Dahl",
+        "job_employer_phone_no": "0401829228",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/sales-and-marketing/commercial-sales-representative-espoo-7aa821c1",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-01-09",
+        "application_deadline": "2027-01-09",
+        "scraped_at": "2026-12-26 09:00:20",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Team TimeOut Oy Ab as a Commercial Sales Representative and grow your career in Espoo. Check the job details and apply now. Explore what the role offers, key tasks, and how to apply.",
+        "description": "Lapelland is seeking a Commercial Sales Representative to manage business-to-business sales for their high-quality leisure homes, saunas, and accommodation solutions. The role involves selling to travel agencies, resorts, hotels, campsites, and entrepreneurs launching or expanding their accommodation businesses. You will also sell accommodation for construction sites, equipment rental companies, and large investment projects in Northern Finland. The ideal candidate will have experience in B2B sales, particularly in selling machinery, equipment, buildings, or accommodation solutions. You will meet clients across Finland, bring them to the factory in Pyhäntä, and close deals. The position offers the opportunity to build and grow a business-to-business sales portfolio with support from the sales team and management. The role is full-time and permanent, based in Espoo, Kempele, Lempäälä, Pyhäntä, or Rovaniemi.",
+        "what_we_expect": [
+          "You are an active salesperson who calls, meets, and closes deals."
+        ],
+        "mandatory_qualifications": [
+          "Myyntipäällikön koulutus",
+          "Yritysasiakkaat - myyntipäällikön koulutus",
+          "Majoitusratkaisujen myynti"
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "You meet clients across Finland and bring them to the factory in Pyhäntä to finalize deals.",
+          "You develop and grow a business-to-business sales portfolio with support from the sales team and management.",
+          "You represent Lapelland at industry events such as the Travel Fair."
+        ],
+        "what_we_offer": [
+          "You work in a dynamic and supportive sales team with management involvement.",
+          "You have the opportunity to build and grow your business-to-business sales portfolio.",
+          "You represent Lapelland at industry events such as the Travel Fair.",
+          "Assistance with finding accommodation is provided."
+        ],
+        "search_keywords": "commercial sales representative, B2B sales, accommodation solutions, travel agencies, resorts",
+        "field_evidence": {
+          "title": {
+            "value": "Myyntipäällikkö, yritysasiakkaat - Lapelland",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Myyntipäällikkö, yritysasiakkaat - Lapelland",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=63&jbid=15",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Team TimeOut Oy Ab",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Team TimeOut Oy Ab",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1781e58-1c4d-49d0-8dcd-f8508840e22f/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Espoo",
+              "Kempele",
+              "Lempäälä",
+              "Pyhäntä",
+              "Rovaniemi"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Asiakkaamme ovat ympäri Suomen, joten asuinpaikka on joustava. Toivomme kuitenkin, että työskentelet jollakin toimipisteistämme, esimerkiksi pääkaupunkiseudulla (Espoo), Oulun seudulla (Kempele), Rova",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=63&jbid=15",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1781e58-1c4d-49d0-8dcd-f8508840e22f/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-09",
+            "source": "employer_portal",
+            "supporting_text": "9.1.2027",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=63&jbid=15",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1781e58-1c4d-49d0-8dcd-f8508840e22f/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1781e58-1c4d-49d0-8dcd-f8508840e22f/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1781e58-1c4d-49d0-8dcd-f8508840e22f/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1781e58-1c4d-49d0-8dcd-f8508840e22f/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Myyntipäällikön koulutus",
+              "Yritysasiakkaat - myyntipäällikön koulutus",
+              "Majoitusratkaisujen myynti"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Lapelland valmistaa Pyhännän tehtaallaan laadukkaita vapaa-ajan mökkejä, saunoja ja majoitusratkaisuja. Kuluttajamyyntimme kasvaa, ja yritysasiakkaat ostavat meiltä jo nyt useita yksiköitä kerrallaan.",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=63&jbid=15",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Myyntipäällikön koulutus",
+              "Yritysasiakkaat - myyntipäällikön koulutus",
+              "Majoitusratkaisujen myynti"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Lapelland valmistaa Pyhännän tehtaallaan laadukkaita vapaa-ajan mökkejä, saunoja ja majoitusratkaisuja. Kuluttajamyyntimme kasvaa, ja yritysasiakkaat ostavat meiltä jo nyt useita yksiköitä kerrallaan.",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=63&jbid=15",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=63&jbid=15",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=63&jbid=15",
+            "source_url": "https://teamtimeout.rekrytointi.com/paikat/index.php?o=A_A&jid=63&jbid=15",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/sales-and-marketing/13.png"
+      },
+      {
+        "id": "6aa5a8b2",
+        "job_id": "safety-specialist-lempäälä-6aa5a8b2",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Safety Specialist",
+        "company": "Ionion Energy Oy",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Lempäälä"
+        ],
+        "jobRegions": [
+          "Pirkanmaa"
+        ],
+        "workplace_address": "Ideaparkinkatu 4, 37570, Lempäälä, Pirkanmaa",
+        "employer_portal_link": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+        "jobapply_link": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/d5c8d033-2d31-4d9d-b93e-33aed78f55c0/en",
+        "job_employer_email": "kalle.haapaniemi@ionion.fi",
+        "job_employer_name": "Kalle Haapaniemi",
+        "job_employer_phone_no": "+358408323080",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/safety-specialist-lempäälä-6aa5a8b2",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-01-20",
+        "application_deadline": "2027-01-20",
+        "scraped_at": "2026-12-26 09:00:20",
+        "open_positions": 1,
+        "salary_range": "Kilpailukykyinen palkkaus",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "Toistaiseksi voimassa",
+        "working_hours": "Daytime work, Weekdays",
+        "application_instructions": "Vapaamuotoiset hakemukset sähköpostilla osoitteeseen kalle.haapaniemi@ionion.fi",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Ionion Energy Oy as a Safety Specialist and grow your career in Lempäälä. Check the job details and apply now. Explore what the role offers, key tasks, and how to apply.",
+        "description": "Ionion Energy Oy is seeking a Safety Specialist to join its strong team of professionals. As a leading electrical engineering consultancy, Ionion Energy provides comprehensive services across sectors such as Electrical Substations, Industrial Power Distribution, and Distribution Networks. Despite its youth, the company has an exceptional expertise in the field, with founders possessing long-term experience in the industry. The company employs the strongest experts in the field, offering the best possible support for our employees and high recognition in customer and collaboration networks. We are looking for a Safety Specialist / Safety Designer for our diverse projects. The role involves ensuring safety standards are met, conducting risk assessments, and supporting the development of safe working practices. The ideal candidate will have a degree in Electrical Engineering, a driver's license, and a willingness to learn and grow in the field. We value experience in the field, high work ethics, good analytical skills, and systematic approach. We offer a competitive salary, good employment benefits, and a highly respected work environment that values all employees and provides strong support.",
+        "what_we_expect": [
+          "A strong commitment to safety standards.",
+          "Ability to conduct thorough risk assessments.",
+          "Collaborative approach to maintaining a safe work environment.",
+          "Willingness to learn and grow in the field."
+        ],
+        "mandatory_qualifications": [
+          "Sähköpuolen ammattikorkeakoulu tutkinto",
+          "henkilöauton ajokortti"
+        ],
+        "preferred_qualifications": [
+          "aiempaa työkokemusta",
+          "korkeaa työmoraalia",
+          "hyvä päättelykykyä",
+          "järjestelmällisyyttä"
+        ],
+        "job_responsibilities": [
+          "Ensuring safety standards are met in all operations.",
+          "Conducting risk assessments for projects.",
+          "Supporting the development of safe working practices.",
+          "Collaborating with teams to maintain a safe working environment.",
+          "Providing expert advice on safety-related matters."
+        ],
+        "what_we_offer": [
+          "Competitive salary.",
+          "Good employment benefits.",
+          "Highly respected work environment.",
+          "Strong support for employees."
+        ],
+        "search_keywords": "safety specialist electrical engineering safety design risk assessment",
+        "field_evidence": {
+          "title": {
+            "value": "Suojausasiantuntija",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Suojausasiantuntija",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Ionion Energy Oy",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Ionion Energy Oy",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Lempäälä"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Paikkakunta: Lempäälä",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Ideaparkinkatu 4, 37570, Lempäälä, Pirkanmaa",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Ideaparkinkatu 4, 37570, Lempäälä, Pirkanmaa",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "Kilpailukykyinen palkkaus",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured salary_range: Kilpailukykyinen palkkaus",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/d5c8d033-2d31-4d9d-b93e-33aed78f55c0/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/d5c8d033-2d31-4d9d-b93e-33aed78f55c0/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-20",
+            "source": "employer_portal",
+            "supporting_text": "Hakuaika päättyy 20.1.2027",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "employer_portal",
+            "supporting_text": "Työaika: Kokoaikatyö",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "employer_portal",
+            "supporting_text": "Palvelussuhde: Työsuhde",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/d5c8d033-2d31-4d9d-b93e-33aed78f55c0/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "Toistaiseksi voimassa",
+            "source": "employer_portal",
+            "supporting_text": "Työsuhteen kesto: Toistaiseksi voimassa",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "Daytime work, Weekdays",
+            "source": "employer_portal",
+            "supporting_text": "Työaika: Kokoaikatyö",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Työkieli: suomi",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Sähköpuolen ammattikorkeakoulu tutkinto",
+              "henkilöauton ajokortti",
+              "aiempaa työkokemusta",
+              "korkeaa työmoraalia",
+              "hyvä päättelykykyä",
+              "järjestelmällisyyttä"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Ionion Energy Oy vahvaan ammattitaitoiseen joukkoonsa Suojausasiantuntijaa. Ionion Energy Oy on sähköpuolen insinööritoimisto, joka on erittäin arvostettu ja toivottu kumppani. Yhtiö on sähköalan vahv",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Sähköpuolen ammattikorkeakoulu tutkinto",
+              "henkilöauton ajokortti"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Ionion Energy Oy vahvaan ammattitaitoiseen joukkoonsa Suojausasiantuntijaa. Ionion Energy Oy on sähköpuolen insinööritoimisto, joka on erittäin arvostettu ja toivottu kumppani. Yhtiö on sähköalan vahv",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "aiempaa työkokemusta",
+              "korkeaa työmoraalia",
+              "hyvä päättelykykyä",
+              "järjestelmällisyyttä"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Ionion Energy Oy vahvaan ammattitaitoiseen joukkoonsa Suojausasiantuntijaa. Ionion Energy Oy on sähköpuolen insinööritoimisto, joka on erittäin arvostettu ja toivottu kumppani. Yhtiö on sähköalan vahv",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "hyvät työsuhde-edut",
+              "alan arvostetuimman työyhteisön",
+              "vahvan tuen"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Ionion Energy Oy vahvaan ammattitaitoiseen joukkoonsa Suojausasiantuntijaa. Ionion Energy Oy on sähköpuolen insinööritoimisto, joka on erittäin arvostettu ja toivottu kumppani. Yhtiö on sähköalan vahv",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "source_url": "https://palkataan.fi/tyopaikka/1088133-suojausasiantuntija",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/engineering-and-design/2.png"
+      },
+      {
+        "id": "a6c90f64",
+        "job_id": "construction-engineer-lempäälä-a6c90f64",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Construction Engineer",
+        "company": "Ionion Energy Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Lempäälä"
+        ],
+        "jobRegions": [
+          "Pirkanmaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "mailto:kalle.haapaniemi@ionion.fi?subject=Application%20for%20the%20Job%20-%20Construction%20Engineer&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Construction%20Engineer.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+        "job_employer_email": "kalle.haapaniemi@ionion.fi",
+        "job_employer_name": "Kalle Haapaniemi",
+        "job_employer_phone_no": "+358408323080",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-engineer-lempäälä-a6c90f64",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-01-20",
+        "application_deadline": "2027-01-20",
+        "scraped_at": "2026-12-26 09:00:20",
+        "open_positions": 1,
+        "salary_range": "Kilpailukykyinen palkkaus",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "Daytime work, Weekdays",
+        "application_instructions": "Hakemukset lähetetään sähköpostilla osoitteeseen kalle.haapaniemi@ionion.fi",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Ionion Energy Oy as a Construction Engineer and grow your career in Lempäälä. Check the job details and apply now. Explore what the role offers, key tasks, and how to apply.",
+        "description": "Ionion Energy Oy is seeking a motivated and development-oriented professional with expertise in the construction sector. As a reputable and sought-after partner in the energy industry, we provide comprehensive engineering services across sectors such as Electrical Substations, Industrial Power Distribution, and Distribution Networks. We offer a competitive salary, excellent working conditions, and a highly respected work environment that values all employees. The role involves a variety of tasks related to construction design and project execution, with opportunities for growth and learning. The ideal candidate will have a degree in construction engineering, relevant experience in construction design tasks, and a valid driver’s license for a private car. We are looking for someone with high professional ethics, strong analytical skills, and a systematic approach to work.",
+        "what_we_expect": [
+          "A motivated and development-oriented individual with a passion for construction engineering.",
+          "Ability to learn and grow within the company’s framework.",
+          "Commitment to maintaining high standards of professionalism and work ethic.",
+          "Collaborative attitude and willingness to contribute to team success."
+        ],
+        "mandatory_qualifications": [
+          "Rakennuspuolen ammattikorkeakoulu tutkintoa",
+          "aiempaa kokemusta rakennuspuolen suunnittelutehtävistä",
+          "henkilöauton ajokorttia"
+        ],
+        "preferred_qualifications": [
+          "Korkeaa työmoraalia",
+          "hyvä päättelykykyä",
+          "järjestelmällisyyttä"
+        ],
+        "job_responsibilities": [
+          "Designing and executing construction projects within the energy sector.",
+          "Collaborating with clients and stakeholders to deliver tailored engineering solutions.",
+          "Providing technical expertise in construction design and project planning.",
+          "Maintaining communication with the project team and ensuring project timelines are met.",
+          "Engaging in client consultations and offering specialized engineering services."
+        ],
+        "what_we_offer": [
+          "Competitive salary.",
+          "Excellent working conditions and benefits.",
+          "Opportunity to work in a highly respected and supportive work environment.",
+          "Valued contributions to client and stakeholder relationships.",
+          "Strong support and development opportunities for employees."
+        ],
+        "search_keywords": "construction engineer, energy sector, engineering services, project design, electrical systems",
+        "field_evidence": {
+          "title": {
+            "value": "Suunnittelija -Rakennus",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Suunnittelija -Rakennus",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Ionion Energy Oy",
+            "source": "board_structured_data",
+            "supporting_text": "**Ionion Energy Oy etsii uutta motivoitunutta sekä kehittymisnälkäistä rakennuspuolen ammattilaista.**",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Lempäälä"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Lempäälä']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "Kilpailukykyinen palkkaus",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured salary_range: Kilpailukykyinen palkkaus",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-20",
+            "source": "board_structured_data",
+            "supporting_text": "Vapaamuotoiset hakemukset 20.1.2027 mennessä",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Daytime work, Weekdays",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "unverified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Rakennuspuolen ammattikorkeakoulu tutkintoa",
+              "aiempaa kokemusta rakennuspuolen suunnittelutehtävistä",
+              "henkilöauton ajokorttia",
+              "Korkeaa työmoraalia",
+              "hyvä päättelykykyä",
+              "järjestelmällisyyttä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Rakennuspuolen ammattikorkeakoulu tutkintoa, aiempaa kokemusta rakennuspuolen suunnittelutehtävistä, sekä henkilöauton ajokorttia, halua oppia uutta ja kehittyä uralla.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Rakennuspuolen ammattikorkeakoulu tutkintoa",
+              "aiempaa kokemusta rakennuspuolen suunnittelutehtävistä",
+              "henkilöauton ajokorttia"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Rakennuspuolen ammattikorkeakoulu tutkintoa, aiempaa kokemusta rakennuspuolen suunnittelutehtävistä, sekä henkilöauton ajokorttia, halua oppia uutta ja kehittyä uralla.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Korkeaa työmoraalia",
+              "hyvä päättelykykyä",
+              "järjestelmällisyyttä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Korkeaa työmoraalia, hyvä päättelykykyä sekä järjestelmällisyyttä.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "hyvät työsuhde-edut",
+              "alan arvostetuimman työyhteisön",
+              "vahvan tuen"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Tarjoamme",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "mailto:kalle.haapaniemi@ionion.fi?subject=Application for the Job - Suunnittelija -Rakennus",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: mailto:kalle.haapaniemi@ionion.fi?subject=Application for the Job - Suunnittelija -Rakennus",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/31021bc7-82ac-465a-ba9b-d898d3b7fc0c/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/18.png"
+      },
+      {
+        "id": "9696427e",
+        "job_id": "electrical-engineer-lempäälä-9696427e",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Electrical Engineer",
+        "company": "Ionion Energy Oy",
+        "job_category": "engineering-and-design",
+        "jobLocation": [
+          "Lempäälä"
+        ],
+        "jobRegions": [
+          "Pirkanmaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "mailto:kalle.haapaniemi@ionion.fi?subject=Application%20for%20the%20Job%20-%20Electrical%20Engineer&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Electrical%20Engineer.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+        "job_employer_email": "kalle.haapaniemi@ionion.fi",
+        "job_employer_name": "Kalle Haapaniemi",
+        "job_employer_phone_no": "+358408323080",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/engineering-and-design/electrical-engineer-lempäälä-9696427e",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-01-20",
+        "application_deadline": "2027-01-20",
+        "scraped_at": "2026-12-26 09:00:20",
+        "open_positions": 1,
+        "salary_range": "Kilpailukykyinen palkkaus",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "Daytime work, Weekdays",
+        "application_instructions": "Hakemukset lähetetään sähköpostilla osoitteeseen kalle.haapaniemi@ionion.fi",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Electrical Engineer at Ionion Energy Oy in Lempäälä. Check the requirements and apply today. Explore the full role overview and application link.",
+        "description": "Ionion Energy Oy is seeking a motivated and development-oriented individual to join their team. As a leading electrical engineering firm, Ionion Energy Oy provides comprehensive services across sectors such as Electrical Substations, Industrial Power Distribution, and Distribution Networks. The company values its employees highly and offers a supportive work environment. The role involves working on diverse projects and contributing to the development of electrical systems. The ideal candidate will have a strong work ethic, analytical skills, and a systematic approach to problem-solving. The position is full-time and permanent, with daytime work on weekdays.",
+        "what_we_expect": [
+          "A motivated and development-oriented individual.",
+          "Ability to learn and grow within the role.",
+          "Strong work ethic.",
+          "Analytical skills and systematic problem-solving approach."
+        ],
+        "mandatory_qualifications": [
+          "Sähköpuolen ammattikorkeakoulu tutkintoa tai valmistumassa vuoden sisällä",
+          "henkilöauton ajokorttia"
+        ],
+        "preferred_qualifications": [
+          "sähköpuolelta aiempaa työkokemusta",
+          "korkeaa työmoraalia",
+          "hyvä päättelykykyä sekä järjestelmällisyyttä"
+        ],
+        "job_responsibilities": [
+          "Designing electrical systems for various sectors including Electrical Substations, Industrial Power Distribution, and Distribution Networks.",
+          "Collaborating with customers and stakeholders to deliver tailored solutions.",
+          "Contributing to the development of electrical systems through customer consultation and expert services."
+        ],
+        "what_we_offer": [
+          "Competitive salary.",
+          "Good employment benefits.",
+          "Highly valued and supportive work environment.",
+          "Strong support for all employees."
+        ],
+        "search_keywords": "electrical engineer, electrical design, power distribution, commissioning, customer consultation",
+        "field_evidence": {
+          "title": {
+            "value": "Sähkösuunnittelija",
+            "source": "board_structured_data",
+            "supporting_text": "Haemme joukkoomme **Sähkösuunnittelijaa / Projekti-insinööriä** kiinnostavien kohteidemme monipuolisiin tehtäviin.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Ionion Energy Oy",
+            "source": "board_structured_data",
+            "supporting_text": "**Ionion Energy Oy etsii uutta motivoitunutta sekä kehittymisnälkäistä tekijää.**",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Lempäälä"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Lempäälä']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "Kilpailukykyinen palkkaus",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured salary_range: Kilpailukykyinen palkkaus",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-20",
+            "source": "board_structured_data",
+            "supporting_text": "Vapaamuotoiset hakemukset 20.1.2027 mennessä osoitteeseen kalle.haapaniemi@ionion.fi",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Daytime work, Weekdays",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "unverified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Sähköpuolen ammattikorkeakoulu tutkintoa tai valmistumassa vuoden sisällä",
+              "henkilöauton ajokorttia",
+              "sähköpuolelta aiempaa työkokemusta",
+              "korkeaa työmoraalia",
+              "hyvä päättelykykyä sekä järjestelmällisyyttä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Sähköpuolelta aiempaa työkokemusta, korkeaa työmoraalia, hyvä päättelykykyä sekä järjestelmällisyyttä.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Sähköpuolen ammattikorkeakoulu tutkintoa tai valmistumassa vuoden sisällä",
+              "henkilöauton ajokorttia"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Sähköpuolen ammattikorkeakoulu tutkintoa tai valmistumassa vuoden sisällä, sekä henkilöauton ajokorttia, halua oppia uutta ja kehittyä uralla.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "sähköpuolelta aiempaa työkokemusta",
+              "korkeaa työmoraalia",
+              "hyvä päättelykykyä sekä järjestelmällisyyttä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Sähköpuolelta aiempaa työkokemusta, korkeaa työmoraalia, hyvä päättelykykyä sekä järjestelmällisyyttä.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "hyvät työsuhde-edut",
+              "alan arvostetuimman työyhteisön",
+              "vahvan tuen"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Tarjoamme",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "mailto:kalle.haapaniemi@ionion.fi?subject=Application for the Job - Sähkösuunnittelija",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: mailto:kalle.haapaniemi@ionion.fi?subject=Application for the Job - Sähkösuunnittelija",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/6dfa9885-7d9b-4fb0-a1a1-dc4e16527502/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/engineering-and-design/21.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-26 09:00:21",
+    "jobs": [
+      {
+        "id": "52da67b7",
+        "job_id": "house-builder-viitasaari-52da67b7",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "House Builder",
+        "company": "Shmeli Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Viitasaari"
+        ],
+        "jobRegions": [
+          "Central Finland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+        "job_employer_email": "",
+        "job_employer_name": "Ilya Shmelkov",
+        "job_employer_phone_no": "0451796996",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/house-builder-viitasaari-52da67b7",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-02-01",
+        "application_deadline": "2027-02-01",
+        "scraped_at": "2026-12-26 09:00:21",
+        "open_positions": 1,
+        "salary_range": "2,501–3,000 €/month",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "Daytime work, Night work, Evening work, Flexible work, Weekends, Weekdays",
+        "application_instructions": "",
+        "language_requirements": [
+          "Russian"
+        ],
+        "meta_description": "Join Shmeli Oy as a House Builder and grow your career in Viitasaari. Check the job details and apply now. Explore what the role offers, key tasks, and how to apply.",
+        "description": "Shmeli Oy is seeking a full-time, permanent House Builder to work on residential construction projects in Viitasaari. The role involves planning and constructing houses from start to finish, with a focus on quality and precision. The position requires working during daytime hours, night shifts, evening shifts, and on weekends as needed. Candidates must be fluent in Russian and have experience in house construction. This is a single vacancy with an application deadline of February 1, 2027.",
+        "what_we_expect": [
+          "A strong understanding of construction techniques and materials.",
+          "Ability to work flexible hours including nights, evenings, and weekends."
+        ],
+        "mandatory_qualifications": [
+          "Fluency in Russian.",
+          "Experience in house construction."
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Plan and execute the construction of residential houses.",
+          "Coordinate with other construction professionals to ensure project completion.",
+          "Perform all necessary tasks related to house building, including foundation work, framing, and finishing.",
+          "Adhere to safety regulations and quality standards throughout the construction process.",
+          "Complete projects within agreed timelines and budgets."
+        ],
+        "what_we_offer": [
+          "Competitive salary of 2,501–3,000 € per month.",
+          "Permanent full-time employment.",
+          "Opportunity to work on residential construction projects."
+        ],
+        "search_keywords": "house builder construction residential building carpenter",
+        "field_evidence": {
+          "title": {
+            "value": "Talon pystytys",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Talon pystytys",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Shmeli Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Shmeli Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Viitasaari"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Viitasaari']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "2,501–3,000 €/month",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured salary_range: 2,501–3,000 €/month",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-02-01",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-02-01",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Daytime work, Night work, Evening work, Flexible work, Weekends, Weekdays",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "unverified"
+          },
+          "language_requirements": {
+            "value": [
+              "Russian"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Russian']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "plan construction of houses"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured skills_and_qualifications: ['plan construction of houses']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "plan construction of houses"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "unverified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/dfcc3367-2b20-4620-817f-1b6938c9e1dd/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/5.png"
+      }
+    ]
   }
 ]
