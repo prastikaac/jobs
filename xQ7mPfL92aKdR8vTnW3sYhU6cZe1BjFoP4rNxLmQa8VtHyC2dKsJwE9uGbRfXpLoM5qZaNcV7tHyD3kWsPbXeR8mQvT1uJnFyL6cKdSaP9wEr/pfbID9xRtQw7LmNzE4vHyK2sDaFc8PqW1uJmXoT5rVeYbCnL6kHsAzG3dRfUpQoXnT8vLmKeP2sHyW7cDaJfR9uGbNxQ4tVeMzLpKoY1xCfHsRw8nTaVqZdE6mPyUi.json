@@ -543626,6 +543626,223 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/engineering-and-design/15.png"
+      },
+      {
+        "id": "443b31f0",
+        "job_id": "concrete-finisher-porvoo-443b31f0",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Concrete Finisher",
+        "company": "Amiko Helsinki Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Porvoo"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://amiko.likeit.fi/apply/120463577",
+        "jobapply_link": "http://amiko.likeit.fi/apply/120463577",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+        "job_employer_email": "suvi.nousiainen@amiko.fi",
+        "job_employer_name": "Suvi Nousiainen",
+        "job_employer_phone_no": "+358503626339",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/concrete-finisher-porvoo-443b31f0",
+        "date_posted": "2026-12-23",
+        "date_expires": "2027-01-06",
+        "application_deadline": "2027-01-06",
+        "scraped_at": "2026-12-23 22:31:14",
+        "open_positions": 5,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "6 - 12 months",
+        "working_hours": "",
+        "application_instructions": "Hae nyt oheisen linkin kautta tai soita Suville!",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Concrete Finisher at Amiko Helsinki Oy in Porvoo. Apply now and take the next step in your career. Read the full details and requirements.",
+        "description": "Amiko Helsinki Oy is seeking experienced and motivated concrete finishers for a long-term employment relationship in Porvoo. The role involves a variety of tasks in concrete construction, including formwork, reinforcement work, and finishing. The position offers long-term work opportunities for qualified candidates. The work environment includes comprehensive occupational health services and support from a reliable employer throughout the employment period. The role requires physical stamina and a proactive work attitude.",
+        "what_we_expect": [
+          "Previous experience in formwork, reinforcement work, and/or reinforcement.",
+          "Ability to read and interpret drawings.",
+          "Good physical condition and a reliable attitude.",
+          "Valid safety certificate."
+        ],
+        "mandatory_qualifications": [
+          "Aikaisempaa kokemusta paikallaanvaluista, suurmuottitöistä ja/tai raudoituksesta",
+          "Piirrustusten lukutaitoa",
+          "Hyvää fyysistä kuntoa ja reipasta asennetta",
+          "Voimassa olevaa työturvallisuuskorttia"
+        ],
+        "preferred_qualifications": [
+          "Ability to work independently and take initiative."
+        ],
+        "job_responsibilities": [
+          "Performing various tasks in concrete construction, including formwork, reinforcement work, and finishing.",
+          "Working on different stages of concrete construction projects."
+        ],
+        "what_we_offer": [
+          "Long-term work opportunities and potential for continuity.",
+          "Varied tasks in concrete construction.",
+          "Competitive salary based on professional skills.",
+          "Support from a reliable employer throughout the employment period.",
+          "Comprehensive occupational health services."
+        ],
+        "search_keywords": "concrete finisher, construction worker, formwork, reinforcement, safety certificate",
+        "field_evidence": {
+          "title": {
+            "value": "Rakennusala PK-Seutu",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Rakennusala PK-Seutu",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Amiko Helsinki Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Amiko Helsinki Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Porvoo"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Betonityöntekijä Porvoo",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 5,
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme ammattitaitoisia ja motivoituneita betonityöntekijöitä pitkäaikaiseen työsuhteeseen! Työtehtäviisi kuuluu monipuolisesti betonirakentamisen eri työvaiheita, kuten paikallaanvaluja, suurmuotti-",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-06",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-06",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "6 - 12 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 6 - 12 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Aikaisempaa kokemusta paikallaanvaluista, suurmuottitöistä ja/tai raudoituksesta",
+              "Piirrustusten lukutaitoa",
+              "Hyvää fyysistä kuntoa ja reipasta asennetta",
+              "Voimassa olevaa työturvallisuuskorttia"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Aikaisempaa kokemusta paikallaanvaluista, suurmuottitöistä ja/tai raudoituksesta",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Aikaisempaa kokemusta paikallaanvaluista, suurmuottitöistä ja/tai raudoituksesta",
+              "Piirrustusten lukutaitoa",
+              "Hyvää fyysistä kuntoa ja reipasta asennetta",
+              "Voimassa olevaa työturvallisuuskorttia"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Aikaisempaa kokemusta paikallaanvaluista, suurmuottitöistä ja/tai raudoituksesta",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "Pitkäaikaisen työn ja mahdollisuuden jatkuvuuteen",
+              "Monipuolisia työtehtäviä betonirakentamisen parissa",
+              "Kattavat työterveyspalvelut",
+              "Luotettavan työnantajan tuen koko työsuhteen ajan"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Mitä tarjoamme sinulle?",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "http://amiko.likeit.fi/apply/120463577",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://amiko.likeit.fi/apply/120463577",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b831577d-76e8-4927-bbbb-3901b89bd71e/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/3.png"
       }
     ]
   },
