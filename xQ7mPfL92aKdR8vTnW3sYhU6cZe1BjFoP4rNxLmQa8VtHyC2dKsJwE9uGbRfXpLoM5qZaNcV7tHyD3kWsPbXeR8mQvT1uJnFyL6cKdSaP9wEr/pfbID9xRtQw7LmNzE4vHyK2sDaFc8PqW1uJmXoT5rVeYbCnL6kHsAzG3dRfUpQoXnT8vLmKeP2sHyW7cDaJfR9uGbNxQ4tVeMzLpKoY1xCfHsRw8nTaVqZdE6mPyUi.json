@@ -697998,6 +697998,209 @@
   },
 
   {
+    "scrape_timestamp": "2026-12-25 11:58:41",
+    "jobs": [
+      {
+        "id": "53a30096",
+        "job_id": "user-operator-hyvinkää-hyvinkää-53a30096",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "User Operator Hyvinkää",
+        "company": "Syklo",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Hyvinkää"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "Kerkkolankatu 40, 05800, Hyvinkää",
+        "employer_portal_link": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+        "jobapply_link": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+        "jobLink": "https://duunitori.fi/tyopaikat/tyo/dentsu-finland-kayttohenkiloita-19-kpl-hyvinkaalle-sdsuu-20839687",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "040 505 3085",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/user-operator-hyvinkää-hyvinkää-53a30096",
+        "date_posted": "2026-09-09",
+        "date_expires": "2027-01-31",
+        "application_deadline": "2027-01-31T23:59:59+02:00",
+        "scraped_at": "2026-12-25 11:58:41",
+        "open_positions": 19,
+        "salary_range": "According to Finnish collective agreement (TES)",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "",
+        "language_requirements": [],
+        "meta_description": "Syklo is looking for a User Operator Hyvinkää in Hyvinkää. Don't miss this opportunity — apply today. Check the full job description, key tasks, and application details.",
+        "description": "Syklo, Finland's largest plastic recycling facility, is expanding its operations in Hyvinkää and seeking 19 user operators to join a modern, dynamic team. As a user operator, you will be an integral part of the production process, contributing to the development of circular economy solutions that return materials back into the cycle. Our end product is high-quality recycled plastic granulate, Sykloplast, used as raw material for new plastic products. You will work in a clean, modern environment with state-of-the-art technology, supporting the growth of a sustainable industry. The role involves ensuring the daily operation of the production process, performing routine maintenance, and collaborating on workplace safety with colleagues. You will be part of a team that values your input and supports your professional growth, with experienced supervisors available to guide and motivate you throughout your career. The work environment is designed to be comfortable and supportive, with a focus on teamwork and innovation.",
+        "what_we_expect": [
+          "You are proactive and actively participate in daily operations.",
+          "You are a pleasant team member who is enthusiastic about ambitious goals.",
+          "You are committed to making a positive impact through innovative circular economy solutions."
+        ],
+        "mandatory_qualifications": [
+          "Experience in process industry or relevant vocational training.",
+          "Fluent Finnish language skills."
+        ],
+        "preferred_qualifications": [
+          "Willingness to communicate in English if needed.",
+          "Knowledge of workplace safety practices."
+        ],
+        "job_responsibilities": [
+          "Ensuring the daily operation of the production process.",
+          "Performing routine maintenance tasks.",
+          "Collaborating on workplace safety with colleagues."
+        ],
+        "what_we_offer": [
+          "Opportunity to build a better future in a rapidly growing circular economy sector.",
+          "Join a high-performing team of experts.",
+          "Be part of Hyvinkää's expanding circular economy hub and play a key role in production operations growth."
+        ],
+        "search_keywords": "user operator, circular economy, production, recycling, Finland, Hyvinkää, Syklo",
+        "field_evidence": {
+          "title": {
+            "value": "Käyttöhenkilöitä (19 kpl) Hyvinkäälle",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Käyttöhenkilöitä (19 kpl) Hyvinkäälle",
+            "source_url": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Syklo",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Syklo",
+            "source_url": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "jobLocation": {
+            "value": [
+              "Hyvinkää"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Sijainti: Hyvinkään kiertotalous­keskittymä",
+            "source_url": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Kerkkolankatu 40, 05800, Hyvinkää",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Kerkkolankatu 40, 05800, Hyvinkää",
+            "source_url": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 19,
+            "source": "employer_portal",
+            "supporting_text": "Suomen suurin muovinkierrätyslaitos on startannut Hyvinkään kiertotalousliittymässä ja tuotannon kasvaessa siirrymme kahteen vuoroon. Haemme nyt 19 käyttöhenkilöä työskentelemään upouusissa tiloissa m",
+            "source_url": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-31T23:59:59+02:00",
+            "source": "employer_portal",
+            "supporting_text": "JSON-LD validThrough: 2027-01-31T23:59:59+02:00",
+            "source_url": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "employer_portal",
+            "supporting_text": "employmentType: FULL_TIME",
+            "source_url": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "employer_portal",
+            "supporting_text": "Tuotanto siirtyy vaiheittain keskeytymättömään kolmivuoroon. Kyseessä on vakituinen kokopäivätyö, ja tehtävässä noudatetaan Muovituoteteollisuuden ja kemian tuoteteollisuuden työehtosopimusta.",
+            "source_url": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "verification_status": "unverified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "skills_and_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "mandatory_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "Pääset rakentamaan parempaa huomista nopeasti kasvavalla kiertotalousala"
+            ],
+            "source": "employer_portal",
+            "supporting_text": ". Tarjoamme vuosittaisen tulospalkkiomallin sekä työmatka-, lounas-, liikunta-, kulttuuri- ja hyvinvointiedun. Lisäksi saat vapaa-ajan tapaturmavakuutuksen sekä laajan työterveyshuollon.",
+            "source_url": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "source_url": "https://careers.syklo.fi/jobs/8350972-kayttohenkiloita-19-kpl-hyvinkaalle/abea21e2-5a50-4b28-b4ed-392b8fe02d06",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/industry-manufacturing-and-production/3.png"
+      }
+    ]
+  },
+
+  {
     "scrape_timestamp": "2026-12-25 11:58:59",
     "jobs": [
       {
