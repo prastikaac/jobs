@@ -604668,6 +604668,215 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/installation-and-maintenance/19.png"
+      },
+      {
+        "id": "b1defdf2",
+        "job_id": "daghemsföreståndare-lumparland-b1defdf2",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Daghemsföreståndare",
+        "company": "Lumparlands kommun",
+        "job_category": "education",
+        "jobLocation": [
+          "Lumparland"
+        ],
+        "jobRegions": [
+          "Åland"
+        ],
+        "workplace_address": "Daghemmet Videungen, Lumparlands kommun",
+        "employer_portal_link": "https://www.lumparland.ax/anslagstavla/ledig-tjanst-daghemsforestandare",
+        "jobapply_link": "https://www.lumparland.ax/barn-och-skola/barnomsorg/ansokan-om-barnomsorg-fritidshem",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/59a589bd-4e85-4b53-895a-3003855a8cf0/en",
+        "job_employer_email": "maria.hellstrom@lemland.ax",
+        "job_employer_name": "Maria Hellström",
+        "job_employer_phone_no": "018 349 445",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/education/daghemsföreståndare-lumparland-b1defdf2",
+        "date_posted": "2026-12-23",
+        "date_expires": "2027-01-15",
+        "application_deadline": "2027-01-15T23:59:59+02:00",
+        "scraped_at": "2026-12-24 13:42:32",
+        "open_positions": 1,
+        "salary_range": "3 705,14 €/månad fram till 30.04.2027, 3 820 €/månad från 01.05.2027",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Public service relationship",
+        "duration_of_temporary": "",
+        "working_hours": "Daytime work, Evening work",
+        "application_instructions": "",
+        "language_requirements": [
+          "Swedish"
+        ],
+        "meta_description": "A new job opportunity is available at Lumparlands kommun as a Daghemsföreståndare in Lumparland. Learn more about the role and apply now. View key responsibilities and requirements.",
+        "description": "Lumparlands kommun is seeking an experienced early years teacher to lead and develop the pedagogical activities at Daghemmet Videungen. As a day care supervisor, you will be responsible for creating a safe and stimulating environment for children's development and learning in accordance with the curriculum for childcare. Your role includes leading and developing the pedagogical work, managing staff, and handling administrative tasks. You will also be responsible for budgeting, financial follow-up, and decision-making within your area of responsibility, including child care placements and fees. The position involves both administrative leadership tasks and direct work with children. The work schedule is divided between administrative tasks and time spent with children, with the distribution determined based on the needs of the service. The position is full-time and permanent.",
+        "what_we_expect": [
+          "You are reliable in your role, have good organizational skills, and can oversee the service as a whole.",
+          "You are clear in your communication, attentive to both staff and service needs, and capable of making decisions and taking responsibility.",
+          "You are open to new ideas and willing to develop the service together with your colleagues.",
+          "You create participation, job satisfaction, and good conditions for staff to develop in their roles."
+        ],
+        "mandatory_qualifications": [
+          "Behörighet enligt landskapsförordningen (2020:99) om barnomsorg och grundskola"
+        ],
+        "preferred_qualifications": [
+          "Erfarenhet av ledarskap med personalansvar och administrativa uppgifter inom barnomsorgen"
+        ],
+        "job_responsibilities": [
+          "Lead and develop the pedagogical activities at Daghemmet Videungen.",
+          "Manage and mentor staff, including organizing staff meetings and work schedules.",
+          "Handle budgeting, financial follow-up, and administrative tasks of the service.",
+          "Make decisions within your area of responsibility, including child care placements and fees.",
+          "Promote good collaboration with guardians and other partners."
+        ],
+        "what_we_offer": [
+          "A permanent full-time position.",
+          "A salary of 3 705,14 €/month until 30.04.2027, and 3 820 €/month from 01.05.2027.",
+          "Opportunities for professional development and collaboration with colleagues.",
+          "A safe and positive work environment.",
+          "A role that combines administrative leadership and direct work with children."
+        ],
+        "search_keywords": "daghemsföreståndare childcare leader early years teacher leadership administrative tasks pedagogical development",
+        "field_evidence": {
+          "title": {
+            "value": "Ledig tjänst som daghemsföreståndare",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Ledig tjänst som daghemsföreståndare",
+            "source_url": "https://www.lumparland.ax/anslagstavla/ledig-tjanst-daghemsforestandare",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "company": {
+            "value": "Lumparlands kommun",
+            "source": "employer_portal",
+            "supporting_text": "Lumparlands kommun söker en ordinarie daghemsföreståndare på heltid till daghemmet Videungen.",
+            "source_url": "https://www.lumparland.ax/anslagstavla/ledig-tjanst-daghemsforestandare",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Lumparland"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Lumparlands kommun söker en ordinarie daghemsföreståndare på heltid till daghemmet Videungen.",
+            "source_url": "https://www.lumparland.ax/anslagstavla/ledig-tjanst-daghemsforestandare",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Daghemmet Videungen, Lumparlands kommun",
+            "source": "employer_portal",
+            "supporting_text": "Daghemmet Videungen, Lumparlands kommun.",
+            "source_url": "https://www.lumparland.ax/anslagstavla/ledig-tjanst-daghemsforestandare",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "3 705,14 €/månad fram till 30.04.2027, 3 820 €/månad från 01.05.2027",
+            "source": "employer_portal",
+            "supporting_text": "Den uppgiftsrelaterade lönen är 3 705,14 €/ månad fram till den 30.04.2027. Från och med den 01.05.2027 är den uppgiftsrelaterade lönen 3 820 €/månad.",
+            "source_url": "https://www.lumparland.ax/anslagstavla/ledig-tjanst-daghemsforestandare",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/59a589bd-4e85-4b53-895a-3003855a8cf0/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-15T23:59:59+02:00",
+            "source": "employer_portal",
+            "supporting_text": "Meddelandet är tillgängligt t.o.m. 15.1.2027 23:59",
+            "source_url": "https://www.lumparland.ax/anslagstavla/ledig-tjanst-daghemsforestandare",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/59a589bd-4e85-4b53-895a-3003855a8cf0/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/59a589bd-4e85-4b53-895a-3003855a8cf0/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Public service relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Public service relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/59a589bd-4e85-4b53-895a-3003855a8cf0/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Daytime work, Evening work",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://www.lumparland.ax/anslagstavla/ledig-tjanst-daghemsforestandare",
+            "verification_status": "unverified"
+          },
+          "language_requirements": {
+            "value": [
+              "Swedish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Swedish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/59a589bd-4e85-4b53-895a-3003855a8cf0/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Behörighet enligt landskapsförordningen (2020:99) om barnomsorg och grundskola",
+              "Erfarenhet av ledarskap med personalansvar och administrativa uppgifter inom barnomsorgen"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Vi söker dig som har behörighet enligt landskapsförordningen (2020:99) om barnomsorg och grundskola.",
+            "source_url": "https://www.lumparland.ax/anslagstavla/ledig-tjanst-daghemsforestandare",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Behörighet enligt landskapsförordningen (2020:99) om barnomsorg och grundskola"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Vi söker dig som har behörighet enligt landskapsförordningen (2020:99) om barnomsorg och grundskola.",
+            "source_url": "https://www.lumparland.ax/anslagstavla/ledig-tjanst-daghemsforestandare",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Erfarenhet av ledarskap med personalansvar och administrativa uppgifter inom barnomsorgen"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Det är meriterande om du har erfarenhet av ledarskap med personalansvar och administrativa uppgifter inom barnomsorgen.",
+            "source_url": "https://www.lumparland.ax/anslagstavla/ledig-tjanst-daghemsforestandare",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://www.lumparland.ax/barn-och-skola/barnomsorg/ansokan-om-barnomsorg-fritidshem",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://www.lumparland.ax/barn-och-skola/barnomsorg/ansokan-om-barnomsorg-fritidshem",
+            "source_url": "https://www.lumparland.ax/anslagstavla/ledig-tjanst-daghemsforestandare",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/education/19.png"
       }
     ]
   },
@@ -642566,6 +642775,211 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/installation-and-maintenance/17.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-24 22:32:19",
+    "jobs": [
+      {
+        "id": "62d32639",
+        "job_id": "wall-installer-helsinki-62d32639",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Wall Installer",
+        "company": "Arsenaali Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://arsenaali.likeit.fi/apply/6765977",
+        "jobapply_link": "http://arsenaali.likeit.fi/apply/6765977",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+        "job_employer_email": "hr@arsenaali.fi",
+        "job_employer_name": "Jesse",
+        "job_employer_phone_no": "0401629795",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/wall-installer-helsinki-62d32639",
+        "date_posted": "2026-12-23",
+        "date_expires": "2026-12-31",
+        "application_deadline": "2026-12-31",
+        "scraped_at": "2026-12-24 22:32:19",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "over 12 months",
+        "working_hours": "",
+        "application_instructions": "Apply via the link provided, email, or by phone",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Wall Installer at Arsenaali Oy in Helsinki. Check the requirements and apply today. Explore the full role overview and application link.",
+        "description": "Arsenaali Oy is seeking a Wall Installer for a temporary project in Töölö, Helsinki. The role involves installing and finishing gypsum wall frames. Experience in this specific task is preferred, along with a valid safety card. We expect attention to detail and the ability to read and interpret construction drawings. The position starts immediately, and the project is expected to last over 12 months. The work is full-time, and the candidate must be fluent in Finnish.",
+        "what_we_expect": [
+          "Attention to detail.",
+          "Ability to read and interpret construction drawings."
+        ],
+        "mandatory_qualifications": [
+          "työturvallisuuskorttia"
+        ],
+        "preferred_qualifications": [
+          "Experience in wall installation tasks.",
+          "Ability to read and interpret construction drawings.",
+          "Attention to detail."
+        ],
+        "job_responsibilities": [
+          "Installing and finishing gypsum wall frames."
+        ],
+        "what_we_offer": [
+          "Opportunity to work on a long-term project.",
+          "Positive and open work environment."
+        ],
+        "search_keywords": "wall installer construction safety card Finland",
+        "field_evidence": {
+          "title": {
+            "value": "Väliseinäasentaja Helsinkiin",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Väliseinäasentaja Helsinkiin",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Arsenaali Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Arsenaali Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Helsinki']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2026-12-31",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2026-12-31",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "over 12 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: over 12 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "työturvallisuuskorttia"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Väliseinähommaa uudiskohteessa Helsingissä tarjolla! Tehtävinäsi on kipsiväliseinien runkojen asennus ja levytys. Toivomme kokemusta em. työtehtävästä, sekä voimassa olevaa työturvallisuuskorttia. Toi",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "työturvallisuuskorttia"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Väliseinähommaa uudiskohteessa Helsingissä tarjolla! Tehtävinäsi on kipsiväliseinien runkojen asennus ja levytys. Toivomme kokemusta em. työtehtävästä, sekä voimassa olevaa työturvallisuuskorttia. Toi",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "http://arsenaali.likeit.fi/apply/6765977",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://arsenaali.likeit.fi/apply/6765977",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bf6f8dda-4eb6-4d28-b3ae-485ee6d094ae/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/18.png"
       }
     ]
   },
