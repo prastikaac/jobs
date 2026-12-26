@@ -747239,5 +747239,684 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/industry-manufacturing-and-production/8.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-26 02:41:30",
+    "jobs": [
+      {
+        "id": "3626de7e",
+        "job_id": "metal-products-assembler-joensuu-3626de7e",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Metal Products Assembler",
+        "company": "StaffMill Oy",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Joensuu"
+        ],
+        "jobRegions": [
+          "North Karelia"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+        "jobapply_link": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1cc3196-f779-4497-b7a6-9fe56d517190/en",
+        "job_employer_email": "eeva.ervamaa@staffmill.fi",
+        "job_employer_name": "Eeva Ervamaa",
+        "job_employer_phone_no": "050 336 1868",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/metal-products-assembler-joensuu-3626de7e",
+        "date_posted": "2026-12-22",
+        "date_expires": "2027-01-05",
+        "application_deadline": "2027-01-05",
+        "scraped_at": "2026-12-26 02:41:30",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "6 - 12 months",
+        "working_hours": "",
+        "application_instructions": "Jätä hakemuksesi mahdollisimman pian oheisesta linkistä, käsittelemme hakemukset heti niiden saavuttua.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "StaffMill Oy is looking for a Metal Products Assembler in Joensuu. Don't miss this opportunity — apply today. Check the full job description, key tasks, and application details.",
+        "description": "StaffMill Oy is seeking a qualified metal production worker for temporary and full-time employment in Joensuu. The role involves carrying out metal production tasks and MAG welding, utilizing your skills in shaping and finishing throughout the production process. The work location is Joensuu, and the employment relationship is temporary or full-time, with a contract duration of up to 12 months.",
+        "what_we_expect": [
+          "Valid safety card and hot work permit.",
+          "Metal industry expertise and experience in MAG welding and shaping."
+        ],
+        "mandatory_qualifications": [
+          "Voimassa olevaa työturvallisuuskorttia ja tulityökorttia",
+          "Metallialan ammattitaitoa sekä kokemusta MAG-hitsauksesta ja särmäyksestä"
+        ],
+        "preferred_qualifications": [
+          "Voimassa olevat hitsausluokat"
+        ],
+        "job_responsibilities": [
+          "Carry out metal production tasks.",
+          "Perform MAG welding.",
+          "Utilize shaping and finishing skills throughout the production process."
+        ],
+        "what_we_offer": [
+          "Reliable employer and quick phone support."
+        ],
+        "search_keywords": "metal assembler welding production Joensuu",
+        "field_evidence": {
+          "title": {
+            "value": "Metallialan tuotantotyöntekijä, Joensuu",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Metallialan tuotantotyöntekijä, Joensuu",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1cc3196-f779-4497-b7a6-9fe56d517190/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "StaffMill Oy",
+            "source": "employer_portal",
+            "supporting_text": "Etsitkö pitempiaikaista työtä metallialalta Joensuussa? StaffMill Oy (https://www.staffmill.fi/) etsii nyt osaavaa metallialan tuotantotyöntekijää määräaikaiseen ja kokoaikaiseen työsuhteeseen. Tässä ",
+            "source_url": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Joensuu"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Etsitkö pitempiaikaista työtä metallialalta Joensuussa? StaffMill Oy (https://www.staffmill.fi/) etsii nyt osaavaa metallialan tuotantotyöntekijää määräaikaiseen ja kokoaikaiseen työsuhteeseen. Tässä ",
+            "source_url": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "employer_portal",
+            "supporting_text": "Etsitkö pitempiaikaista työtä metallialalta Joensuussa? StaffMill Oy (https://www.staffmill.fi/) etsii nyt osaavaa metallialan tuotantotyöntekijää määräaikaiseen ja kokoaikaiseen työsuhteeseen. Tässä ",
+            "source_url": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-05",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-05",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1cc3196-f779-4497-b7a6-9fe56d517190/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "employer_portal",
+            "supporting_text": "Etsitkö pitempiaikaista työtä metallialalta Joensuussa? StaffMill Oy (https://www.staffmill.fi/) etsii nyt osaavaa metallialan tuotantotyöntekijää määräaikaiseen ja kokoaikaiseen työsuhteeseen. Tässä ",
+            "source_url": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "employer_portal",
+            "supporting_text": "Etsitkö pitempiaikaista työtä metallialalta Joensuussa? StaffMill Oy (https://www.staffmill.fi/) etsii nyt osaavaa metallialan tuotantotyöntekijää määräaikaiseen ja kokoaikaiseen työsuhteeseen. Tässä ",
+            "source_url": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1cc3196-f779-4497-b7a6-9fe56d517190/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "6 - 12 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 6 - 12 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1cc3196-f779-4497-b7a6-9fe56d517190/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b1cc3196-f779-4497-b7a6-9fe56d517190/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Voimassa olevaa työturvallisuuskorttia ja tulityökorttia",
+              "Metallialan ammattitaitoa sekä kokemusta MAG-hitsauksesta ja särmäyksestä",
+              "Voimassa olevat hitsausluokat"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Etsitkö pitempiaikaista työtä metallialalta Joensuussa? StaffMill Oy (https://www.staffmill.fi/) etsii nyt osaavaa metallialan tuotantotyöntekijää määräaikaiseen ja kokoaikaiseen työsuhteeseen. Tässä ",
+            "source_url": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Voimassa olevaa työturvallisuuskorttia ja tulityökorttia",
+              "Metallialan ammattitaitoa sekä kokemusta MAG-hitsauksesta ja särmäyksestä"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Etsitkö pitempiaikaista työtä metallialalta Joensuussa? StaffMill Oy (https://www.staffmill.fi/) etsii nyt osaavaa metallialan tuotantotyöntekijää määräaikaiseen ja kokoaikaiseen työsuhteeseen. Tässä ",
+            "source_url": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Voimassa olevat hitsausluokat"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Etsitkö pitempiaikaista työtä metallialalta Joensuussa? StaffMill Oy (https://www.staffmill.fi/) etsii nyt osaavaa metallialan tuotantotyöntekijää määräaikaiseen ja kokoaikaiseen työsuhteeseen. Tässä ",
+            "source_url": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Mahdollisuuden pidempiaikaiseen työhön",
+              "Luotettavan työnantajan ja nopean puhelintuen"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Etsitkö pitempiaikaista työtä metallialalta Joensuussa? StaffMill Oy (https://www.staffmill.fi/) etsii nyt osaavaa metallialan tuotantotyöntekijää määräaikaiseen ja kokoaikaiseen työsuhteeseen. Tässä ",
+            "source_url": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+            "source_url": "https://staffmill-oy.breezy.hr/p/70699dfc28f7-metallialan-tuotantotyontekija-joensuu/apply",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/industry-manufacturing-and-production/23.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-26 02:41:34",
+    "jobs": [
+      {
+        "id": "ec4080be",
+        "job_id": "vehicle-maintenance-supervisor-iisalmi-ec4080be",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Vehicle Maintenance Supervisor",
+        "company": "Wulff Works Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Iisalmi"
+        ],
+        "jobRegions": [
+          "North Savo"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://wulffworks.likeit.fi/apply/65487360",
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/65487360",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+        "job_employer_email": "nina.lauronen@wulff.fi",
+        "job_employer_name": "Nina Lauronen",
+        "job_employer_phone_no": "0449012274",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/vehicle-maintenance-supervisor-iisalmi-ec4080be",
+        "date_posted": "2026-12-22",
+        "date_expires": "2027-01-05",
+        "application_deadline": "2027-01-05",
+        "scraped_at": "2026-12-26 02:41:34",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Wulff Works Oy as a Vehicle Maintenance Supervisor and grow your career in Iisalmi. Check the job details and apply now. Explore what the role offers, key tasks, and how to apply.",
+        "description": "Wulff Works Oy is seeking a supervisor for their vehicle maintenance workshop in Iisalmi. The role involves overseeing daily maintenance and repair operations, coordinating with both customers and maintenance staff, and ensuring smooth service delivery. The ideal candidate will have the ability to organize work based on staff skills, work environment, and available capacity, as well as the technical knowledge to assess repair needs and apply practical skills. The position offers a permanent full-time role with opportunities for professional growth and responsibility. The supervisor will also be involved in developing operational processes, maintaining service quality, and ensuring safe working practices. The role requires a B-license and Finnish language proficiency.",
+        "what_we_expect": [
+          "Ability to organize work based on staff skills, work environment, and available capacity.",
+          "Experience in managing repair operations.",
+          "Ability to assess repair needs and apply practical technical skills.",
+          "Previous experience in supervisory roles is considered an advantage.",
+          "Assembler background with motivation to develop in personnel guidance and customer service."
+        ],
+        "mandatory_qualifications": [
+          "correction and coordination of daily maintenance and repair work",
+          "knowledge of heavy vehicle maintenance and repair",
+          "ability to assess repair needs and apply practical technical skills",
+          "experience in managing repair operations",
+          "ability to organize work based on staff skills, work environment, and available capacity"
+        ],
+        "preferred_qualifications": [
+          "Previous experience in supervisory roles.",
+          "Assembler background with motivation to develop in personnel guidance and customer service."
+        ],
+        "job_responsibilities": [
+          "As a supervisor, you are responsible for planning and coordinating daily maintenance and repair tasks.",
+          "You will receive customer work orders, assess repair needs, and organize work based on staff skills, work environment, and available capacity.",
+          "You ensure that necessary information is communicated to the maintenance staff and customers throughout the work process.",
+          "You monitor the workshop environment, coordinate schedules, and resolve changing situations as they arise.",
+          "You utilize your technical expertise in decision-making and ensure that customer vehicles are returned to service as efficiently as possible."
+        ],
+        "what_we_offer": [
+          "Permanent full-time position in Iisalmi.",
+          "Opportunity to advance in heavy vehicle maintenance and repair services.",
+          "Responsible and varied work environment where technical expertise combines with personnel guidance and customer service."
+        ],
+        "search_keywords": "vehicle maintenance supervisor, heavy vehicle repair, maintenance coordination, workshop management, technical supervision",
+        "field_evidence": {
+          "title": {
+            "value": "Työnjohtaja ajoneuvokorjaamolle Iisalmeen",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Työnjohtaja ajoneuvokorjaamolle Iisalmeen",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Wulff Works Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Wulff Works Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Iisalmi"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Iisalmi']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme asiakasyrityksemme palvelukseen työnjohtajaa vastaamaan raskaan kaluston korjaamon päivittäisestä toiminnasta Iisalmessa. Kyseessä on vakituinen työsuhde, jossa yhdistyvät ajoneuvotekninen osa",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-05",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-05",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme asiakasyrityksemme palvelukseen työnjohtajaa vastaamaan raskaan kaluston korjaamon päivittäisestä toiminnasta Iisalmessa. Kyseessä on vakituinen työsuhde, jossa yhdistyvät ajoneuvotekninen osa",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "correction and coordination of daily maintenance and repair work",
+              "knowledge of heavy vehicle maintenance and repair",
+              "ability to assess repair needs and apply practical technical skills",
+              "experience in managing repair operations",
+              "ability to organize work based on staff skills, work environment, and available capacity",
+              "previous experience in supervisory roles",
+              "assembler background with motivation to develop in personnel guidance and customer service"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Mikäli koet olevasi tähän tehtävään sopiva henkilö, niin hae paikkaa heti, koska käsittelemme hakemuksia jo hakuaikana. Olemme Wulff Worksillä halunneet tehdä työnhaun mahdollisimman helpoksi, joten j",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "correction and coordination of daily maintenance and repair work",
+              "knowledge of heavy vehicle maintenance and repair",
+              "ability to assess repair needs and apply practical technical skills",
+              "experience in managing repair operations",
+              "ability to organize work based on staff skills, work environment, and available capacity"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Mikäli koet olevasi tähän tehtävään sopiva henkilö, niin hae paikkaa heti, koska käsittelemme hakemuksia jo hakuaikana. Olemme Wulff Worksillä halunneet tehdä työnhaun mahdollisimman helpoksi, joten j",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "previous experience in supervisory roles",
+              "assembler background with motivation to develop in personnel guidance and customer service"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "unverified"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "http://wulffworks.likeit.fi/apply/65487360",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://wulffworks.likeit.fi/apply/65487360",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/43a8f073-13ad-40c2-9bb7-008621939051/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/installation-and-maintenance/15.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-26 02:41:45",
+    "jobs": [
+      {
+        "id": "d301d06e",
+        "job_id": "team-leader-in-cleaning-kajaani-kajaani-d301d06e",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Team Leader in Cleaning Kajaani",
+        "company": "Wulff Works Oy",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Kajaani"
+        ],
+        "jobRegions": [
+          "Kainuu"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://wulffworks.likeit.fi/apply/65408396",
+        "jobapply_link": "http://wulffworks.likeit.fi/apply/65408396",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+        "job_employer_email": "nina.lauronen@wulff.fi",
+        "job_employer_name": "Nina Lauronen",
+        "job_employer_phone_no": "0449012274",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/team-leader-in-cleaning-kajaani-kajaani-d301d06e",
+        "date_posted": "2026-12-22",
+        "date_expires": "2027-01-05",
+        "application_deadline": "2027-01-05",
+        "scraped_at": "2026-12-26 02:41:45",
+        "open_positions": 1,
+        "salary_range": "According to Finnish collective agreement (TES)",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Join Wulff Works Oy as a Team Leader in Cleaning Kajaani and grow your career in Kajaani. Check the job details and apply now. Explore what the role offers, key tasks, and how to apply.",
+        "description": "Wulff Works Oy is seeking a proactive individual to take responsibility for the daily coordination of a cleaning team and actively participate in cleaning tasks in Kajaani. The role offers the opportunity to utilize your organizational skills, guide team members, and ensure smooth daily operations. We are looking for someone who can lead by example, coordinate tasks, and manage work processes effectively. While prior team leadership experience is not required, the position is ideal for those wishing to advance to more responsible roles. The role involves planning and organizing daily cleaning tasks, ensuring team members have the necessary information, and maintaining a structured workflow. You will also be responsible for monitoring work quality, identifying and resolving challenges, and actively participating in cleaning tasks alongside other team members. The position requires the ability to communicate clearly, manage responsibilities, and maintain a positive working environment.",
+        "what_we_expect": [
+          "Ability to lead by example.",
+          "Ability to organize and manage work processes.",
+          "Ability to communicate clearly and assign responsibilities effectively.",
+          "Ability to maintain a positive and cooperative work environment.",
+          "Fluency in both Finnish and English."
+        ],
+        "mandatory_qualifications": [
+          "valid work safety certificate"
+        ],
+        "preferred_qualifications": [
+          "Previous experience in team leadership.",
+          "Previous experience in organizing work.",
+          "Experience in cleaning tasks.",
+          "Experience in construction cleaning or site environments."
+        ],
+        "job_responsibilities": [
+          "You are responsible for planning and organizing the daily tasks of the cleaning team.",
+          "You ensure that team members have the necessary information to perform their duties effectively.",
+          "You monitor the quality of work and identify solutions to challenges that arise during operations.",
+          "You actively participate in cleaning tasks alongside other team members.",
+          "You maintain communication between the team and other stakeholders on the worksite."
+        ],
+        "what_we_offer": [
+          "A comprehensive and responsible role in Kajaani combining team leadership, daily operations, and practical cleaning tasks.",
+          "Opportunity to develop leadership and organizational skills.",
+          "Training on responsibilities and support in carrying out tasks."
+        ],
+        "search_keywords": "team leader, cleaning, Kajaani, safety certificate, leadership, organizational skills",
+        "field_evidence": {
+          "title": {
+            "value": "Työhön osallistuva työnjohtaja Kajaaniin",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Työhön osallistuva työnjohtaja Kajaaniin",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Wulff Works Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Wulff Works Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Kajaani"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Siivoustyönjohtaja käytännönläheiseen työnjohtotehtävään Kajaaniin",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Toivomme sinulta valmiutta ohjata muiden työntekijöiden työskentelyä sekä kykyä hahmottaa useista tehtävistä muodostuvia kokonaisuuksia. Osaat viestiä selkeästi, jakaa vastuuta ja varmistaa, että anne",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-05",
+            "source": "board_structured_data",
+            "supporting_text": "Vastaat siivoustiimin päivittäisten tehtävien suunnittelusta, työnjaosta ja käytännön toteutuksen seurannasta. Huolehdit siitä, että työntekijöillä on tarvittavat tiedot työskentelyä varten ja että si",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish",
+              "English"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Toivomme sinulta valmiutta ohjata muiden työntekijöiden työskentelyä sekä kykyä hahmottaa useista tehtävistä muodostuvia kokonaisuuksia. Osaat viestiä selkeästi, jakaa vastuuta ja varmistaa, että anne",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "valid work safety certificate",
+              "previous experience in team leadership",
+              "previous experience in organizing work",
+              "ability to lead a team by example",
+              "ability to coordinate daily tasks",
+              "ability to manage work processes",
+              "ability to handle challenges in the workplace",
+              "ability to communicate clearly",
+              "ability to take responsibility",
+              "ability to manage work priorities",
+              "ability to adapt to changing situations"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Mikäli koet olevasi tähän tehtävään sopiva henkilö, niin hae paikkaa heti, koska käsittelemme hakemuksia jo hakuaikana. Olemme Wulff Worksillä halunneet tehdä työnhaun mahdollisimman helpoksi, joten j",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "valid work safety certificate"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Mikäli koet olevasi tähän tehtävään sopiva henkilö, niin hae paikkaa heti, koska käsittelemme hakemuksia jo hakuaikana. Olemme Wulff Worksillä halunneet tehdä työnhaun mahdollisimman helpoksi, joten j",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "previous experience in team leadership",
+              "previous experience in organizing work",
+              "ability to lead a team by example",
+              "ability to coordinate daily tasks",
+              "ability to manage work processes",
+              "ability to handle challenges in the workplace",
+              "ability to communicate clearly",
+              "ability to take responsibility",
+              "ability to manage work priorities",
+              "ability to adapt to changing situations"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "unverified"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "http://wulffworks.likeit.fi/apply/65408396",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://wulffworks.likeit.fi/apply/65408396",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/536f8409-dd75-4368-bc00-214e2fcfd4cd/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/cleaning-and-facility-services/27.png"
+      }
+    ]
   }
 ]
