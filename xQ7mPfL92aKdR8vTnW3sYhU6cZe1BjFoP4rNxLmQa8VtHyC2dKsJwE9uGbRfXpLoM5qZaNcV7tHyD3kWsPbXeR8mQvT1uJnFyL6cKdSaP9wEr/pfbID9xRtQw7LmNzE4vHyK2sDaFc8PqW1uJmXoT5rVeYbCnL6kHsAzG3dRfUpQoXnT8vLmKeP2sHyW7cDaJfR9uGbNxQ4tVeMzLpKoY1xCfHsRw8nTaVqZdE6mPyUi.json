@@ -743692,5 +743692,1986 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/cleaning-and-facility-services/24.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-27 10:18:33",
+    "jobs": [
+      {
+        "id": "dc536016",
+        "job_id": "taxi-driver-inari-dc536016",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Taxi Driver",
+        "company": "Saariselän Kuukkeli Oy",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Inari"
+        ],
+        "jobRegions": [
+          "Lapland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "mailto:antero.ylavaara@gmail.com?subject=Application%20for%20the%20Job%20-%20Taxi%20Driver&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Taxi%20Driver.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+        "job_employer_email": "antero.ylavaara@gmail.com",
+        "job_employer_name": "Antero Ylävaara",
+        "job_employer_phone_no": "0405451349",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/taxi-driver-inari-dc536016",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-01-03",
+        "application_deadline": "2027-01-03T21:00:00+02:00",
+        "scraped_at": "2026-12-27 10:18:33",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary, Seasonal work",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "1 - 3 months",
+        "working_hours": "Daytime work, Weekends, Weekdays, Evening work",
+        "application_instructions": "Työpaikka täytetään heti sopivan henkilön kanssa.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Saariselän Kuukkeli Oy as a Taxi Driver and grow your career in Inari. Check the job details and apply now. Explore what the role offers, key tasks, and how to apply.",
+        "description": "Saariselän Kuukkeli Oy is seeking a customer service-oriented and fluent in English taxi driver for the winter season at the Inari-Saariselkä tourist center. The majority of trips take place within the Saariselkä area, including transfers to and from Ivalo Airport. The driver will also occasionally transport guests on tour buses (vah8+1). The role involves providing high-end driving services, maintaining vehicle appearance, assisting passengers, and following verbal instructions. The driver will also provide customers with price information and handle petty cash. The position is temporary and seasonal, with full-time working hours during the day, evenings, and weekends.",
+        "what_we_expect": [
+          "A customer service-oriented individual.",
+          "A person who can work full-time during the day, evenings, and weekends."
+        ],
+        "mandatory_qualifications": [
+          "Fluency in English.",
+          "Ability to assist passengers.",
+          "Ability to maintain vehicle appearance.",
+          "Ability to park vehicles.",
+          "Ability to follow verbal instructions."
+        ],
+        "preferred_qualifications": [
+          "Experience in providing high-end driving services."
+        ],
+        "job_responsibilities": [
+          "The taxi driver will provide high-end driving services to customers.",
+          "The driver will assist passengers and maintain the vehicle's appearance.",
+          "The driver will handle petty cash and provide customers with price information.",
+          "The driver will transport guests on tour buses (vah8+1) when required.",
+          "The driver will perform transfers to and from Ivalo Airport and within the Saariselkä area."
+        ],
+        "what_we_offer": [
+          "Affordable rental accommodation, room, or apartment if needed."
+        ],
+        "search_keywords": "taxi driver, seasonal, Inari, Saariselkä, customer service",
+        "field_evidence": {
+          "title": {
+            "value": "Taksinkuljettaja",
+            "source": "board_structured_data",
+            "supporting_text": "Hyvän asiakaspalvelun omaava ja englanninkielen taitoinen taksinkuljettaja heti talvikaudeksi Inari-Saariselän matkailukeskukseen. Asiakkaamme ovat valtaosiltaan kansainvälisiä asiakkaita eri puolilta",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Saariselän Kuukkeli Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Saariselän Kuukkeli Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Inari"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Hyvän asiakaspalvelun omaava ja englanninkielen taitoinen taksinkuljettaja heti talvikaudeksi Inari-Saariselän matkailukeskukseen. Asiakkaamme ovat valtaosiltaan kansainvälisiä asiakkaita eri puolilta",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-03T21:00:00+02:00",
+            "source": "board_written_description",
+            "supporting_text": "Hakuaika päättyy 14.12.2026",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary, Seasonal work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary, Seasonal work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "1 - 3 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 1 - 3 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "Daytime work, Weekends, Weekdays, Evening work",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "unverified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "assist passengers",
+              "maintain vehicle appearance",
+              "park vehicles",
+              "handle petty cash",
+              "provide high-end driving services",
+              "perform services in a flexible manner",
+              "follow verbal instructions",
+              "provide customers with price information",
+              "read maps",
+              "mechanical components of vehicles",
+              "English"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured skills_and_qualifications: ['assist passengers', 'maintain vehicle appearance', 'park vehicles', 'handle petty cash', 'provide high-end driving services', 'perform services in a flexible manner', 'follow verbal instructions', 'provide customers with price information', 'read maps', 'mechanical components of vehicles', 'ensure vehicle operability', 'use communication devices']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "assist passengers",
+              "maintain vehicle appearance",
+              "park vehicles",
+              "handle petty cash",
+              "provide high-end driving services",
+              "perform services in a flexible manner",
+              "follow verbal instructions",
+              "provide customers with price information",
+              "read maps",
+              "mechanical components of vehicles"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "unverified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "English"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "unverified"
+          },
+          "benefits": {
+            "value": [
+              "Edullinen vuokra-asunto tarvittaessa huone tai huoneisto"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Edullinen vuokra-asunto tarvittaessa huone tai huoneisto.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "mailto:antero.ylavaara@gmail.com?subject=Application for the Job - Taksinkuljettaja",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: mailto:antero.ylavaara@gmail.com?subject=Application for the Job - Taksinkuljettaja",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/f04173e4-0bb2-41fc-a857-b8db6180705a/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/transportation-and-logistics/25.png"
+      },
+      {
+        "id": "1bcdeabf",
+        "job_id": "taxi-driver-taksi-helsinki-or-boltuber-helsinki-1bcdeabf",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Taxi driver, Taksi Helsinki or Bolt/Uber",
+        "company": "Nordlink Henkilöstövuokraus Oy",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Helsinki",
+          "Espoo",
+          "Vantaa"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "Finland",
+        "employer_portal_link": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+        "jobapply_link": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bacbf1d1-3af4-4f72-a560-1133686d9180/en",
+        "job_employer_email": "apply@nordlink.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "+358 44 763 2222",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/taxi-driver-taksi-helsinki-or-boltuber-helsinki-1bcdeabf",
+        "date_posted": "2026-12-27",
+        "date_expires": "2027-01-26",
+        "application_deadline": "2027-01-26",
+        "scraped_at": "2026-12-27 10:18:33",
+        "open_positions": 1,
+        "salary_range": "40 % of the rides (VAT 0) + holiday bonus paid monthly",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "Day and night shifts are available",
+        "application_instructions": "We review applications as they come in and invite suitable candidates for a get-to-know-the-job drive already during the application period.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Taxi driver, Taksi Helsinki or Bolt/Uber at Nordlink Henkilöstövuokraus Oy in Helsinki. Check the requirements and apply today. Explore the full role overview and application link.",
+        "description": "Nordlink Henkilöstövuokraus Oy is seeking a taxi driver to join their team in Helsinki, Espoo, and Vantaa. The role involves driving for Taksi Helsinki, the most popular taxi operator in Finland, or alternatively for Bolt and Uber. Day and night shifts are available, and drivers can plan their shifts up to a month in advance. The company ensures a car is available for each shift. Pay is 40% of the rides (VAT 0) plus a monthly holiday bonus. Tips from customers go directly to the driver. This is an employment relationship, not invoicing or B2B. The position is suitable for both experienced drivers and those looking to learn the trade.",
+        "what_we_expect": [
+          "Spoken Finnish at a sufficient level.",
+          "Reliability and a service-minded attitude.",
+          "English or other languages.",
+          "Taxi driving experience is an advantage but not required."
+        ],
+        "mandatory_qualifications": [
+          "A valid taxi driver permit (taksinkuljettajan ajolupa)"
+        ],
+        "preferred_qualifications": [
+          "Spoken Finnish at a sufficient level",
+          "English or other languages"
+        ],
+        "job_responsibilities": [
+          "Drive passengers using Taksi Helsinki, Bolt, or Uber services.",
+          "Plan and manage shifts, including day and night shifts.",
+          "Provide reliable and service-minded customer support during rides.",
+          "Maintain the vehicle and follow company guidelines for charging and car washes.",
+          "Prepare for and potentially obtain a Taksi Helsinki card while driving with Bolt and Uber."
+        ],
+        "what_we_offer": [
+          "Pay is 40% of the rides (VAT 0) plus a monthly holiday bonus.",
+          "Tips from customers go fully to the driver.",
+          "Employment relationship, not invoicing or B2B.",
+          "Access to a car for shifts, including Tesla Model Y or Toyota Corolla Touring hybrid vehicles."
+        ],
+        "search_keywords": "taxi driver, Bolt, Uber, Taksi Helsinki, Helsinki, Espoo, Vantaa, Finland, employment, driving",
+        "field_evidence": {
+          "title": {
+            "value": "Taxi driver, Taksi Helsinki or Bolt/Uber",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Taxi driver, Taksi Helsinki or Bolt/Uber",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Nordlink Henkilöstövuokraus Oy",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Nordlink Henkilöstövuokraus Oy",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki",
+              "Espoo",
+              "Vantaa"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured jobLocation: ['Finland']",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Finland",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Finland",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "40 % of the rides (VAT 0) + holiday bonus paid monthly",
+            "source": "employer_portal",
+            "supporting_text": "Pay is 40 % of the rides (VAT 0) + holiday bonus paid monthly.",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bacbf1d1-3af4-4f72-a560-1133686d9180/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-26",
+            "source": "employer_portal",
+            "supporting_text": "JSON-LD validThrough: 2027-01-26",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "employer_portal",
+            "supporting_text": "employmentType: FULL_TIME",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/bacbf1d1-3af4-4f72-a560-1133686d9180/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "employer_portal",
+            "supporting_text": "Taxi experience is an advantage but not required. The job suits both experienced drivers and those who want to learn the trade.HOP INYou drive via Taksi Helsinki, the best-known and most popular opera",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Day and night shifts are available",
+            "source": "employer_portal",
+            "supporting_text": "Taxi experience is an advantage but not required. The job suits both experienced drivers and those who want to learn the trade.HOP INYou drive via Taksi Helsinki, the best-known and most popular opera",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "verified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Taxi experience is an advantage but not required. The job suits both experienced drivers and those who want to learn the trade.HOP INYou drive via Taksi Helsinki, the best-known and most popular opera",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "A valid taxi driver permit (taksinkuljettajan ajolupa)",
+              "Spoken Finnish at a sufficient level",
+              "English or other languages"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Taxi experience is an advantage but not required. The job suits both experienced drivers and those who want to learn the trade.HOP INYou drive via Taksi Helsinki, the best-known and most popular opera",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "A valid taxi driver permit (taksinkuljettajan ajolupa)"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Taxi experience is an advantage but not required. The job suits both experienced drivers and those who want to learn the trade.HOP INYou drive via Taksi Helsinki, the best-known and most popular opera",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Spoken Finnish at a sufficient level",
+              "English or other languages"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Taxi experience is an advantage but not required. The job suits both experienced drivers and those who want to learn the trade.HOP INYou drive via Taksi Helsinki, the best-known and most popular opera",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Tips from customers go fully to the driver"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Taxi experience is an advantage but not required. The job suits both experienced drivers and those who want to learn the trade.HOP INYou drive via Taksi Helsinki, the best-known and most popular opera",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "source_url": "https://www.jobsportal.fi/jobs/42732-taxi-driver-taksi-helsinki-or-boltuber/",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/transportation-and-logistics/8.png"
+      },
+      {
+        "id": "86419e24",
+        "job_id": "oxy-fuel-burning-machine-operator-tampere-86419e24",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Oxy Fuel Burning Machine Operator",
+        "company": "Talent ValtaGroup",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Tampere"
+        ],
+        "jobRegions": [
+          "Pirkanmaa"
+        ],
+        "workplace_address": "Tampere, Pirkanmaa",
+        "employer_portal_link": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+        "jobapply_link": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/4ea6ef05-8eac-4b5d-95b6-f6b4a3976280/en",
+        "job_employer_email": "hannele.konnomaki@valtagroup.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "+358 44 033 9993",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/oxy-fuel-burning-machine-operator-tampere-86419e24",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-01-10",
+        "application_deadline": "2027-01-10T21:59:00+02:00",
+        "scraped_at": "2026-12-27 10:18:33",
+        "open_positions": 1,
+        "salary_range": "15.0–18.0 EUR/hour",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Commission",
+        "duration_of_temporary": "",
+        "working_hours": "Daytime work",
+        "application_instructions": "Lähetä hakemuksesi ja ansioluettelosi hakuportaalimme kautta, niin hakemuksesi käsitellään nopeammin. Kerro hakemuksessasi, mitä särmäyskonetta olet aiemmin käyttänyt.",
+        "language_requirements": [],
+        "meta_description": "Talent ValtaGroup is hiring a Oxy Fuel Burning Machine Operator in Tampere. Explore the job responsibilities, benefits, and apply today. View the full listing for requirements and details.",
+        "description": "Talent ValtaGroup is seeking a professional oxy fuel burning machine operator for a permanent full-time position in Tampere, Pirkanmaa. The role involves operating oxy fuel burning machines to cut and shape steel products, including thicker materials. The operator will also be responsible for programming the cutting machine according to the images of the parts to be cut. The position includes initial experience with oxy cutting. The company offers a supportive and motivating work environment with long-term employment opportunities. The work is primarily daytime and requires the use of a personal vehicle for commuting. The job includes a six-month trial period before starting the permanent employment contract. The salary is based on the employment contract and experience, with a minimum of 15.00 €/hour. The company provides occupational health care through Mehiläinen.",
+        "what_we_expect": [
+          "Experience in cutting steel products, including thicker materials.",
+          "Prior experience with oxy cutting.",
+          "Willingness to work in shifts if necessary."
+        ],
+        "mandatory_qualifications": [
+          "Työkokemusta terästuotteiden särmäyksestä, myös paksummista materiaaleista",
+          "Aiempaa työkokemusta polttoleikkauksesta",
+          "Valmiutta työskennellä tarvittaessa kahdessa vuorossa"
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Cutting and shaping steel products, including thicker materials.",
+          "Programming the cutting machine according to the images of the parts to be cut.",
+          "Initial experience with oxy cutting."
+        ],
+        "what_we_offer": [
+          "Permanent employment contract.",
+          "Salary based on employment contract and experience, minimum 15.00 €/hour."
+        ],
+        "search_keywords": "oxy fuel burning machine operator, steel cutting, oxy cutting, metalworking, manufacturing",
+        "field_evidence": {
+          "title": {
+            "value": "Särmääjä, Tampere",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Särmääjä, Tampere",
+            "source_url": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Talent ValtaGroup",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Talent ValtaGroup",
+            "source_url": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Tampere"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured jobLocation: ['Tampere']",
+            "source_url": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workplace_address": {
+            "value": "Tampere, Pirkanmaa",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Tampere, Pirkanmaa",
+            "source_url": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "15.0–18.0 EUR/hour",
+            "source": "employer_portal",
+            "supporting_text": "JSON-LD baseSalary: 15.0–18.0 EUR/hour",
+            "source_url": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/4ea6ef05-8eac-4b5d-95b6-f6b4a3976280/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-10T21:59:00+02:00",
+            "source": "employer_portal",
+            "supporting_text": "JSON-LD validThrough: 2027-01-10T21:59:00",
+            "source_url": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/4ea6ef05-8eac-4b5d-95b6-f6b4a3976280/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "employer_portal",
+            "supporting_text": "Työsuhde on vakituinen ja alkaa kuuden (6) kuukauden koeajalla. Koeajan ajan työntekijä työskentelee ValtaGroup Oy:n kirjoilla.",
+            "source_url": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Commission",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Commission",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/4ea6ef05-8eac-4b5d-95b6-f6b4a3976280/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Daytime work",
+            "source": "employer_portal",
+            "supporting_text": "Valmiutta työskennellä tarvittaessa kahdessa vuorossa",
+            "source_url": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "verification_status": "verified"
+          },
+          "language_requirements": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Työkokemusta terästuotteiden särmäyksestä, myös paksummista materiaaleista",
+              "Aiempaa työkokemusta polttoleikkauksesta",
+              "Valmiutta työskennellä tarvittaessa kahdessa vuorossa"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Työkokemusta terästuotteiden särmäyksestä, myös paksummista materiaaleista",
+            "source_url": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Työkokemusta terästuotteiden särmäyksestä, myös paksummista materiaaleista",
+              "Aiempaa työkokemusta polttoleikkauksesta",
+              "Valmiutta työskennellä tarvittaessa kahdessa vuorossa"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Työkokemusta terästuotteiden särmäyksestä, myös paksummista materiaaleista",
+            "source_url": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "Työterveyshuollon Mehiläisessä"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Tarjoamme",
+            "source_url": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "source_url": "https://ats.talentadore.com/apply/sarmaaja-tampere/mexL1M",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/industry-manufacturing-and-production/20.png"
+      },
+      {
+        "id": "84075a3a",
+        "job_id": "wilderness-guide-inari-84075a3a",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Wilderness Guide",
+        "company": "Lapland Travel Lapponia Oy",
+        "job_category": "hospitality-and-tourism",
+        "jobLocation": [
+          "Inari"
+        ],
+        "jobRegions": [
+          "Lapland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "mailto:antero.ylavaara@gmail.com?subject=Application%20for%20the%20Job%20-%20Wilderness%20Guide&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Wilderness%20Guide.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+        "job_employer_email": "antero.ylavaara@gmail.com",
+        "job_employer_name": "Antero Ylävaara",
+        "job_employer_phone_no": "0405451349",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/hospitality-and-tourism/wilderness-guide-inari-84075a3a",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-01-03",
+        "application_deadline": "2027-01-03",
+        "scraped_at": "2026-12-27 10:18:33",
+        "open_positions": 1,
+        "salary_range": "2,501–3,000 €/month",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary, Seasonal work",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "1 - 3 months",
+        "working_hours": "Daytime work, Evening work, Weekends",
+        "application_instructions": "",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Wilderness Guide at Lapland Travel Lapponia Oy in Inari. Apply now and take the next step in your career. Read the full details and requirements.",
+        "description": "Lapland Travel Lapponia Oy is seeking a wilderness guide to work in Inari, 12 km from Saariselkä town, where all our moose activities are conducted. The role involves guiding and informing tourists about moose care and Lapland during Porosafare and Porotila visits. Excellent spoken English skills are essential, as guides will answer visitors' questions and explain moose care and Lapland. Guides will also be responsible for the feeding and well-being of the moose. The guide may also be involved in other tasks as needed. The position is temporary and seasonal, with work hours covering daytime, evening, and weekends. The job will be filled immediately with a suitable candidate. A cheap rental apartment is available if needed. The work period ends on 14.3.2026. For inquiries, contact Antero Ylävaara at phone number 0405451349.",
+        "what_we_expect": [
+          "Excellent spoken English skills.",
+          "Ability to manage groups outdoors.",
+          "Experience in evaluating outdoor activities.",
+          "Ability to lead hiking trips.",
+          "Ability to communicate in an outdoor setting."
+        ],
+        "mandatory_qualifications": [
+          "manage groups outdoors",
+          "evaluate outdoor activities",
+          "lead hiking trips",
+          "animate in the outdoors",
+          "communicate in an outdoor setting",
+          "manage tourist groups",
+          "manage outdoor resources",
+          "implement risk management for outdoors",
+          "Hyvä suullinen englannin kielen taito"
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "The guide will provide service and guidance to tourists during Porosafare and Porotila visits.",
+          "The guide will inform visitors about moose care and Lapland.",
+          "The guide will be responsible for the feeding and well-being of the moose.",
+          "The guide will answer visitors' questions in English.",
+          "The guide may be involved in other tasks as needed."
+        ],
+        "what_we_offer": [
+          "A cheap rental apartment is available if needed."
+        ],
+        "search_keywords": "wilderness guide, moose care, outdoor activities, tourism, Lapland",
+        "field_evidence": {
+          "title": {
+            "value": "Ohjelmapalvelutyöntekijä (poro)",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Ohjelmapalvelutyöntekijä (poro)",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Lapland Travel Lapponia Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Lapland Travel Lapponia Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Inari"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Inari']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "2,501–3,000 €/month",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured salary_range: 2,501–3,000 €/month",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-03",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-03",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary, Seasonal work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary, Seasonal work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "1 - 3 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 1 - 3 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "Daytime work, Evening work, Weekends",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "unverified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "manage groups outdoors",
+              "evaluate outdoor activities",
+              "lead hiking trips",
+              "animate in the outdoors",
+              "communicate in an outdoor setting",
+              "manage tourist groups",
+              "manage outdoor resources",
+              "implement risk management for outdoors",
+              "Hyvä suullinen englannin kielen taito"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Hyvä suullinen englannin kielen taito on välttämätöntä sillä oppaat kertovat porohoidosta ja Lapista ja vastaavat asiakkaitten kysymyksiin. Oppaat huolehtivat myös porojen ruokailuista ja hyvinvoinnis",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "manage groups outdoors",
+              "evaluate outdoor activities",
+              "lead hiking trips",
+              "animate in the outdoors",
+              "communicate in an outdoor setting",
+              "manage tourist groups",
+              "manage outdoor resources",
+              "implement risk management for outdoors",
+              "Hyvä suullinen englannin kielen taito"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Hyvä suullinen englannin kielen taito on välttämätöntä sillä oppaat kertovat porohoidosta ja Lapista ja vastaavat asiakkaitten kysymyksiin. Oppaat huolehtivat myös porojen ruokailuista ja hyvinvoinnis",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "mailto:antero.ylavaara@gmail.com?subject=Application for the Job - Ohjelmapalvelutyöntekijä (poro)",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: mailto:antero.ylavaara@gmail.com?subject=Application for the Job - Ohjelmapalvelutyöntekijä (poro)",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1504a6f3-71d7-49c6-87e5-d46c1999cece/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/hospitality-and-tourism/17.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-27 10:18:35",
+    "jobs": [
+      {
+        "id": "2dfa7ee5",
+        "job_id": "hairdresser-järvenpää-2dfa7ee5",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Hairdresser",
+        "company": "Myahstyle Oy",
+        "job_category": "wellness-and-beauty-care",
+        "jobLocation": [
+          "Järvenpää"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+        "job_employer_email": "",
+        "job_employer_name": "Miia Tram",
+        "job_employer_phone_no": "0452272093",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/wellness-and-beauty-care/hairdresser-järvenpää-2dfa7ee5",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-05-31",
+        "application_deadline": "2027-05-31",
+        "scraped_at": "2026-12-27 10:18:35",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "15h/vko; Daytime work, Evening work, Weekdays, Weekends",
+        "application_instructions": "Liitä hakemukseen kuvia tekemistäsi hiustöistä tai Instagram-profiilisi linkki, josta näemme työnäytteitäsi",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "MYAHSTYLE OY is looking for a Hairdresser in Järvenpää. Don't miss this opportunity — apply today. Check the full job description, key tasks, and application details.",
+        "description": "Myahstyle Oy is seeking a professional and motivated hairdresser to join their team. The role involves providing high-quality hair services, maintaining a positive and customer-focused attitude, and contributing to the overall success of the business. The position offers flexible working hours with a minimum of 15 hours per week, the possibility of transitioning to a permanent employment relationship, and opportunities for personal and professional growth. The ideal candidate will have strong hairdressing skills, fluency in Finnish, and a passion for social media and marketing. They should also demonstrate initiative, responsibility, and the ability to work independently. This is a part-time position based in Järvenpää, offering a supportive work environment and the chance to develop their skills as part of a dynamic team.",
+        "what_we_expect": [
+          "A professional and motivated individual.",
+          "Strong hairdressing skills.",
+          "Fluency in Finnish.",
+          "Ability to work independently.",
+          "Positive attitude and good customer service skills."
+        ],
+        "mandatory_qualifications": [
+          "Vahvaa parturi-kampaajan ammattitaitoa",
+          "Sujuvaa suomen kielen taitoa",
+          "Oma-aloitteista ja vastuullista työotetta",
+          "Kykyä itsenäiseen työskentelyyn",
+          "Hyviä asiakaspalvelutaitoja ja positiivista asennetta"
+        ],
+        "preferred_qualifications": [
+          "Kiinnostusta sosiaaliseen mediaan ja markkinointiin"
+        ],
+        "job_responsibilities": [
+          "Providing high-quality hair services to clients.",
+          "Maintaining a positive and customer-focused attitude.",
+          "Contributing to the overall success of the business.",
+          "Demonstrating initiative and responsibility in daily tasks.",
+          "Working independently to deliver excellent results."
+        ],
+        "what_we_offer": [
+          "Flexible working hours with a minimum of 15 hours per week.",
+          "Possibility of transitioning to a permanent employment relationship.",
+          "Opportunities for personal and professional growth.",
+          "Supportive work environment."
+        ],
+        "search_keywords": "hairdresser, part-time, Järvenpää, Finnish, social media, customer service",
+        "field_evidence": {
+          "title": {
+            "value": "Parturi kampaaja",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Parturi kampaaja",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "MYAHSTYLE OY",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: MYAHSTYLE OY",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Järvenpää"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Järvenpää']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-05-31",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-05-31",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Part-time",
+            "source": "board_structured_data",
+            "supporting_text": "- Työaika vähintään 15 h/vko, mahdollisuus myös suurempaan tuntimäärään.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "15h/vko; Daytime work, Evening work, Weekdays, Weekends",
+            "source": "board_written_description",
+            "supporting_text": "- Työaika vähintään 15 h/vko, mahdollisuus myös suurempaan tuntimäärään.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish', 'English']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Vahvaa parturi-kampaajan ammattitaitoa",
+              "Sujuvaa suomen kielen taitoa",
+              "Oma-aloitteista ja vastuullista työotetta",
+              "Kykyä itsenäiseen työskentelyyn",
+              "Hyviä asiakaspalvelutaitoja ja positiivista asennetta",
+              "Kiinnostusta sosiaaliseen mediaan ja markkinointiin"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "- Vahvaa parturi-kampaajan ammattitaitoa.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Vahvaa parturi-kampaajan ammattitaitoa",
+              "Sujuvaa suomen kielen taitoa",
+              "Oma-aloitteista ja vastuullista työotetta",
+              "Kykyä itsenäiseen työskentelyyn",
+              "Hyviä asiakaspalvelutaitoja ja positiivista asennetta"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "- Vahvaa parturi-kampaajan ammattitaitoa.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Kiinnostusta sosiaaliseen mediaan ja markkinointiin"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "- Kiinnostusta sosiaaliseen mediaan ja markkinointiin.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Mahdollisuus vakituiseen työsuhteeseen",
+              "Mahdollisuus edetä myöhemmin itsenäiseksi yrittäjäksi"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Tarjoamme mahdollisuuden työskennellä joustavasti ja kehittyä ammattilaisena osana yritystämme.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/87e5069a-7fa6-4500-8783-387c5fe2a837/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/wellness-and-beauty-care/15.png"
+      },
+      {
+        "id": "480a6b8f",
+        "job_id": "life-guard-akaa-480a6b8f",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Life Guard",
+        "company": "Viasetti Oy",
+        "job_category": "security-and-safety",
+        "jobLocation": [
+          "Akaa"
+        ],
+        "jobRegions": [
+          "Pirkanmaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "mailto:rekry@gopark.fi?subject=Application%20for%20the%20Job%20-%20Life%20Guard&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Life%20Guard.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+        "job_employer_email": "rekry@gopark.fi",
+        "job_employer_name": "Heini Lammasaitta",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/security-and-safety/life-guard-akaa-480a6b8f",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-01-10",
+        "application_deadline": "2027-01-10",
+        "scraped_at": "2026-12-27 10:18:35",
+        "open_positions": 2,
+        "salary_range": "According to Finnish collective agreement (TES)",
+        "workTime": "Part-time",
+        "continuityOfWork": "Temporary, Summer job",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "1 - 3 months",
+        "working_hours": "Daytime work, Weekdays, Weekends, Evening work",
+        "application_instructions": "Laita meille hakemus rekry@gopark.fi ja kerro itsestäsi 10.1.2027 mennessä (paikka täytetään mahdollisesti jo hakuaikana). Kerro hakemuksessasi myös aikaisemmasta työkokemuksestasi sekä siitä oletko jo valmis uimavalvoja vai kiinnostunut suorittamaan uimavalvoja kurssin kevään aikana, (kurkkaa SUH-sivustolta mikä kurssi olisi sinulle mahdollinen.)",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Viasetti Oy is looking for a Life Guard in Akaa. Don't miss this opportunity — apply today. Check the full job description, key tasks, and application details.",
+        "description": "Viasetti Oy is seeking life guards for summer 2027. We are looking for responsible, reliable, and cheerful summer workers to handle water safety duties. You do not need to already be certified as a life guard — if you are motivated to learn and willing to participate in a life guarding course, we want to hear from you. We expect you to demonstrate a responsible and strong attitude, good communication skills, a desire and courage to ensure the safety of swimmers, and a hygiene pass. We offer a pleasant work environment, the opportunity to learn new and varied tasks, and physical work benefits. Apply by 10 January 2027 to and include your previous work experience as well as whether you are already certified as a life guard or interested in taking a life guarding course during the spring (check the SUH website for which course would be suitable for you).",
+        "what_we_expect": [
+          "A responsible and strong attitude.",
+          "Good communication skills.",
+          "A desire and courage to ensure the safety of swimmers.",
+          "Hygiene pass.",
+          "Previous work experience."
+        ],
+        "mandatory_qualifications": [
+          "SUH uimavalvoja-/ rantavalvoja koulutus"
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Ensure the safety of swimmers in the water.",
+          "Monitor and respond to emergencies in the water.",
+          "Maintain a clean and hygienic environment.",
+          "Communicate effectively with swimmers and other staff.",
+          "Follow all safety protocols and procedures."
+        ],
+        "what_we_offer": [
+          "A pleasant work environment.",
+          "Opportunity to learn new and varied tasks.",
+          "Physical work benefits."
+        ],
+        "search_keywords": "life guard, summer job, water safety, SUH, swimming safety",
+        "field_evidence": {
+          "title": {
+            "value": "Uimavalvoja",
+            "source": "board_structured_data",
+            "supporting_text": "Oletko jo SUH-koulutettu uimavalvoja tai kiinnostaisiko sinua suorittaa uimavalvojan kurssi? Etsimme reippaita, vastuuntuntoisia ja iloisia kesätyöntekijöitä kesäksi 2027 uimavalvontatehtäviin. Sinun ",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Viasetti Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Viasetti Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Akaa"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Akaa']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "According to Finnish collective agreement (TES)",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured salary_range: huvipuisto tes palkkaus",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "open_positions": {
+            "value": 2,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 2",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-10",
+            "source": "board_structured_data",
+            "supporting_text": "Haemme uimavalvojia kesälle 2027.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Part-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Part-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary, Summer job",
+            "source": "board_structured_data",
+            "supporting_text": "Oletko jo SUH-koulutettu uimavalvoja tai kiinnostaisiko sinua suorittaa uimavalvojan kurssi? Etsimme reippaita, vastuuntuntoisia ja iloisia kesätyöntekijöitä kesäksi 2027 uimavalvontatehtäviin. Sinun ",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "1 - 3 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 1 - 3 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "Daytime work, Weekdays, Weekends, Evening work",
+            "source": "board_written_description",
+            "supporting_text": "- Hyviä vuorovaikutustaitoja",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "SUH uimavalvoja-/ rantavalvoja koulutus"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured skills_and_qualifications: ['supervise pool activities']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "SUH uimavalvoja-/ rantavalvoja koulutus"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Oletko jo SUH-koulutettu uimavalvoja tai kiinnostaisiko sinua suorittaa uimavalvojan kurssi? Etsimme reippaita, vastuuntuntoisia ja iloisia kesätyöntekijöitä kesäksi 2027 uimavalvontatehtäviin. Sinun ",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "mukavan työyhteisön",
+              "mahdollisuuden oppia uutta, monipuolisia työtehtäviä",
+              "liikunnalliset työsuhde edut"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Tarjoamme mukavan työyhteisön ja mahdollisuuden oppia uutta, monipuolisia työtehtäviä, sekä liikunnalliset työsuhde edut!",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "mailto:rekry@gopark.fi?subject=Application for the Job - Uimavalvoja",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: mailto:rekry@gopark.fi?subject=Application for the Job - Uimavalvoja",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/162c202e-48c7-4048-b582-a5323de9cbe4/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/security-and-safety/20.png"
+      },
+      {
+        "id": "cb1bea51",
+        "job_id": "horticulture-worker-salo-cb1bea51",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Horticulture Worker",
+        "company": "Kurjen Maatila Oy",
+        "job_category": "agriculture-forestry-and-fisheries",
+        "jobLocation": [
+          "Salo"
+        ],
+        "jobRegions": [
+          "Southwest Finland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "mailto:anttikoski73@gmail.com?subject=Application%20for%20the%20Job%20-%20Horticulture%20Worker&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Horticulture%20Worker.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+        "job_employer_email": "anttikoski73@gmail.com",
+        "job_employer_name": "Antti Koski",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/agriculture-forestry-and-fisheries/horticulture-worker-salo-cb1bea51",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-01-10",
+        "application_deadline": "2027-01-10",
+        "scraped_at": "2026-12-27 10:18:35",
+        "open_positions": 1,
+        "salary_range": "According to Finnish collective agreement (TES)",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary, Seasonal work",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "6 - 12 months",
+        "working_hours": "",
+        "application_instructions": "Hae tehtävään vapaamuotoisella hakemuksella anttikoski73@gmail.com",
+        "language_requirements": [
+          "Finnish",
+          "Russian"
+        ],
+        "meta_description": "Kurjen Maatila Oy is looking for a Horticulture Worker in Salo. Don't miss this opportunity — apply today. Check the full job description, key tasks, and application details.",
+        "description": "The role involves outdoor physical labor and requires experience in garden work, handling agricultural machinery, and proficiency in Russian. The position follows the terms of the Rural Economy Collective Agreement.",
+        "what_we_expect": [
+          "Compliance with the Rural Economy Collective Agreement terms."
+        ],
+        "mandatory_qualifications": [
+          "Kokemus puutarha-alan töistä",
+          "Kokemus maatalouskoneiden käsittelystä",
+          "Venäjän kielen taito",
+          "Kyky fyysiseen ulkotyöhön"
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Performing horticulture tasks and fruit harvesting activities outdoors.",
+          "Operating and maintaining agricultural machinery.",
+          "Carrying out physical labor in an outdoor environment.",
+          "Following the guidelines set by the Rural Economy Collective Agreement."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "horticulture worker, fruit harvesting, agricultural machinery, Russian language, outdoor labor",
+        "field_evidence": {
+          "title": {
+            "value": "Mansikan hoito- ja sadonkorjuutyöt",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Mansikan hoito- ja sadonkorjuutyöt",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Kurjen Maatila Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Kurjen Maatila Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Salo"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Salo']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-10",
+            "source": "board_structured_data",
+            "supporting_text": "Haetaan mansikan hoito-ja sadonkorjuutyöhön henkilöä tai henkilöitä ajalle 15.3.-15.10.2027.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary, Seasonal work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary, Seasonal work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "6 - 12 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 6 - 12 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish",
+              "Russian"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish', 'Russian']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Kokemus puutarha-alan töistä",
+              "Kokemus maatalouskoneiden käsittelystä",
+              "Venäjän kielen taito",
+              "Kyky fyysiseen ulkotyöhön"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "- Kokemus puutarha-alan töistä",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Kokemus puutarha-alan töistä",
+              "Kokemus maatalouskoneiden käsittelystä",
+              "Venäjän kielen taito",
+              "Kyky fyysiseen ulkotyöhön"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "- Kokemus puutarha-alan töistä",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "mailto:anttikoski73@gmail.com?subject=Application for the Job - Mansikan hoito- ja sadonkorjuutyöt",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: mailto:anttikoski73@gmail.com?subject=Application for the Job - Mansikan hoito- ja sadonkorjuutyöt",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7d4da930-d969-49f7-a395-ebfae982fdaa/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/agriculture-forestry-and-fisheries/25.png"
+      },
+      {
+        "id": "bb0949dc",
+        "job_id": "taxi-driver-hamina-bb0949dc",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Taxi Driver",
+        "company": "Paljakka & Alava Capital Oy",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Hamina",
+          "Kotka"
+        ],
+        "jobRegions": [
+          "Kymenlaakso"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "mailto:paljakka.alava@gmail.com?subject=Application%20for%20the%20Job%20-%20Taxi%20Driver&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Taxi%20Driver.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+        "job_employer_email": "paljakka.alava@gmail.com",
+        "job_employer_name": "Daniel Alava",
+        "job_employer_phone_no": "+358 45 107 4070",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/taxi-driver-hamina-bb0949dc",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-03-31",
+        "application_deadline": "2027-03-31",
+        "scraped_at": "2026-12-27 10:18:35",
+        "open_positions": 2,
+        "salary_range": "38 % arvonlisäverottomasta kassasta",
+        "workTime": "Part-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "Weekdays, Night work, Weekends, Daytime work, Flexible work",
+        "application_instructions": "Lähetä ensisijaisesti ansioluettelosi (CV) sähköpostitse. Mikäli sinulla on kysyttävää työtehtävistä, voit olla matalalla kynnyksellä yhteydessä meihin",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Taxi Driver at Paljakka & Alava Capital Oy in Hamina. Check the requirements and apply today. Explore the full role overview and application link.",
+        "description": "Paljakka & Alava Capital Oy is seeking a part-time taxi driver to work in the Kotka and Hamina areas under the Kymenlaakso Taxi brand. The vehicle used is an accessible Volkswagen Caddy Maxi. The role involves providing genuine customer service, operating safely, and driving a variety of trips including Kela, social services, and customer transport, as well as wheelchair and couple transfers. The driver must have a valid taxi driver’s license (or be willing to obtain one), completed special group driver training, and a criminal record check under the Act on the Criminal Record of Persons Working with Children (504/2002).",
+        "what_we_expect": [
+          "Genuine customer service attitude, initiative, and safe driving practices.",
+          "Fluent Finnish language skills.",
+          "Ability to drive a variety of trips including Kela, social services, and customer transport, as well as wheelchair and couple transfers.",
+          "Valid taxi driver’s license or willingness to obtain one.",
+          "Completed special group driver training or willingness to complete it."
+        ],
+        "mandatory_qualifications": [
+          "Aitoa asiakaspalveluhenkisyyttä",
+          "oma-aloitteisuutta",
+          "turvallista ajotapaa",
+          "sujuvaa suomen kielen taitoa",
+          "voimassa olevaa taksinkuljettajan ajolupaa",
+          "suoritettua erityisryhmien kuljettajakoulutusta",
+          "rikosrekisteriote (504/2002)"
+        ],
+        "preferred_qualifications": [
+          "Willingness to obtain a taxi driver’s license.",
+          "Willingness to complete special group driver training."
+        ],
+        "job_responsibilities": [
+          "Provide genuine customer service and operate safely.",
+          "Drive a variety of trips including Kela, social services, and customer transport, as well as wheelchair and couple transfers.",
+          "Maintain a valid taxi driver’s license or be willing to obtain one.",
+          "Complete special group driver training or be willing to complete it.",
+          "Undergo a criminal record check under the Act on the Criminal Record of Persons Working with Children (504/2002)."
+        ],
+        "what_we_offer": [
+          "Competitive commission: 38% of the gross revenue before VAT.",
+          "Flexible working hours and the freedom to perform independent work.",
+          "Work attire provided by the company."
+        ],
+        "search_keywords": "taxi driver, part-time, accessible taxi, customer service, flexible hours",
+        "field_evidence": {
+          "title": {
+            "value": "Taksinkuljettaja",
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme **Paljakka & Alava Capital Oy:n** tiimiin **osa-aikaista taksinkuljettajaa** työskentelemään **Kotkan ja Haminan alueella** Kymenlaakson Taksin brändin alla. Mahdollisuus siirtyä myös kokoaika",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Paljakka & Alava Capital Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme **Paljakka & Alava Capital Oy:n** tiimiin **osa-aikaista taksinkuljettajaa** työskentelemään **Kotkan ja Haminan alueella** Kymenlaakson Taksin brändin alla. Mahdollisuus siirtyä myös kokoaika",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Hamina",
+              "Kotka"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme **Paljakka & Alava Capital Oy:n** tiimiin **osa-aikaista taksinkuljettajaa** työskentelemään **Kotkan ja Haminan alueella** Kymenlaakson Taksin brändin alla. Mahdollisuus siirtyä myös kokoaika",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "38 % arvonlisäverottomasta kassasta",
+            "source": "board_structured_data",
+            "supporting_text": "- Reilun **provisiopalkkauksen: 38 %** arvonlisäverottomasta kassasta.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 2,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 2",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-03-31",
+            "source": "board_structured_data",
+            "supporting_text": "- **Hakuaika päättyy:** 31.3.2027",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Part-time",
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme **Paljakka & Alava Capital Oy:n** tiimiin **osa-aikaista taksinkuljettajaa** työskentelemään **Kotkan ja Haminan alueella** Kymenlaakson Taksin brändin alla. Mahdollisuus siirtyä myös kokoaika",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Weekdays, Night work, Weekends, Daytime work, Flexible work",
+            "source": "board_written_description",
+            "supporting_text": "- Joustavat työvuorot ja vapauden tehdä itsenäistä työtä.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Aitoa asiakaspalveluhenkisyyttä",
+              "oma-aloitteisuutta",
+              "turvallista ajotapaa",
+              "sujuvaa suomen kielen taitoa",
+              "voimassa olevaa taksinkuljettajan ajolupaa",
+              "suoritettua erityisryhmien kuljettajakoulutusta",
+              "rikosrekisteriote (504/2002)"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "- Aitoa asiakaspalveluhenkisyyttä, oma-aloitteisuutta ja turvallista ajotapaa.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Aitoa asiakaspalveluhenkisyyttä",
+              "oma-aloitteisuutta",
+              "turvallista ajotapaa",
+              "sujuvaa suomen kielen taitoa",
+              "voimassa olevaa taksinkuljettajan ajolupaa",
+              "suoritettua erityisryhmien kuljettajakoulutusta",
+              "rikosrekisteriote (504/2002)"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "- Aitoa asiakaspalveluhenkisyyttä, oma-aloitteisuutta ja turvallista ajotapaa.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "Joustavat työvuorot",
+              "vapauden tehdä itsenäistä työtä",
+              "työvaatteet talon puolesta"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "**Mitä me tarjoamme?**",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "mailto:paljakka.alava@gmail.com?subject=Application for the Job - Taksinkuljettaja",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: mailto:paljakka.alava@gmail.com?subject=Application for the Job - Taksinkuljettaja",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1ffdb181-bcd5-4b0b-81cf-0eb667c8ced9/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/transportation-and-logistics/7.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-27 10:19:17",
+    "jobs": [
+      {
+        "id": "f521ebd6",
+        "job_id": "building-exterior-cleaner-helsinki-f521ebd6",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Building Exterior Cleaner",
+        "company": "IV Kymppi",
+        "job_category": "cleaning-and-facility-services",
+        "jobLocation": [
+          "Helsinki",
+          "Vantaa",
+          "Espoo"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "https://ivkymppi.fi/",
+        "jobapply_link": "https://ivkymppi.fi/",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+        "job_employer_email": "henri.mastiainen@ivkymppi.fi",
+        "job_employer_name": "Henri Mastiainen",
+        "job_employer_phone_no": "0504096620",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/cleaning-and-facility-services/building-exterior-cleaner-helsinki-f521ebd6",
+        "date_posted": "2026-12-26",
+        "date_expires": "2027-01-29",
+        "application_deadline": "2027-01-29",
+        "scraped_at": "2026-12-27 10:19:17",
+        "open_positions": 2,
+        "salary_range": "2,501–3,000 €/month",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "Daytime work",
+        "application_instructions": "Send a free-form job application and CV by email to henri.mastiainen@ivkymppi.fi with the subject line Työhakemus. Include information about yourself, any previous work experience, skills, and motivation for the position, as well as when you can start work.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Building Exterior Cleaner role at IV Kymppi. Join the team and build your career in Helsinki. Review the full job details and submit your application today.",
+        "description": "IV Kymppi is seeking full-time, permanent building exterior cleaners to join their team. The role involves primarily cleaning ventilation systems and ducts, measuring and adjusting air quality, performing various maintenance tasks such as filter replacements, and documenting and reporting work. The work is physically demanding, mobile, and mostly self-directed. Attention to detail, initiative, customer service orientation, and taking responsibility for the quality and timing of one's work are emphasized. Previous experience and specific training in the field are considered an advantage but not required. We provide thorough training and the opportunity to learn a new profession as a qualified HVAC specialist. The workplace is located in Helsinki's Malmi and work sites are spread across Uutuoma. Employees have access to a delivery van, which can be kept at home and used to travel directly to work sites. A B-license is required. Working time flexibility is provided through a working time bank. Compensation is based on skill and professional ability, with the possibility to influence your own earnings level through performance-based pay. Meals are reimbursed according to the taxpayer's guidelines, and we offer free leisure accident insurance as part of the employment relationship.",
+        "what_we_expect": [
+          "A B-license.",
+          "Ability to work independently.",
+          "Attention to detail.",
+          "Customer service orientation.",
+          "Responsibility for work quality and timing."
+        ],
+        "mandatory_qualifications": [
+          "B-ajokortti",
+          "Työturvallisuuskortin voi suorittaa työn ohessa"
+        ],
+        "preferred_qualifications": [
+          "Aikaisempi työkokemus",
+          "Alan koulutus",
+          "Nuohoojan pätevyys"
+        ],
+        "job_responsibilities": [
+          "Cleaning ventilation systems and ducts.",
+          "Measuring and adjusting air quality.",
+          "Performing maintenance tasks such as filter replacements.",
+          "Documenting and reporting work.",
+          "Maintaining attention to detail and taking responsibility for work quality and timing."
+        ],
+        "what_we_offer": [
+          "Free leisure accident insurance as part of the employment relationship.",
+          "Meal reimbursement according to the taxpayer's guidelines.",
+          "Opportunity to learn a new profession as a qualified HVAC specialist.",
+          "Thorough training provided.",
+          "Working time flexibility through a working time bank."
+        ],
+        "search_keywords": "building exterior cleaner, HVAC cleaner, ventilation system cleaner, maintenance worker, cleaning technician",
+        "field_evidence": {
+          "title": {
+            "value": "IV-puhdistaja",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: IV-puhdistaja",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "IV Kymppi",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: IV Kymppi",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki",
+              "Vantaa",
+              "Espoo"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Helsinki', 'Vantaa', 'Espoo']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "2,501–3,000 €/month",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured salary_range: 2,501–3,000 €/month",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 2,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 2",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-29",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-29",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Haemme IV Kympin tiimiin ilmanvaihtojärjestelmien puhdistajia vakituiseen ja kokoaikaiseen työsuhteeseen.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Daytime work",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "unverified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "B-ajokortti",
+              "Työturvallisuuskortin voi suorittaa työn ohessa",
+              "Aikaisempi työkokemus",
+              "Alan koulutus",
+              "Nuohoojan pätevyys"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Aikaisempi työkokemus ja alan koulutus katsotaan eduksi, mutta niitä ei edellytetä hakijoilta. Perehdytämme ja koulutamme sinut työtehtäviin huolella. Tarjoamme mahdollisuuden oppia uusi ammatti ja ke",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "B-ajokortti",
+              "Työturvallisuuskortin voi suorittaa työn ohessa"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Toimistomme sijaitsee Helsingin Malmilla ja työkohteet eri puolilla Uuttamaata. Työntekijöillä on käytössä pakettiauto, jota on mahdollista pitää kotona ja kulkea suoraan työkohteisiin. Työssä vaadita",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Aikaisempi työkokemus",
+              "Alan koulutus",
+              "Nuohoojan pätevyys"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Aikaisempi työkokemus ja alan koulutus katsotaan eduksi, mutta niitä ei edellytetä hakijoilta. Perehdytämme ja koulutamme sinut työtehtäviin huolella. Tarjoamme mahdollisuuden oppia uusi ammatti ja ke",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Työsuhde-etuna vapaa-ajan tapaturmavakuutus",
+              "Ateriakorvaus verottajan ohjeen mukaan"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Aikaisempi työkokemus ja alan koulutus katsotaan eduksi, mutta niitä ei edellytetä hakijoilta. Perehdytämme ja koulutamme sinut työtehtäviin huolella. Tarjoamme mahdollisuuden oppia uusi ammatti ja ke",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://ivkymppi.fi/",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://ivkymppi.fi/",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/da1cf4d1-5350-42e9-8908-18839b49ec9f/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/cleaning-and-facility-services/11.png"
+      }
+    ]
   }
 ]
