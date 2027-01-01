@@ -628817,6 +628817,217 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/wellness-and-beauty-care/16.png"
+      },
+      {
+        "id": "cfb01d49",
+        "job_id": "unit-leader-helsinki-cfb01d49",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Unit Leader",
+        "company": "Rajavartiolaitos",
+        "job_category": "law-and-legal-services",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "Helsinki, Uusimaa",
+        "employer_portal_link": "https://valtiolle.fi/fi/tyopaikat/yksikon-paallikko-rajavartioylitarkastaja-27653/",
+        "jobapply_link": "https://rekry.valtiolle.fi/portal/candidate/application/27653?portalId=rekryfi",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/130539cd-fdce-4736-8d91-57127fe060b9/en",
+        "job_employer_email": "sanna.palo@raja.fi",
+        "job_employer_name": "Sanna Palo",
+        "job_employer_phone_no": "0295421601",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/law-and-legal-services/unit-leader-helsinki-cfb01d49",
+        "date_posted": "2026-12-28",
+        "date_expires": "2027-01-25",
+        "application_deadline": "2027-01-25T16:15:00+02:00",
+        "scraped_at": "2026-12-28 23:05:02",
+        "open_positions": 1,
+        "salary_range": "Kts. palkan perusteet kohdasta - Tehtävän muut tiedot EUR",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Public service relationship",
+        "duration_of_temporary": "",
+        "working_hours": "Weekdays",
+        "application_instructions": "",
+        "language_requirements": [
+          "Finnish",
+          "Swedish",
+          "English"
+        ],
+        "meta_description": "Rajavartiolaitos is hiring a Unit Leader in Helsinki. Explore the job responsibilities, benefits, and apply today. View the full listing for requirements and details.",
+        "description": "The Finnish Defence Authority's Executive Directorate is seeking a Unit Leader for a permanent military inspector position. The role involves leading, monitoring, and developing the unit's operations, ensuring operational success, managing personnel, and maintaining collaboration with stakeholders. The unit provides legal support to the Finnish Defence Authority, handling matters related to military responsibility, war crimes, disciplinary proceedings, and compensation issues. It also addresses legal matters concerning freedom of speech, data protection, cybersecurity, and environmental law. The position is based in Helsinki, Uusimaa, and requires proficiency in Finnish, Swedish, and English. The successful candidate will play a key role in shaping the unit's strategic direction and ensuring its effectiveness in a dynamic legal environment.",
+        "what_we_expect": [
+          "Leadership responsibilities for the unit's operations.",
+          "Accountability for the unit's operational success.",
+          "Staff management.",
+          "Stakeholder collaboration and communication."
+        ],
+        "mandatory_qualifications": [
+          "Leadership responsibilities for the unit's operations.",
+          "Accountability for the unit's operational success.",
+          "Staff management.",
+          "Stakeholder collaboration and communication."
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "The Unit Leader will lead, monitor, and develop the unit's operations.",
+          "The role involves ensuring the unit's operational success and managing personnel.",
+          "The candidate will be responsible for stakeholder collaboration and communication.",
+          "The Unit Leader will provide legal support in areas such as military responsibility, war crimes, and disciplinary proceedings.",
+          "The position requires handling legal matters related to freedom of speech, data protection, cybersecurity, and environmental law."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "military inspector, legal support, unit leader, Finnish Defence Authority, Helsinki",
+        "field_evidence": {
+          "title": {
+            "value": "Yksikön päällikkö, rajavartioylitarkastaja",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Yksikön päällikkö, rajavartioylitarkastaja",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/yksikon-paallikko-rajavartioylitarkastaja-27653/",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Rajavartiolaitos",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Rajavartiolaitos",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/yksikon-paallikko-rajavartioylitarkastaja-27653/",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured jobLocation: ['Helsinki']",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/yksikon-paallikko-rajavartioylitarkastaja-27653/",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Helsinki, Uusimaa",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Helsinki, Uusimaa",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/yksikon-paallikko-rajavartioylitarkastaja-27653/",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "Kts. palkan perusteet kohdasta - Tehtävän muut tiedot EUR",
+            "source": "employer_portal",
+            "supporting_text": "JSON-LD baseSalary: Kts. palkan perusteet kohdasta - Tehtävän muut tiedot EUR",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/yksikon-paallikko-rajavartioylitarkastaja-27653/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Sisäministeriöön sijoitettu Rajavartiolaitoksen esikunta hakee yksikön päällikköä rajavartioylitarkastajan virkaan. Rajavartiolaitoksen yhteisiin kuuluvan viran sijoituspaikkana on Rajavartiolaitoksen",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/130539cd-fdce-4736-8d91-57127fe060b9/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-25T16:15:00+02:00",
+            "source": "employer_portal",
+            "supporting_text": "Hakuaika päättyy 25.1.2027 klo 16:15",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/yksikon-paallikko-rajavartioylitarkastaja-27653/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/130539cd-fdce-4736-8d91-57127fe060b9/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/130539cd-fdce-4736-8d91-57127fe060b9/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Public service relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Public service relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/130539cd-fdce-4736-8d91-57127fe060b9/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Weekdays",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/yksikon-paallikko-rajavartioylitarkastaja-27653/",
+            "verification_status": "unverified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish",
+              "Swedish",
+              "English"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish', 'Swedish', 'English']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/130539cd-fdce-4736-8d91-57127fe060b9/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Leadership responsibilities for the unit's operations",
+              "Accountability for the unit's operational success",
+              "Staff management",
+              "Stakeholder collaboration and communication"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/yksikon-paallikko-rajavartioylitarkastaja-27653/",
+            "verification_status": "unverified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Leadership responsibilities for the unit's operations",
+              "Accountability for the unit's operational success",
+              "Staff management",
+              "Stakeholder collaboration and communication"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/yksikon-paallikko-rajavartioylitarkastaja-27653/",
+            "verification_status": "unverified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://rekry.valtiolle.fi/portal/candidate/application/27653?portalId=rekryfi",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://rekry.valtiolle.fi/portal/candidate/application/27653?portalId=rekryfi",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/yksikon-paallikko-rajavartioylitarkastaja-27653/",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/law-and-legal-services/9.png"
       }
     ]
   },
@@ -653522,6 +653733,220 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/installation-and-maintenance/24.png"
+      },
+      {
+        "id": "b741ca23",
+        "job_id": "house-builder-seinäjoki-b741ca23",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "House Builder",
+        "company": "TaitoRent Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Seinäjoki"
+        ],
+        "jobRegions": [
+          "South Ostrobothnia"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://taitorent.likeit.fi/apply/3697572",
+        "jobapply_link": "http://taitorent.likeit.fi/apply/3697572",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+        "job_employer_email": "manu@taitorent.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "0442488944",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/house-builder-seinäjoki-b741ca23",
+        "date_posted": "2026-12-28",
+        "date_expires": "2027-01-10",
+        "application_deadline": "2027-01-10",
+        "scraped_at": "2026-12-29 06:29:49",
+        "open_positions": 2,
+        "salary_range": "14-18 €/h",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "1 - 3 months",
+        "working_hours": "",
+        "application_instructions": "Hakemuksen täyttäminen kestää vain 2 minuuttia. Hakijoita haastatellaan sekä töitä aloitellaan jo hakuaikana, joten lähetä hakemus pikimmiten!",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at TaitoRent Oy as a House Builder in Seinäjoki. Learn more about the role and apply now. View key responsibilities and requirements.",
+        "description": "TaitoRent Oy is seeking house builders for a project in Seinäjoki. The role involves a variety of tasks including moving materials and equipment, as well as following instructions from project management on construction site activities. The work is highly varied, making problem-solving skills and flexibility across different tasks essential. The project is expected to last approximately 1-3 months, with work starting immediately. Candidates must have experience in construction tasks, the ability to work independently and read site drawings, a valid safety certificate, and a meticulous, responsible, and professional work attitude. The position offers modern equipment and tools, support from a professional team, opportunities to showcase your skills and advance your career, and a fair salary based on your experience and skills (starting at 14-18 €/h).",
+        "what_we_expect": [
+          "Experience in construction tasks.",
+          "Ability to work independently and read site drawings.",
+          "Valid safety certificate.",
+          "Meticulous, responsible, and professional work attitude."
+        ],
+        "mandatory_qualifications": [
+          "Kokemusta rakennusalan työtehtävistä",
+          "Kykyä työskennellä itsenäisesti ja lukea työmaapiirustuksia",
+          "Voimassa olevaa työturvallisuuskorttia",
+          "Huolellista, vastuullista ja ammattimaista työotetta"
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Moving materials and equipment.",
+          "Following instructions from project management on construction site activities.",
+          "Performing a variety of tasks on the construction site."
+        ],
+        "what_we_offer": [
+          "Modern equipment and tools.",
+          "Support from a professional team.",
+          "Opportunities to showcase your skills and advance your career.",
+          "Fair salary based on your experience and skills (starting at 14-18 €/h)."
+        ],
+        "search_keywords": "house builder construction site materials handling",
+        "field_evidence": {
+          "title": {
+            "value": "Rakennustyöntekijä, täytä 2 min pikahakemus!",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Rakennustyöntekijä, täytä 2 min pikahakemus!",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "TaitoRent Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: TaitoRent Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Seinäjoki"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Seinäjoki']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "14-18 €/h",
+            "source": "board_written_description",
+            "supporting_text": "Reilun palkkauksen kokemuksesi ja osaamisesi mukaan (alkuun 14-18 €/h)",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 2,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 2",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-10",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-10",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "1 - 3 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 1 - 3 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Kokemusta rakennusalan työtehtävistä",
+              "Kykyä työskennellä itsenäisesti ja lukea työmaapiirustuksia",
+              "Voimassa olevaa työturvallisuuskorttia",
+              "Huolellista, vastuullista ja ammattimaista työotetta"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Kokemusta rakennusalan työtehtävistä",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Kokemusta rakennusalan työtehtävistä",
+              "Kykyä työskennellä itsenäisesti ja lukea työmaapiirustuksia",
+              "Voimassa olevaa työturvallisuuskorttia",
+              "Huolellista, vastuullista ja ammattimaista työotetta"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Kokemusta rakennusalan työtehtävistä",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "Nykyaikaisen kaluston ja laadukkaat työvälineet",
+              "Ammattitaitoisen työyhteisön tuen",
+              "Mahdollisuuden näyttää osaamisesi ja edetä urallasi"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Tarjoamme sinulle:",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "http://taitorent.likeit.fi/apply/3697572",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://taitorent.likeit.fi/apply/3697572",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0f6e1695-1ebf-4841-b7f9-23ea3ab68dd4/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/29.png"
       }
     ]
   },
@@ -663262,6 +663687,211 @@
         ],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/7.png"
+      },
+      {
+        "id": "c420a452",
+        "job_id": "coordinator-oulu-c420a452",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Coordinator",
+        "company": "Diakonissalaitos",
+        "job_category": "other",
+        "jobLocation": [
+          "Oulu"
+        ],
+        "jobRegions": [
+          "North Ostrobothnia"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "https://www.jobly.fi/node/2824952/apply-external",
+        "jobLink": "https://www.jobly.fi/tyopaikka/koordinaattori-diakonissalaitokselle-2824952",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/other/coordinator-oulu-c420a452",
+        "date_posted": "2026-12-29",
+        "date_expires": "2027-02-27",
+        "application_deadline": "2027-02-27T00:00:00+02:00",
+        "scraped_at": "2026-12-29 09:25:16",
+        "open_positions": null,
+        "salary_range": "3300-3600 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "",
+        "language_requirements": [],
+        "meta_description": "Start your next job as a Coordinator at Diakonissalaitos. Great opportunity in Oulu — apply now to review the key duties, expectations, and full job details.",
+        "description": "Diakonissalaitos is seeking a Coordinator for a temporary position from 1.2.2027 to 30.4.2027. The role is full-time and will initially be filled on a three-month fixed-term basis. The temporary nature of the position is due to the comprehensive operations and resources of Diakonissalaitos, which require ongoing assessment of staffing needs. The Coordinator will work on a joint ESR+ funded project between Diakonissalaitos and Oulu City, aiming to strengthen the participation, functionality, and opportunities for 18–29-year-olds facing mental health and/or substance use challenges to progress towards education and working life. The project combines low-threshold individual support, small-group work, and practical engagement, while developing a multi-faceted model to support individual progress and prevent service breaks. The Coordinator’s role will last from 1.2.2027 to 30.9.2027.",
+        "what_we_expect": [
+          "Relevant higher education degree (e.g. Social worker AMK, community educator AMK, nurse AMK, or other suitable field).",
+          "Strong experience in working with young people facing substance use and mental health challenges.",
+          "Deep understanding of the impact of substance use and mental health challenges on young people’s functionality, participation, and work readiness.",
+          "Skills in planning and guiding group activities.",
+          "Experience or skills in seeking or entering employment."
+        ],
+        "mandatory_qualifications": [
+          "soveltuvaa korkeakoulututkintoa (esim. sosionomi AMK, yhteisöpedagogi AMK, sairaanhoitaja AMK tai muun soveltuvan alan tutkinto"
+        ],
+        "preferred_qualifications": [
+          "Experience in working with young people facing substance use and mental health challenges.",
+          "Experience or skills in seeking or entering employment.",
+          "Experience in project coordination and reporting.",
+          "Knowledge of Oulu service network."
+        ],
+        "job_responsibilities": [
+          "Identifying and engaging young people facing substance use and mental health challenges through outreach and collaboration.",
+          "Providing intensive, ongoing, and supportive individual work to strengthen the young people’s functionality, daily life management, and readiness to progress towards education and working life.",
+          "Designing, developing, and implementing the project’s small-group activities.",
+          "Documenting, monitoring, and reporting on the project’s activities.",
+          "Developing initiatives that support youth participation and work readiness in collaboration with the project team."
+        ],
+        "what_we_offer": [
+          "Opportunity to work on a joint ESR+ funded project between Diakonissalaitos and Oulu City.",
+          "Collaboration with a multidisciplinary team and external partners.",
+          "Support for young people facing substance use and mental health challenges.",
+          "Development of a multi-faceted model to support individual progress and prevent service breaks."
+        ],
+        "search_keywords": "Coordinator Diakonissalaitos Oulu other",
+        "field_evidence": {
+          "title": {
+            "value": "Koordinaattori Diakonissalaitokselle",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Koordinaattori Diakonissalaitokselle",
+            "source_url": "https://www.jobly.fi/tyopaikka/koordinaattori-diakonissalaitokselle-2824952",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Diakonissalaitos",
+            "source": "board_structured_data",
+            "supporting_text": "Diakonissalaitos on työntekijöidensä kokonaisvaltaista hyvinvointia tukeva työpaikka. Rakennamme yhdessä arvostavaa ja yhdenvertaista työkulttuuria, jossa jokaisella on mahdollisuus kehittyä.",
+            "source_url": "https://www.jobly.fi/tyopaikka/koordinaattori-diakonissalaitokselle-2824952",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Oulu"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Uusi suunta on Diakonissalaitoksen ja Oulun kaupungin yhteinen ESR+ -rahoitteinen hanke, jonka tavoitteena on vahvistaa mielenterveys- ja/tai päihdehaasteita kokevien 18–29-vuotiaiden nuorten aikuiste",
+            "source_url": "https://www.jobly.fi/tyopaikka/koordinaattori-diakonissalaitokselle-2824952",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "3300-3600 €/kk",
+            "source": "board_written_description",
+            "supporting_text": "sopimuspalkan 3300-3600 €/kk sekä työehdot yksityisen sosiaalipalvelualan työehtosopimuksen mukaisesti",
+            "source_url": "https://www.jobly.fi/tyopaikka/koordinaattori-diakonissalaitokselle-2824952",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": null,
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_deadline": {
+            "value": "2027-02-27T00:00:00+02:00",
+            "source": "board_written_description",
+            "supporting_text": "Hakuaika päättyy 06.01.2027",
+            "source_url": "https://www.jobly.fi/tyopaikka/koordinaattori-diakonissalaitokselle-2824952",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme koordinaattoria ajalle 1.2.2027-30.4.2027. Tehtävä on kokoaikainen ja se täytetään alkuvaiheessa kolmen kuukauden määräaikaisuutena. Määräaikaisuuden perusteena on Diakonissalaitoksen toiminna",
+            "source_url": "https://www.jobly.fi/tyopaikka/koordinaattori-diakonissalaitokselle-2824952",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme koordinaattoria ajalle 1.2.2027-30.4.2027. Tehtävä on kokoaikainen ja se täytetään alkuvaiheessa kolmen kuukauden määräaikaisuutena. Määräaikaisuuden perusteena on Diakonissalaitoksen toiminna",
+            "source_url": "https://www.jobly.fi/tyopaikka/koordinaattori-diakonissalaitokselle-2824952",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "soveltuvaa korkeakoulututkintoa (esim. sosionomi AMK, yhteisöpedagogi AMK, sairaanhoitaja AMK tai muun soveltuvan alan tutkinto"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "soveltuvaa korkeakoulututkintoa (esim. sosionomi AMK, yhteisöpedagogi AMK, sairaanhoitaja AMK tai muun soveltuvan alan tutkinto)",
+            "source_url": "https://www.jobly.fi/tyopaikka/koordinaattori-diakonissalaitokselle-2824952",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "soveltuvaa korkeakoulututkintoa (esim. sosionomi AMK, yhteisöpedagogi AMK, sairaanhoitaja AMK tai muun soveltuvan alan tutkinto"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "soveltuvaa korkeakoulututkintoa (esim. sosionomi AMK, yhteisöpedagogi AMK, sairaanhoitaja AMK tai muun soveltuvan alan tutkinto)",
+            "source_url": "https://www.jobly.fi/tyopaikka/koordinaattori-diakonissalaitokselle-2824952",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://www.jobly.fi/node/2824952/apply-external",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://www.jobly.fi/node/2824952/apply-external",
+            "source_url": "https://www.jobly.fi/tyopaikka/koordinaattori-diakonissalaitokselle-2824952",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/14.png"
       }
     ]
   },
@@ -673381,6 +674011,225 @@
   },
 
   {
+    "scrape_timestamp": "2026-12-29 12:15:26",
+    "jobs": [
+      {
+        "id": "e3e24ed7",
+        "job_id": "hvac-installer-laitila-e3e24ed7",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "HVAC Installer",
+        "company": "Wulff Works Satakunta Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Laitila"
+        ],
+        "jobRegions": [
+          "Southwest Finland"
+        ],
+        "workplace_address": "Laitila, Varsinais-Suomi",
+        "employer_portal_link": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+        "jobapply_link": "https://wulffworks.likeit.fi/jsp/duuni/Application.jsp?id=0®ister=1&advertId=68257561",
+        "jobLink": "https://www.jobly.fi/tyopaikka/ilmalampopumppu-asentaja-laitila-2825177",
+        "job_employer_email": "ella.viitanen@wulff.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/hvac-installer-laitila-e3e24ed7",
+        "date_posted": "2026-12-29",
+        "date_expires": "2027-01-17",
+        "application_deadline": "2027-01-17T23:59:00+02:00",
+        "scraped_at": "2026-12-29 12:15:26",
+        "open_positions": 2,
+        "salary_range": "3 000–3 500 €/kk osaamisen ja kokemuksen mukaan",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "",
+        "language_requirements": [],
+        "meta_description": "Apply now for a HVAC Installer role at Wulff Works Satakunta Oy. Join the team and build your career in Laitila. Review the full job details and submit your application today.",
+        "description": "Wulff Works Satakunta Oy is seeking a qualified HVAC installer for a permanent full-time position in Laitila. The role involves installing and maintaining HVAC systems, with opportunities to work on various related tasks within a professional team. The ideal candidate will have prior experience in HVAC installation, preferably with at least ten successful projects completed, and the ability to work independently and responsibly. We value a customer-focused approach, attention to detail, and a willingness to learn and expand skills into other areas of the HVAC field. The position offers a stable and full-time employment relationship with diverse responsibilities and the chance to develop your expertise within a skilled team.",
+        "what_we_expect": [
+          "Prior experience in HVAC installation, preferably with at least ten successful projects completed.",
+          "Ability to work independently and responsibly.",
+          "Customer-focused approach and attention to detail."
+        ],
+        "mandatory_qualifications": [
+          "Aikaisempaa kokemusta ilmalämpöpumppujen asennuksista, mielellään vähintään kymmeniä toteutettuja asennuksia",
+          "Kykyä työskennellä itsenäisesti ja vastuullisesti",
+          "Asiakaslähtöistä ja huolellista työotetta",
+          "Hyviä yhteistyötaitoja ja halua toimia osana tiimiä"
+        ],
+        "preferred_qualifications": [
+          "Motivaatiota oppia ja tehdä myös muita ilmanvaihtoalan töitä"
+        ],
+        "job_responsibilities": [
+          "Installing and maintaining HVAC systems.",
+          "Working on various HVAC-related tasks within a professional team.",
+          "Collaborating with colleagues to ensure quality and efficiency."
+        ],
+        "what_we_offer": [
+          "Stable and full-time employment relationship.",
+          "Diverse responsibilities and opportunities for professional development.",
+          "Work within a skilled and experienced team."
+        ],
+        "search_keywords": "HVAC Installer, HVAC Installation, HVAC Maintenance, HVAC Technician, HVAC Installer Laitila, HVAC Installer Finland",
+        "field_evidence": {
+          "title": {
+            "value": "Ilmalämpöpumppu-asentaja, Laitila",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Ilmalämpöpumppu-asentaja, Laitila",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Wulff Works Satakunta Oy",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Wulff Works Satakunta Oy",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "jobLocation": {
+            "value": [
+              "Laitila"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured jobLocation: ['Laitila']",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workplace_address": {
+            "value": "Laitila, Varsinais-Suomi",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Laitila, Varsinais-Suomi",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "3 000–3 500 €/kk osaamisen ja kokemuksen mukaan",
+            "source": "employer_portal",
+            "supporting_text": "Palkka 3 000–3 500 €/kk osaamisen ja kokemuksen mukaan.",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 2,
+            "source": "board_written_description",
+            "supporting_text": "Paikkoja haussa: 2",
+            "source_url": "https://www.jobly.fi/tyopaikka/ilmalampopumppu-asentaja-laitila-2825177",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-17T23:59:00+02:00",
+            "source": "employer_portal",
+            "supporting_text": "Haku päättyy: 17.01.2027 23:59",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "employer_portal",
+            "supporting_text": "employmentType: FULL_TIME",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "employer_portal",
+            "supporting_text": "Vakituinen ja kokoaikainen työsuhde.",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "unverified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Aikaisempaa kokemusta ilmalämpöpumppujen asennuksista, mielellään vähintään kymmeniä toteutettuja asennuksia",
+              "Kykyä työskennellä itsenäisesti ja vastuullisesti",
+              "Asiakaslähtöistä ja huolellista työotetta",
+              "Hyviä yhteistyötaitoja ja halua toimia osana tiimiä",
+              "Motivaatiota oppia ja tehdä myös muita ilmanvaihtoalan töitä"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Aikaisempaa kokemusta ilmalämpöpumppujen asennuksista, mielellään vähintään kymmeniä toteutettuja asennuksia.",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Aikaisempaa kokemusta ilmalämpöpumppujen asennuksista, mielellään vähintään kymmeniä toteutettuja asennuksia",
+              "Kykyä työskennellä itsenäisesti ja vastuullisesti",
+              "Asiakaslähtöistä ja huolellista työotetta",
+              "Hyviä yhteistyötaitoja ja halua toimia osana tiimiä"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Aikaisempaa kokemusta ilmalämpöpumppujen asennuksista, mielellään vähintään kymmeniä toteutettuja asennuksia.",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Motivaatiota oppia ja tehdä myös muita ilmanvaihtoalan töitä"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Motivaatiota oppia ja tehdä myös muita ilmanvaihtoalan töitä.",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Vakituinen ja kokoaikainen työsuhde",
+              "Monipuolisia työtehtäviä ILP-asennusten ja muiden IV-töiden parissa",
+              "Ammattitaitoisen työyhteisön ja mahdollisuuden kehittää omaa osaamistasi"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Tarjoamme sinulle:",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://wulffworks.likeit.fi/jsp/duuni/Application.jsp?id=0®ister=1&advertId=68257561",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://wulffworks.likeit.fi/jsp/duuni/Application.jsp?id=0®ister=1&advertId=68257561",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/68257561/",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/installation-and-maintenance/23.png"
+      }
+    ]
+  },
+
+  {
     "scrape_timestamp": "2026-12-29 13:33:30",
     "jobs": [
       {
@@ -681247,6 +682096,234 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/industry-manufacturing-and-production/18.png"
+      },
+      {
+        "id": "e14bd6e7",
+        "job_id": "clinical-nurse-pulmonary-and-nutritional-surgery-department-helsinki-e14bd6e7",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Clinical Nurse - Pulmonary and Nutritional Surgery Department",
+        "company": "Hus",
+        "job_category": "other",
+        "jobLocation": [
+          "Helsinki",
+          "Uusimaa"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "https://www.jobly.fi/node/2818349/apply-external",
+        "jobLink": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "0504272518, 0504639518, 0404825115",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/other/clinical-nurse-pulmonary-and-nutritional-surgery-department-helsinki-e14bd6e7",
+        "date_posted": "2026-12-29",
+        "date_expires": "2027-02-13",
+        "application_deadline": "2027-02-13",
+        "scraped_at": "2026-12-29 15:03:03",
+        "open_positions": null,
+        "salary_range": "3003,00 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Lähetä hakemus pian! Kerro osaamisestasi laajasti. Panosta hyvään hakemukseen ja CV:hen.",
+        "language_requirements": [],
+        "meta_description": "Get started in a new job as a Clinical Nurse - Pulmonary and Nutritional Surgery Department at HUS in Helsinki. Check the requirements and apply today. Explore the full role overview and application link.",
+        "description": "HUS, located in Helsinki, Uusimaa, is seeking a Clinical Nurse for a permanent full-time position in an exciting specialized field. The role involves caring for patients who have undergone surgical procedures on the chest and upper abdomen, working as part of a multidisciplinary team to provide comprehensive patient care and various interventions. Responsibilities include managing pleural and drainages, administering different nutritional and medication therapies, and utilizing diverse pain management methods and medical equipment. The work environment is supportive and patient-centered, guided by HUS values: respect, leadership, and equality. Shifts are on a three-shift basis, emphasizing collaboration with other specialty areas. The position offers opportunities for professional growth, a supportive and experienced team, personalized training, and a mentorship program. Additionally, there is influence over shift planning through collective design. The role also includes benefits such as the E-pass (travel, sports, and cultural benefits).",
+        "what_we_expect": [
+          "Experience in surgical nursing.",
+          "Strong teamwork and communication skills.",
+          "Willingness to learn and develop one's own skills.",
+          "Ability to work in changing situations."
+        ],
+        "mandatory_qualifications": [
+          "Lähihoitajan tutkinto tai perushoitajan tutkinto",
+          "asiakas- ja potilastiloissa työskentelevältä tartuntatautilain mukaista rokotussuojaa",
+          "terveydenhuollon toimintayksiköissä työskentelevältä terveydentilan selvitystä keuhkotuberkuloosista"
+        ],
+        "preferred_qualifications": [
+          "Kokemusta kirurgisesta hoitotyöstä",
+          "Hyvät yhteistyö- ja vuorovaikutustaidot",
+          "Halua oppia uutta ja kehittää omaa osaamistaan",
+          "Kykyä toimia muuttuvissa tilanteissa"
+        ],
+        "job_responsibilities": [
+          "Caring for patients who have undergone surgical procedures on the chest and upper abdomen.",
+          "Working as part of a multidisciplinary team to provide comprehensive patient care and various interventions.",
+          "Managing pleural and drainages.",
+          "Administering different nutritional and medication therapies.",
+          "Utilizing diverse pain management methods and medical equipment."
+        ],
+        "what_we_offer": [
+          "Opportunity to develop as a specialist in pulmonary and nutritional surgery nursing.",
+          "Supportive and experienced team.",
+          "Personalized training and a mentorship program.",
+          "Influence over shift planning through collective design.",
+          "E-pass benefits (travel, sports, and cultural benefits)."
+        ],
+        "search_keywords": "Clinical Nurse, Pulmonary Surgery, Nutritional Surgery, HUS, Helsinki, Healthcare, Nursing, Multidisciplinary Team",
+        "field_evidence": {
+          "title": {
+            "value": "Lähihoitaja Keuhko- ja ruokatorvikirurgian osasto",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Lähihoitaja Keuhko- ja ruokatorvikirurgian osasto",
+            "source_url": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "HUS",
+            "source": "board_structured_data",
+            "supporting_text": "Teemme työtä suurella sydämellä, potilaan parhaaksi. Lisäksi arkeamme ohjaavat HUSin arvot: kohtaaminen, edelläkävijyys ja yhdenvertaisuus. Teemme kolmivuorotyötä, jossa korostuu moniammatillinen yhte",
+            "source_url": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki",
+              "Uusimaa"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Helsinki', 'Uusimaa']",
+            "source_url": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "3003,00 €/kk",
+            "source": "board_written_description",
+            "supporting_text": "Tehtäväkohtainen palkka on 3003,00 €/kk ja mahdolliset kokemus- ja muut lisät.",
+            "source_url": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": null,
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_deadline": {
+            "value": "2027-02-13",
+            "source": "board_structured_data",
+            "supporting_text": "Tule mukaan huippuporukkaan! Meilahden Tornisairaalan keuhko- ja ruokatorvikirurginen osasto etsii lähihoitajaa vakituiseen työhön mielenkiintoisen erikoisalan parissa. Aloitus on 11.1.2027 tai sopimu",
+            "source_url": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Kokoaikainen",
+            "source_url": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Lähihoitajan tutkinto tai perushoitajan tutkinto",
+              "asiakas- ja potilastiloissa työskentelevältä tartuntatautilain mukaista rokotussuojaa",
+              "terveydenhuollon toimintayksiköissä työskentelevältä terveydentilan selvitystä keuhkotuberkuloosista",
+              "Kokemusta kirurgisesta hoitotyöstä",
+              "Hyvät yhteistyö- ja vuorovaikutustaidot",
+              "Halua oppia uutta ja kehittää omaa osaamistaan",
+              "Kykyä toimia muuttuvissa tilanteissa"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Edellytämme asiakas- ja potilastiloissa työskentelevältä tartuntatautilain mukaista rokotussuojaa, ja terveydenhuollon toimintayksiköissä työskentelevältä terveydentilan selvitystä keuhkotuberkuloosis",
+            "source_url": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Lähihoitajan tutkinto tai perushoitajan tutkinto",
+              "asiakas- ja potilastiloissa työskentelevältä tartuntatautilain mukaista rokotussuojaa",
+              "terveydenhuollon toimintayksiköissä työskentelevältä terveydentilan selvitystä keuhkotuberkuloosista"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Edellytämme asiakas- ja potilastiloissa työskentelevältä tartuntatautilain mukaista rokotussuojaa, ja terveydenhuollon toimintayksiköissä työskentelevältä terveydentilan selvitystä keuhkotuberkuloosis",
+            "source_url": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Kokemusta kirurgisesta hoitotyöstä",
+              "Hyvät yhteistyö- ja vuorovaikutustaidot",
+              "Halua oppia uutta ja kehittää omaa osaamistaan",
+              "Kykyä toimia muuttuvissa tilanteissa"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Kokemusta kirurgisesta hoitotyöstä",
+            "source_url": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "E-passi (työmatka-, liikunta- ja kulttuurietu)",
+              "Räätälöidyn perehdytyksen ja henkilökohtaisen mentorin",
+              "Vaikutusmahdollisuuden työvuoroihin yhteisöllisen suunnittelun kautta",
+              "Mahdollisuuden kehittyä keuhko- ja ruokatorvikirurgisen hoitotyön ammattilaiseksi",
+              "Ystävällisen ja osaavan työyhteisön"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Me Sydän- ja keuhkokeskuksessa hoidamme sydän-, keuhko- sekä ruokatorvisairauksien potilaita. Vastaamme koko Suomen sydän- ja keuhkonsiirroista ja apupumppuohjelmasta sekä Viron sydänsiirto-ohjelmasta",
+            "source_url": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://www.jobly.fi/node/2818349/apply-external",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://www.jobly.fi/node/2818349/apply-external",
+            "source_url": "https://www.jobly.fi/tyopaikka/lahihoitaja-keuhko-ja-ruokatorvikirurgian-osasto-2818349",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/14.png"
       }
     ]
   },
