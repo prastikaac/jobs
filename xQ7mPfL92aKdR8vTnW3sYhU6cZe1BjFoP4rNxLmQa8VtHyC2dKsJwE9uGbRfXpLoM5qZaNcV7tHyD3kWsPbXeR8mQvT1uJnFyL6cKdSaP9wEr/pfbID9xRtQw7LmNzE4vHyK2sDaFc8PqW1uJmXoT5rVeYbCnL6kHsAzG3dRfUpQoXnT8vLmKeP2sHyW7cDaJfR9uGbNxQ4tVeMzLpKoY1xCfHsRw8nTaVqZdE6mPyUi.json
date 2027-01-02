@@ -743824,6 +743824,238 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/food-and-restaurant/25.png"
+      },
+      {
+        "id": "f49e97cd",
+        "job_id": "construction-scaffolder-turku-f49e97cd",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Construction Scaffolder",
+        "company": "Hyra Works Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Turku",
+          "lähialueille"
+        ],
+        "jobRegions": [
+          "Southwest Finland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://hyraworks.likeit.fi/apply/2648691",
+        "jobapply_link": "http://hyraworks.likeit.fi/apply/2648691",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+        "job_employer_email": "noora.pulkkinen@hyraworks.fi",
+        "job_employer_name": "Noora Pulkkinen",
+        "job_employer_phone_no": "+358503261985",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/construction-scaffolder-turku-f49e97cd",
+        "date_posted": "2026-12-29",
+        "date_expires": "2027-01-12",
+        "application_deadline": "2027-01-12",
+        "scraped_at": "2026-12-30 07:59:10",
+        "open_positions": 6,
+        "salary_range": "16-19€/h",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "over 12 months",
+        "working_hours": "",
+        "application_instructions": "Lähetä hakemuksesi palkkatoiveineen oheisen hakulinkin kautta tai soita. Kerro hakemuksessasi aiemmasta telineasennuskokemuksestasi ja siitä, milloin olet käytettävissä. Haastattelemme hakijoita jo hakuaikana.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Construction Scaffolder at Hyra Works Oy. Great opportunity in Turku — apply now to review the key duties, expectations, and full job details.",
+        "description": "Hyra Works Oy is seeking experienced scaffolders for temporary positions in Turku and surrounding areas. The role involves erecting, modifying, and dismantling scaffolding, as well as installing safety covers. Work sites vary across construction sites, industrial facilities, and shipyards, with tasks determined by your skills and the project's needs. We expect you to have prior experience in scaffolding installation, be comfortable working at heights, and maintain a safe and meticulous work attitude. A good physical condition, teamwork skills, and reliability are also required. A valid safety certificate must be in place before starting work. A driver's license and access to a personal vehicle will facilitate travel to different work sites. Experience with safety cover installation is considered an advantage. The position offers competitive pay of 16-19€ per hour, diverse scaffolding tasks in various work environments, support from a skilled team, and opportunities to develop your professional skills.",
+        "what_we_expect": [
+          "Prior experience in scaffolding installation.",
+          "Ability to work at heights.",
+          "Safe and meticulous work attitude.",
+          "Good physical condition.",
+          "Teamwork skills and reliability."
+        ],
+        "mandatory_qualifications": [
+          "Aikaisempaa kokemusta telineasennuksista",
+          "Valmiutta korkealla työskentelyyn",
+          "Huolellista ja turvallista työotetta",
+          "Voimassa olevaa työturvallisuuskorttia ennen töiden aloitusta",
+          "Hyvää fyysistä kuntoa",
+          "Tiimityötaitoja ja luotettavuutta"
+        ],
+        "preferred_qualifications": [
+          "Ajokortti ja oman auton käyttömahdollisuus",
+          "Kokemus sääsuojien asentamisesta"
+        ],
+        "job_responsibilities": [
+          "Erecting, modifying, and dismantling scaffolding.",
+          "Installing safety covers.",
+          "Working at heights with a safe and meticulous attitude.",
+          "Collaborating as part of an installation team.",
+          "Maintaining a good physical condition and reliability."
+        ],
+        "what_we_offer": [
+          "Diverse scaffolding tasks in various work environments.",
+          "Support from a skilled team.",
+          "Opportunities to develop professional skills."
+        ],
+        "search_keywords": "scaffolding, construction, temporary, Turku, scaffolder, safety, installation",
+        "field_evidence": {
+          "title": {
+            "value": "Telineasentaja",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Telineasentaja",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Hyra Works Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Hyra Works Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Turku",
+              "lähialueille"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Haemme telineasentajia Turkuun ja lähialueille",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "16-19€/h",
+            "source": "board_written_description",
+            "supporting_text": "Palkkaus: 16-19€/h",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 6,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 6",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-12",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-12",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "over 12 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: over 12 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Aikaisempaa kokemusta telineasennuksista",
+              "Valmiutta korkealla työskentelyyn",
+              "Huolellista ja turvallista työotetta",
+              "Voimassa olevaa työturvallisuuskorttia ennen töiden aloitusta",
+              "Hyvää fyysistä kuntoa",
+              "Tiimityötaitoja ja luotettavuutta",
+              "Ajokortti ja oman auton käyttömahdollisuus",
+              "Kokemus sääsuojien asentamisesta"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Ajokortti ja oman auton käyttömahdollisuus helpottavat kulkemista vaihtuville työmaille. Kokemus sääsuojien asentamisesta katsotaan eduksi.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Aikaisempaa kokemusta telineasennuksista",
+              "Valmiutta korkealla työskentelyyn",
+              "Huolellista ja turvallista työotetta",
+              "Voimassa olevaa työturvallisuuskorttia ennen töiden aloitusta",
+              "Hyvää fyysistä kuntoa",
+              "Tiimityötaitoja ja luotettavuutta"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Toivomme sinulta aikaisempaa kokemusta telineasennuksista ja valmiutta työskennellä korkealla. Työskentelet turvallisesti, toimit sujuvasti osana asennusporukkaa ja hoidat oman osuutesi luotettavasti.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Ajokortti ja oman auton käyttömahdollisuus",
+              "Kokemus sääsuojien asentamisesta"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Ajokortti ja oman auton käyttömahdollisuus helpottavat kulkemista vaihtuville työmaille. Kokemus sääsuojien asentamisesta katsotaan eduksi.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Monipuolisia telineasennustehtäviä erilaisissa työkohteissa",
+              "Osaavan tiimin tuen",
+              "Mahdollisuuden kehittää ammattitaitoasi"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Tarjoamme sinulle:",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "http://hyraworks.likeit.fi/apply/2648691",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://hyraworks.likeit.fi/apply/2648691",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/378a2819-b96f-4e6c-91ae-efeaa555fe3c/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/19.png"
       }
     ]
   },
