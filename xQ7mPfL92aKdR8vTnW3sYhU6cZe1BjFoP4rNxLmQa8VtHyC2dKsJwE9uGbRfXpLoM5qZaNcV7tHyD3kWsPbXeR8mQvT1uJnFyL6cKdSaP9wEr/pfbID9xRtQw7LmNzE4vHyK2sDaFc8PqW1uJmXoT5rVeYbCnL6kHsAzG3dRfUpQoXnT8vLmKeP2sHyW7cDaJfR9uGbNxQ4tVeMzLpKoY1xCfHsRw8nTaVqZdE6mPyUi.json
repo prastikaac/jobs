@@ -791254,6 +791254,219 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/food-and-restaurant/15.png"
+      },
+      {
+        "id": "0cb05eb1",
+        "job_id": "disability-support-worker-helsinki-0cb05eb1",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Disability Support Worker",
+        "company": "Social-, hälsovårds- och räddningssektorn, Familje- och socialtjänster, Funktionshinderservice, Verksamhetscenter Octaven",
+        "job_category": "social-care-services",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "Lästmakarvägen 19, 00620, Helsingfors",
+        "employer_portal_link": "https://www.hel.fi/sv/lediga-jobb/lediga-jobb/sotepe-01-399-26",
+        "jobapply_link": "https://www.hel.fi/sv/foretag-och-arbete/ansok-tillstand-och-lokaler",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8bda3922-7daf-445b-9f7a-408736aaef9b/en",
+        "job_employer_email": "sotepe.monimuotoinen.rekrytointi@hel.fi",
+        "job_employer_name": "Pamela Sidorow",
+        "job_employer_phone_no": "09-31057871",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/social-care-services/disability-support-worker-helsinki-0cb05eb1",
+        "date_posted": "2026-12-30",
+        "date_expires": "2027-01-15",
+        "application_deadline": "2027-01-15T13:00:00+02:00",
+        "scraped_at": "2026-12-30 21:30:45",
+        "open_positions": 1,
+        "salary_range": "3107,23 €/mån",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "6 - 12 months",
+        "working_hours": "Daytime work",
+        "application_instructions": "",
+        "language_requirements": [
+          "Swedish"
+        ],
+        "meta_description": "Social-, hälsovårds- och räddningssektorn, Familje- och socialtjänster, Funktionshinderservice, Verksamhetscenter Octaven is looking for a Disability Support Worker in Helsinki. Don't miss this opportunity — apply today. Check the full job description, key tasks, and application details.",
+        "description": "Octaven's service unit at Lästmakarvägen 19 offers daytime activities for individuals with intellectual functional variations. The unit employs approximately 25 service staff in five base groups with different focuses. We are seeking a temporary supervisor to join our team of eight staff. As a supervisor, you will plan and implement activities within a group and develop meaningful content in the daily lives of the service staff. We work socially pedagogically, with a focus on the service staff's participation, self-determination, and freedom of choice. We place great value on personal suitability and appreciate a positive attitude, active listening to the service staff's needs, and the ability to work service-oriented. You are motivated by working with people, have a good demeanor, and an open attitude. You will primarily work in a base group that offers varied forms of employment, but also individually with individuals on the autism spectrum. You should be confident in yourself and your role and understand the meaning of low-impact interaction. The work also includes help and support in personal care. If you have experience or interest in learning about working with individuals with intellectual functional variations, you are the right person for us.",
+        "what_we_expect": [
+          "A positive attitude and active listening to the service staff's needs.",
+          "The ability to work service-oriented.",
+          "Confidence in yourself and your role.",
+          "Understanding of low-impact interaction.",
+          "Experience or interest in learning about working with individuals with intellectual functional variations."
+        ],
+        "mandatory_qualifications": [
+          "lämplig yrkeshögskoleexamen (till exempel socionom eller ergoterapeut) eller motsvarande tidigare examen på institutnivå",
+          "intyg över registrering hos Valvira"
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "You will plan and implement activities within a group.",
+          "You will develop meaningful content in the daily lives of the service staff.",
+          "You will work socially pedagogically with a focus on the service staff's participation, self-determination, and freedom of choice.",
+          "You will primarily work in a base group that offers varied forms of employment, but also individually with individuals on the autism spectrum.",
+          "You will provide help and support in personal care."
+        ],
+        "what_we_offer": [
+          "An interesting and varied job.",
+          "Extensive education and development opportunities.",
+          "A rental apartment at Auroraborg, where apartments are cheaper than market price and our employees' applications are prioritized.",
+          "Access to the Epass, Flex package, which includes benefits for sports, culture, business travel, and well-being.",
+          "A lunch benefit."
+        ],
+        "search_keywords": "disability support worker, social pedagogue, occupational therapist, service staff, autism support",
+        "field_evidence": {
+          "title": {
+            "value": "Handledare, Octavens verksamhetscenter",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Handledare, Octavens verksamhetscenter",
+            "source_url": "https://www.hel.fi/sv/lediga-jobb/lediga-jobb/sotepe-01-399-26",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Social-, hälsovårds- och räddningssektorn, Familje- och socialtjänster, Funktionshinderservice, Verksamhetscenter Octaven",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Social-, hälsovårds- och räddningssektorn, Familje- och socialtjänster, Funktionshinderservice, Verksamhetscenter Octaven",
+            "source_url": "https://www.hel.fi/sv/lediga-jobb/lediga-jobb/sotepe-01-399-26",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Helsinki']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8bda3922-7daf-445b-9f7a-408736aaef9b/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Lästmakarvägen 19, 00620, Helsingfors",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Lästmakarvägen 19, 00620, Helsingfors",
+            "source_url": "https://www.hel.fi/sv/lediga-jobb/lediga-jobb/sotepe-01-399-26",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "3107,23 €/mån",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured salary_range: 3107,23 €/mån",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8bda3922-7daf-445b-9f7a-408736aaef9b/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "employer_portal",
+            "supporting_text": "Personen som blir vald till tjänsten måste före arbetsförhållandet börjar presentera arbetsgivaren med ett bevis på drogtest.",
+            "source_url": "https://www.hel.fi/sv/lediga-jobb/lediga-jobb/sotepe-01-399-26",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-15T13:00:00+02:00",
+            "source": "employer_portal",
+            "supporting_text": "JSON-LD validThrough: 2027-01-15T13:00:00",
+            "source_url": "https://www.hel.fi/sv/lediga-jobb/lediga-jobb/sotepe-01-399-26",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8bda3922-7daf-445b-9f7a-408736aaef9b/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8bda3922-7daf-445b-9f7a-408736aaef9b/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8bda3922-7daf-445b-9f7a-408736aaef9b/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "6 - 12 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 6 - 12 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8bda3922-7daf-445b-9f7a-408736aaef9b/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "Daytime work",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://www.hel.fi/sv/lediga-jobb/lediga-jobb/sotepe-01-399-26",
+            "verification_status": "unverified"
+          },
+          "language_requirements": {
+            "value": [
+              "Swedish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Swedish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/8bda3922-7daf-445b-9f7a-408736aaef9b/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "lämplig yrkeshögskoleexamen (till exempel socionom eller ergoterapeut) eller motsvarande tidigare examen på institutnivå",
+              "intyg över registrering hos Valvira"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Behörighetsvillkoren för en handledare är lämplig yrkeshögskoleexamen (till exempel socionom eller ergoterapeut) eller motsvarande tidigare examen på institutnivå. Den sökande bör uppvisa ett intyg öv",
+            "source_url": "https://www.hel.fi/sv/lediga-jobb/lediga-jobb/sotepe-01-399-26",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "lämplig yrkeshögskoleexamen (till exempel socionom eller ergoterapeut) eller motsvarande tidigare examen på institutnivå",
+              "intyg över registrering hos Valvira"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Behörighetsvillkoren för en handledare är lämplig yrkeshögskoleexamen (till exempel socionom eller ergoterapeut) eller motsvarande tidigare examen på institutnivå. Den sökande bör uppvisa ett intyg öv",
+            "source_url": "https://www.hel.fi/sv/lediga-jobb/lediga-jobb/sotepe-01-399-26",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "Epassi Flex-paketet",
+              "lunchförmån",
+              "stadscykel",
+              "hyreslägenhet på Auroraborg"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Eftersom livet inte bara handlar om arbete, ser vi också till balansen mellan arbete och fritid. Du får tillgång till Epassi Flex-paketet, som inkluderar förmåner för motion, kultur, arbetsresor och v",
+            "source_url": "https://www.hel.fi/sv/lediga-jobb/lediga-jobb/sotepe-01-399-26",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://www.hel.fi/sv/foretag-och-arbete/ansok-tillstand-och-lokaler",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://www.hel.fi/sv/foretag-och-arbete/ansok-tillstand-och-lokaler",
+            "source_url": "https://www.hel.fi/sv/lediga-jobb/lediga-jobb/sotepe-01-399-26",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/social-care-services/17.png"
       }
     ]
   },
@@ -808001,6 +808214,250 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/other/12.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2026-12-31 01:49:47",
+    "jobs": [
+      {
+        "id": "dd9c9903",
+        "job_id": "registered-nurse-endoscopy-unit-espoo-dd9c9903",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Registered Nurse - Endoscopy Unit",
+        "company": "Hus",
+        "job_category": "other",
+        "jobLocation": [
+          "Espoo",
+          "Uusimaa"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "https://www.jobly.fi/node/2826235/apply-external",
+        "jobLink": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+        "job_employer_email": "",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/other/registered-nurse-endoscopy-unit-espoo-dd9c9903",
+        "date_posted": "2026-12-31",
+        "date_expires": "2027-03-01",
+        "application_deadline": "2027-03-01",
+        "scraped_at": "2026-12-31 01:49:47",
+        "open_positions": null,
+        "salary_range": "€3265,36 €/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Hae meille hakuajan loppuun mennessä.",
+        "language_requirements": [],
+        "meta_description": "A new job opportunity is available at HUS as a Registered Nurse - Endoscopy Unit in Espoo. Learn more about the role and apply now. View key responsibilities and requirements.",
+        "description": "HUS is seeking a registered nurse for a permanent full-time day position at Jorvin Hospital's Endoscopy Unit. If you are interested in performing specialized procedures and polyclinic nursing care, apply to join our team! The role involves providing patient care as part of a multidisciplinary team, conducting various endoscopic procedures such as gastroscopies, colonoscopies, and ERCP examinations. Most patients are treated electively, but we also perform emergency procedures. The unit specializes in treating gastrointestinal fistulas, removing foreign bodies, and managing nasogastric and PEG tubes, as well as expanding the esophagus. Some procedures are performed under anesthesia, and the unit has its own monitoring room. We also conduct colorectal cancer screening colonoscopies. We expect you to have experience in procedural or operating room settings, with a preference for experience in an endoscopy unit. You should demonstrate a meticulous and thorough work ethic, strong commitment to quality patient care, a positive and eager-to-learn attitude, and the ability to work independently and collaboratively in a multidisciplinary team.",
+        "what_we_expect": [
+          "A meticulous and thorough work ethic.",
+          "Strong commitment to quality patient care.",
+          "A positive and eager-to-learn attitude.",
+          "Ability to work independently and collaboratively in a multidisciplinary team."
+        ],
+        "mandatory_qualifications": [
+          "laillistettu sairaanhoitaja",
+          "kokemusta toimenpide- tai leikkaussalityöstä",
+          "tarkkaa ja huolellista työskentelyotetta",
+          "vahvaa sitoutumista laadukkaaseen potilashoitoon",
+          "hyvä fyysinen kunto",
+          "paineensietokyky",
+          "itsenäinen työote",
+          "hyvät yhteistyötaitoja",
+          "kyky toimia sujuvasti moniammatillisessa tiimissä"
+        ],
+        "preferred_qualifications": [
+          "osaamista endoskopiayksikössä työskentelystä",
+          "myönteinen, oppimishaluinen asenne",
+          "innokkuus kehittyä tehtävässä"
+        ],
+        "job_responsibilities": [
+          "Provide patient care as part of a multidisciplinary team.",
+          "Conduct endoscopic procedures such as gastroscopies, colonoscopies, and ERCP examinations.",
+          "Perform both elective and emergency procedures.",
+          "Specialize in treating gastrointestinal fistulas, removing foreign bodies, and managing nasogastric and PEG tubes.",
+          "Conduct colorectal cancer screening colonoscopies."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "Registered Nurse - Endoscopy Unit HUS Espoo other",
+        "field_evidence": {
+          "title": {
+            "value": "Sairaanhoitaja Endoskopiayksikköön",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Sairaanhoitaja Endoskopiayksikköön",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "HUS",
+            "source": "board_structured_data",
+            "supporting_text": "Palkkaus määräytyy SOTE-sopimuksen ja HUSin tasopalkkamallin mukaisesti. Tehtävän tasopalkka on alkaen 3265,36 €/kk tehtävän edellyttämän osaamisen ja vastuun mukaisesti. Tasopalkan lisäksi maksetaan ",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Espoo",
+              "Uusimaa"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Espoo', 'Uusimaa']",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "€3265,36 €/kk",
+            "source": "board_written_description",
+            "supporting_text": "Palkkaus määräytyy SOTE-sopimuksen ja HUSin tasopalkkamallin mukaisesti. Tehtävän tasopalkka on alkaen 3265,36 €/kk tehtävän edellyttämän osaamisen ja vastuun mukaisesti.",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": null,
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_deadline": {
+            "value": "2027-03-01",
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme sairaanhoitajaa vakituiseen päivätyöhön Jorvin sairaalan Endoskopiayksikköön. Mikäli sinua kiinnostaa erikoissairaanhoidossa tehtävät toimenpiteet ja polikliininen hoitotyö – hae meidän työkav",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Kokoaikainen",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "laillistettu sairaanhoitaja",
+              "kokemusta toimenpide- tai leikkaussalityöstä",
+              "tarkkaa ja huolellista työskentelyotetta",
+              "vahvaa sitoutumista laadukkaaseen potilashoitoon",
+              "hyvä fyysinen kunto",
+              "paineensietokyky",
+              "itsenäinen työote",
+              "hyvät yhteistyötaitoja",
+              "kyky toimia sujuvasti moniammatillisessa tiimissä",
+              "osaamista endoskopiayksikössä työskentelystä",
+              "myönteinen, oppimishaluinen asenne",
+              "innokkuus kehittyä tehtävässä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Edellytämme kokemusta toimenpide- tai leikkaussalityöstä, ja erityinen etu on, jos sinulla on osaamista endoskopiayksikössä työskentelystä.",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "laillistettu sairaanhoitaja",
+              "kokemusta toimenpide- tai leikkaussalityöstä",
+              "tarkkaa ja huolellista työskentelyotetta",
+              "vahvaa sitoutumista laadukkaaseen potilashoitoon",
+              "hyvä fyysinen kunto",
+              "paineensietokyky",
+              "itsenäinen työote",
+              "hyvät yhteistyötaitoja",
+              "kyky toimia sujuvasti moniammatillisessa tiimissä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Toivomme sinulta tarkkaa ja huolellista työskentelyotetta sekä vahvaa sitoutumista laadukkaaseen potilashoitoon.",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "osaamista endoskopiayksikössä työskentelystä",
+              "myönteinen, oppimishaluinen asenne",
+              "innokkuus kehittyä tehtävässä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Tärkeää on myönteinen, oppimishaluinen asenne ja innokkuus kehittyä tehtävässä.",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "osaavan ja kannustavan työyhteisön",
+              "yksilöllisen ja perusteellisen perehdytyksen",
+              "ePassin",
+              "HUSin vuokra-asuntoja",
+              "vuokrattavia lomamökkejä",
+              "alennuksia liikunta- ja kulttuuriharrastusten parissa"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Mitä tarjoamme sinulle?",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://www.jobly.fi/node/2826235/apply-external",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: https://www.jobly.fi/node/2826235/apply-external",
+            "source_url": "https://www.jobly.fi/tyopaikka/sairaanhoitaja-endoskopiayksikkoon-2826235",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/other/28.png"
       }
     ]
   },
