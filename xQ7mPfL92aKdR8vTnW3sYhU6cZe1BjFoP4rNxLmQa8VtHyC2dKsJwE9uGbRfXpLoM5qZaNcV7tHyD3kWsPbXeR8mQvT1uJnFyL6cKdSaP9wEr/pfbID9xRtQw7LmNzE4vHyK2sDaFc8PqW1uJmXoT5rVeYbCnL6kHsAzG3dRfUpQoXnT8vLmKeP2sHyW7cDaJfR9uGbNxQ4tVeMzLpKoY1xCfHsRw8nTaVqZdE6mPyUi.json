@@ -876776,6 +876776,220 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/cleaning-and-facility-services/13.png"
+      },
+      {
+        "id": "b627899a",
+        "job_id": "vaihtolava-auton-driver-vantaa-b627899a",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Vaihtolava-Auton Driver",
+        "company": "Arsenaali Oy",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Vantaa"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://arsenaali.likeit.fi/apply/8801726",
+        "jobapply_link": "http://arsenaali.likeit.fi/apply/8801726",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+        "job_employer_email": "hr@arsenaali.fi",
+        "job_employer_name": "Rafael",
+        "job_employer_phone_no": "050 536 4909",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/vaihtolava-auton-driver-vantaa-b627899a",
+        "date_posted": "2026-12-31",
+        "date_expires": "2027-01-10",
+        "application_deadline": "2027-01-10",
+        "scraped_at": "2026-12-31 19:58:17",
+        "open_positions": 2,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "over 12 months",
+        "working_hours": "",
+        "application_instructions": "Lähetä hakemuksesi linkin kautta: http://arsenaali.likeit.fi/apply/8801726 tai sähköpostilla: hr@arsenaali.fi tai kysy lisätietoja: Rafael 050 536 4909, Iiro 040 169 9388",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Vaihtolava-Auton Driver at Arsenaali Oy in Vantaa. Apply now and take the next step in your career. Read the full details and requirements.",
+        "description": "Arsenaali Oy is seeking a freight truck driver to transport waste from construction sites, replace and transport loading platforms, and operate a truck equipped with a crane. The role involves handling waste from construction sites, replacing and transporting loading platforms, and operating a truck with a crane. The position is temporary agency work with a contract duration of over 12 months. The driver must have a valid C-license, professional truck driving qualifications, experience operating a truck, a careful and responsible work attitude, and preferred experience working with a crane truck.",
+        "what_we_expect": [
+          "Valid C-license.",
+          "Professional truck driving qualifications.",
+          "Experience operating a truck.",
+          "Careful and responsible work attitude.",
+          "Experience working with a crane truck."
+        ],
+        "mandatory_qualifications": [
+          "Voimassa olevaa C-ajokorttia",
+          "Kuljettajan ammattipätevyyttä",
+          "Kokemusta kuorma-autolla ajamisesta",
+          "Huolellista ja vastuullista työotetta"
+        ],
+        "preferred_qualifications": [
+          "Aikaisempi kokemus koukkuautolla työskentelystä"
+        ],
+        "job_responsibilities": [
+          "Transport waste from construction sites.",
+          "Replace and transport loading platforms.",
+          "Operate a truck equipped with a crane."
+        ],
+        "what_we_offer": [
+          "Open and pleasant work environment.",
+          "Focus on work performance."
+        ],
+        "search_keywords": "freight truck driver, crane truck, construction waste transport, temporary agency work, Helsinki-Vantaa",
+        "field_evidence": {
+          "title": {
+            "value": "Haemme vaihtolava-autonkuljettajaa",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Haemme vaihtolava-autonkuljettajaa",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Arsenaali Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Arsenaali Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Vantaa"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Työ alkaa Vantaalta, Helsinki-Vantaan lentoaseman läheisyydestä pääsääntöisesti aamuisin klo 6.00–7.00. Työ koostuu rakennustyömaiden jätteiden noudosta, vaihtolavojen vaihdoista ja kuljetuksista. Kal",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 2,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 2",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-10",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-10",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "over 12 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: over 12 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Voimassa olevaa C-ajokorttia",
+              "Kuljettajan ammattipätevyyttä",
+              "Kokemusta kuorma-autolla ajamisesta",
+              "Huolellista ja vastuullista työotetta",
+              "Aikaisempi kokemus koukkuautolla työskentelystä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Voimassa olevaa C-ajokorttia.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Voimassa olevaa C-ajokorttia",
+              "Kuljettajan ammattipätevyyttä",
+              "Kokemusta kuorma-autolla ajamisesta",
+              "Huolellista ja vastuullista työotetta"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Voimassa olevaa C-ajokorttia.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Aikaisempi kokemus koukkuautolla työskentelystä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Eduksi katsotaan aikaisempi kokemus koukkuautolla työskentelystä.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "http://arsenaali.likeit.fi/apply/8801726",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://arsenaali.likeit.fi/apply/8801726",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/39719343-0fb5-45ab-be31-0c57fc819638/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/transportation-and-logistics/10.png"
       }
     ]
   },
