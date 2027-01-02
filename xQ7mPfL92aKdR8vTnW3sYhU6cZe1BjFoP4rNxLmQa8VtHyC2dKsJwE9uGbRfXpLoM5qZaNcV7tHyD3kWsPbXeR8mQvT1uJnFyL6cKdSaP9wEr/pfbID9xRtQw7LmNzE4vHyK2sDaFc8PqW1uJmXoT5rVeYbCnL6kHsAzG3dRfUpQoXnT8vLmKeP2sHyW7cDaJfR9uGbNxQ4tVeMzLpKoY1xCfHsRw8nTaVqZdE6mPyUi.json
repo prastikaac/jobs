@@ -993540,5 +993540,698 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/construction/11.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2027-01-02 08:07:48",
+    "jobs": [
+      {
+        "id": "acf72590",
+        "job_id": "nurse-responsible-for-general-care-kouvola-acf72590",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Nurse Responsible for General Care",
+        "company": "Valkealan Iltatähti ry",
+        "job_category": "healthcare",
+        "jobLocation": [
+          "Kouvola"
+        ],
+        "jobRegions": [
+          "Kymenlaakso"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "https://www.valkealaniltatahti.fi/",
+        "jobapply_link": "https://www.valkealaniltatahti.fi/",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b3492d54-f7ae-4cb7-87c9-8c724b7c5c69/en",
+        "job_employer_email": "tiina.aalto-munne@valkealaniltatahti.fi",
+        "job_employer_name": "Jenni Toivari",
+        "job_employer_phone_no": "050 5203866",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/healthcare/nurse-responsible-for-general-care-kouvola-acf72590",
+        "date_posted": "2027-01-02",
+        "date_expires": "2027-01-20",
+        "application_deadline": "2027-01-20T00:00:00+02:00",
+        "scraped_at": "2027-01-02 08:07:48",
+        "open_positions": 1,
+        "salary_range": "According to Finnish collective agreement (TES)",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "over 12 months",
+        "working_hours": "Daytime work, Weekdays",
+        "application_instructions": "Send CV as an attachment to the application, contact by email or phone during working hours (8-14)",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Join Valkealan Iltatähti ry as a Nurse Responsible for General Care and grow your career in Kouvola. Check the job details and apply now. Explore what the role offers, key tasks, and how to apply.",
+        "description": "Valkealan Iltatähti ry is seeking a nurse responsible for general care to support elderly individuals in a safe and pleasant living environment. The role involves providing individualized support and promoting social interaction within the community. The nurse will work as part of a multidisciplinary team, contributing to the well-being, independence, and quality of life of residents. The position is full-time, temporary, and requires Finnish language proficiency. The working hours are daytime, weekdays, with a focus on daytime care. The nurse will be part of a supportive and smoke-free workplace, contributing to a positive and inclusive atmosphere for residents.",
+        "what_we_expect": [
+          "Finnish language proficiency.",
+          "Ability to work in a multidisciplinary team.",
+          "Commitment to supporting the well-being and independence of elderly individuals."
+        ],
+        "mandatory_qualifications": [
+          "Sairaanhoitajan tutkinto",
+          "Voimassa olevat lääkelupia",
+          "Tartuntatautilain 48§:n mukaista rokotesuojaa",
+          "Rikosrekisteriote (Laki sosiaali- ja terveydenhuollon valvonnasta 741/2023)"
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Provide general care and support to elderly individuals in a safe and pleasant living environment.",
+          "Contribute to the well-being, independence, and quality of life of residents through individualized support.",
+          "Promote social interaction and community engagement among residents.",
+          "Work as part of a multidisciplinary team to ensure comprehensive care and support.",
+          "Support residents in maintaining their physical and mental well-being through daily activities and assistance."
+        ],
+        "what_we_offer": [
+          "Opportunity to work in a supportive and smoke-free workplace.",
+          "Collaboration with a multidisciplinary team.",
+          "Contribution to the well-being and quality of life of residents."
+        ],
+        "search_keywords": "nurse, general care, elderly care, social care, healthcare",
+        "field_evidence": {
+          "title": {
+            "value": "Valkealan Iltatähti ry",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Valkealan Iltatähti ry",
+            "source_url": "https://www.valkealaniltatahti.fi/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "company": {
+            "value": "Valkealan Iltatähti ry",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Valkealan Iltatähti ry",
+            "source_url": "https://www.valkealaniltatahti.fi/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "jobLocation": {
+            "value": [
+              "Kouvola"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Kouvola']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b3492d54-f7ae-4cb7-87c9-8c724b7c5c69/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "Yksityisen sosiaalipalvelualan TES G25E",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured salary_range: Yksityisen sosiaalipalvelualan TES G25E",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b3492d54-f7ae-4cb7-87c9-8c724b7c5c69/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Työhösi kuuluu asukkaiden sairaanhoidolliset työtehtävät, yksikön lääkehoidon käytännöistä vastaaminen yhdessä esihenkilön ja hoitotyön vastaavan kanssa, tiivis yhteistyö esimerkiksi omaisten, lääkäri",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b3492d54-f7ae-4cb7-87c9-8c724b7c5c69/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-20T00:00:00+02:00",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-20",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b3492d54-f7ae-4cb7-87c9-8c724b7c5c69/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Työhösi kuuluu asukkaiden sairaanhoidolliset työtehtävät, yksikön lääkehoidon käytännöistä vastaaminen yhdessä esihenkilön ja hoitotyön vastaavan kanssa, tiivis yhteistyö esimerkiksi omaisten, lääkäri",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b3492d54-f7ae-4cb7-87c9-8c724b7c5c69/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme Valkealan Iltatähden ympärivuorokautiseen palveluasumiseen sairaanhoitajaa määräaikaiseen sijaisuuteen 31.10.2026 asti.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b3492d54-f7ae-4cb7-87c9-8c724b7c5c69/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b3492d54-f7ae-4cb7-87c9-8c724b7c5c69/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "over 12 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: over 12 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b3492d54-f7ae-4cb7-87c9-8c724b7c5c69/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "Daytime work, Weekdays",
+            "source": "employer_portal",
+            "supporting_text": "Yhteisöllistä asumista tarjoamme kahdessa yksikössä: Vanhassa Iltatähdessä ja Uudella palvelupuolella. Ympärivuorokautista palveluasumista on tarjolla ryhmäkodissa. Lisäksi tarjoamme senioriasumista k",
+            "source_url": "https://www.valkealaniltatahti.fi/",
+            "verification_status": "verified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b3492d54-f7ae-4cb7-87c9-8c724b7c5c69/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Sairaanhoitajan tutkinto",
+              "Voimassa olevat lääkelupia",
+              "Tartuntatautilain 48§:n mukaista rokotesuojaa",
+              "Rikosrekisteriote (Laki sosiaali- ja terveydenhuollon valvonnasta 741/2023)"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Työssä edellytetään voimassa olevia lääkelupia sekä tartuntatautilain 48§:n mukaista rokotesuojaa. Valitun henkilön on ennen tehtävän vastaanottamista esitettävä iäkkäiden henkilöiden kanssa työskente",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b3492d54-f7ae-4cb7-87c9-8c724b7c5c69/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Sairaanhoitajan tutkinto",
+              "Voimassa olevat lääkelupia",
+              "Tartuntatautilain 48§:n mukaista rokotesuojaa",
+              "Rikosrekisteriote (Laki sosiaali- ja terveydenhuollon valvonnasta 741/2023)"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Työssä edellytetään voimassa olevia lääkelupia sekä tartuntatautilain 48§:n mukaista rokotesuojaa. Valitun henkilön on ennen tehtävän vastaanottamista esitettävä iäkkäiden henkilöiden kanssa työskente",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/b3492d54-f7ae-4cb7-87c9-8c724b7c5c69/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "Moniammatillinen työyhteisö",
+              "Mukavan työyhteisön",
+              "Savuton työpaikka"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Yhteisöllistä asumista tarjoamme kahdessa yksikössä: Vanhassa Iltatähdessä ja Uudella palvelupuolella. Ympärivuorokautista palveluasumista on tarjolla ryhmäkodissa. Lisäksi tarjoamme senioriasumista k",
+            "source_url": "https://www.valkealaniltatahti.fi/",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://www.valkealaniltatahti.fi/",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://www.valkealaniltatahti.fi/",
+            "source_url": "https://www.valkealaniltatahti.fi/",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/healthcare/9.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2027-01-02 08:08:46",
+    "jobs": [
+      {
+        "id": "899c05c9",
+        "job_id": "vehicle-mechanic-kaarina-899c05c9",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Vehicle Mechanic",
+        "company": "Worker Varsinais-Suomi Oy",
+        "job_category": "technical-services",
+        "jobLocation": [
+          "Kaarina",
+          "Lieto",
+          "Raisio",
+          "Turku"
+        ],
+        "jobRegions": [
+          "Southwest Finland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://worker.likeit.fi/apply/131913087",
+        "jobapply_link": "http://worker.likeit.fi/apply/131913087",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+        "job_employer_email": "jouni.elonen@worker.fi",
+        "job_employer_name": "Jouni Elonen",
+        "job_employer_phone_no": "+358503217968",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/technical-services/vehicle-mechanic-kaarina-899c05c9",
+        "date_posted": "2026-12-30",
+        "date_expires": "2027-01-07",
+        "application_deadline": "2027-01-07",
+        "scraped_at": "2027-01-02 08:08:46",
+        "open_positions": 1,
+        "salary_range": "15-19€/h",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Hae tästä työstä! Lähetä hakemuksesi klikkaamalla hakupainiketta. Jätäthän hakemuksesi pian, sillä hakijoita haastatellaan jo hakuaikana! Voit myös lähettää meille avoimen hakemuksen ja kertoa, millaista työtä etsit.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "A new job opportunity is available at Worker Varsinais-Suomi Oy as a Vehicle Mechanic in Kaarina. Learn more about the role and apply now. View key responsibilities and requirements.",
+        "description": "Worker Varsinais-Suomi Oy is seeking a qualified vehicle mechanic for a permanent full-time position in Kaarina, Lieto, Raisio, or Turku. The role involves a variety of maintenance and repair tasks for heavy vehicle equipment. The hourly wage ranges from 15 to 19€, depending on experience. The position offers competitive pay, proper work attire and equipment, and a strong focus on workplace safety. Applicants are expected to demonstrate a positive attitude, commitment to their work, and good interpersonal skills. The job requires initiative, teamwork, and the ability to handle pressure.",
+        "what_we_expect": [
+          "Relevant work experience and/or training.",
+          "Knowledge of heavy vehicle equipment.",
+          "Skills in brake, hydraulic, and electrical system repairs.",
+          "Positive attitude and commitment to work.",
+          "Good interpersonal skills."
+        ],
+        "mandatory_qualifications": [
+          "tehtävään soveltuvaa työkokemusta ja/ koulutusta",
+          "raskaan kaluston laitteiden tuntemus",
+          "jarru-, hydrauliikka- ja sähkötöiden osaaminen",
+          "positiivista asennetta",
+          "omaan työhön arvostusta",
+          "hyviä vuorovaikutustaitoja",
+          "palveluhenkisyyttä",
+          "oma-aloitteisuutta",
+          "yhteistyö- ja paineensietokykyä"
+        ],
+        "preferred_qualifications": [
+          "Positive attitude and commitment to work.",
+          "Good interpersonal skills.",
+          "Initiative and teamwork abilities."
+        ],
+        "job_responsibilities": [
+          "Performing maintenance and repair tasks for heavy vehicle equipment.",
+          "Handling brake, hydraulic, and electrical system repairs.",
+          "Maintaining and servicing heavy-duty machinery."
+        ],
+        "what_we_offer": [
+          "Competitive hourly wage of 15-19€.",
+          "Provision of proper work attire and equipment.",
+          "Strong focus on workplace safety."
+        ],
+        "search_keywords": "vehicle mechanic, heavy equipment repair, maintenance, repair technician, automotive technician",
+        "field_evidence": {
+          "title": {
+            "value": "Asentaja, raskas autokalusto",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Asentaja, raskas autokalusto",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Worker Varsinais-Suomi Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Worker Varsinais-Suomi Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Kaarina",
+              "Lieto",
+              "Raisio",
+              "Turku"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Kaarina', 'Lieto', 'Raisio', 'Turku']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "15-19€/h",
+            "source": "board_written_description",
+            "supporting_text": "Palkka 15-19€/h kokemuksen mukaan",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-07",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-07",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Vakituinen työpaikka tarjolla ammattitaitoiselle raskaankaluston mekaanikolle!",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "tehtävään soveltuvaa työkokemusta ja/ koulutusta",
+              "raskaan kaluston laitteiden tuntemus",
+              "jarru-, hydrauliikka- ja sähkötöiden osaaminen",
+              "positiivista asennetta",
+              "omaan työhön arvostusta",
+              "hyviä vuorovaikutustaitoja",
+              "palveluhenkisyyttä",
+              "oma-aloitteisuutta",
+              "yhteistyö- ja paineensietokykyä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* tehtävään soveltuvaa työkokemusta ja/ koulutusta (eduksi katsotaan raskaan kaluston laitteiden tuntemus, jarru-, hydrauliikka- ja sähkötöiden osaaminen)",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "tehtävään soveltuvaa työkokemusta ja/ koulutusta",
+              "raskaan kaluston laitteiden tuntemus",
+              "jarru-, hydrauliikka- ja sähkötöiden osaaminen",
+              "positiivista asennetta",
+              "omaan työhön arvostusta",
+              "hyviä vuorovaikutustaitoja",
+              "palveluhenkisyyttä",
+              "oma-aloitteisuutta",
+              "yhteistyö- ja paineensietokykyä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* tehtävään soveltuvaa työkokemusta ja/ koulutusta (eduksi katsotaan raskaan kaluston laitteiden tuntemus, jarru-, hydrauliikka- ja sähkötöiden osaaminen)",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "palkkasi ajallaan",
+              "työvaatteet ja varusteet",
+              "työturvallisuus"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Me teemme sen, minkä lupaamme. Haluamme olla rekrytoijana ja työnantajana joustava, luotettava ja oikeudenmukainen. Meillä on reilu meininki ja panostamme henkilökohtaiseen palveluun - saat aina palkk",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "http://worker.likeit.fi/apply/131913087",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://worker.likeit.fi/apply/131913087",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/a6d004b7-5538-4d1b-92d7-df1d642f2b33/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/technical-services/20.png"
+      },
+      {
+        "id": "4189419b",
+        "job_id": "edge-banding-operator-naantali-4189419b",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Edge Banding Operator",
+        "company": "Worker Varsinais-Suomi Oy",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Naantali",
+          "Turku"
+        ],
+        "jobRegions": [
+          "Southwest Finland"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://worker.likeit.fi/apply/131913158",
+        "jobapply_link": "http://worker.likeit.fi/apply/131913158",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+        "job_employer_email": "jouni.elonen@worker.fi",
+        "job_employer_name": "Jouni Elonen",
+        "job_employer_phone_no": "+358503217968",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/edge-banding-operator-naantali-4189419b",
+        "date_posted": "2026-12-30",
+        "date_expires": "2027-01-07",
+        "application_deadline": "2027-01-07",
+        "scraped_at": "2027-01-02 08:08:46",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Lähetä hakemuksesi klikkaamalla hakupainiketta. Jätäthän hakemuksesi pian, sillä hakijoita haastatellaan jo hakuaikana! Paikat täytetään heti sopivien henkilöiden löydyttyä.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Worker Varsinais-Suomi Oy is looking for a Edge Banding Operator in Naantali. Don't miss this opportunity — apply today. Check the full job description, key tasks, and application details.",
+        "description": "Worker Varsinais-Suomi Oy is seeking an Edge Bander Operator for a permanent full-time position in Naantali, Turku. The role involves operating edge banding machines, setting up equipment, and performing precision work on thin, multi-material panels. The candidate should have experience in mechanical production and edge banding setups, but motivated individuals without extensive experience may also be considered. The position is primarily day shifts, but the ability to work night shifts is an advantage. The role offers a varied work environment, experienced team members, and quality work equipment. A personal car is recommended for easier access to the workplace.",
+        "what_we_expect": [
+          "Positive and eager-to-learn attitude."
+        ],
+        "mandatory_qualifications": [
+          "Särmäyskoneiden asetusten teko ja työkalujen vaihdot",
+          "Särmäysohjelmien luominen ja optimointi",
+          "Monimuotoisten ja mittatarkkojen ohutlevykappaleiden särmäys",
+          "Tuotteiden laadunvalvonta ja mittatarkkuuden varmistaminen",
+          "Tuotannon sujuvuuden kehittäminen yhteistyössä muun tiimin kanssa",
+          "Positiivinen ja oppimishaluinen asenne",
+          "Soveltuva pohjakoulutus tai aikaisempi työkokemus"
+        ],
+        "preferred_qualifications": [
+          "Relevant basic education or prior work experience."
+        ],
+        "job_responsibilities": [
+          "Operating edge banding machines.",
+          "Setting up equipment and changing tools.",
+          "Creating and optimizing edge banding programs.",
+          "Precision cutting of thin, multi-material panels.",
+          "Quality control and ensuring measurement accuracy."
+        ],
+        "what_we_offer": [
+          "Varied work environment.",
+          "Experienced team members.",
+          "Quality work equipment.",
+          "Support in all aspects of work and life."
+        ],
+        "search_keywords": "edge banding operator, mechanical production, precision work, quality control, team collaboration",
+        "field_evidence": {
+          "title": {
+            "value": "Särmääjä Naantaliin",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Särmääjä Naantaliin",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Worker Varsinais-Suomi Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: Worker Varsinais-Suomi Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Naantali",
+              "Turku"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme nyt asiakasyrityksellemme Naantaliin SÄRMÄÄJÄÄ. Työ on vakituinen ja päivätyötä.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-07",
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme nyt asiakasyrityksellemme Naantaliin SÄRMÄÄJÄÄ. Työ on vakituinen ja päivätyötä.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Etsimme nyt asiakasyrityksellemme Naantaliin SÄRMÄÄJÄÄ. Työ on vakituinen ja päivätyötä.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Särmäyskoneiden asetusten teko ja työkalujen vaihdot",
+              "Särmäysohjelmien luominen ja optimointi",
+              "Monimuotoisten ja mittatarkkojen ohutlevykappaleiden särmäys",
+              "Tuotteiden laadunvalvonta ja mittatarkkuuden varmistaminen",
+              "Tuotannon sujuvuuden kehittäminen yhteistyössä muun tiimin kanssa",
+              "Positiivinen ja oppimishaluinen asenne",
+              "Soveltuva pohjakoulutus tai aikaisempi työkokemus"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Särmäyskoneiden asetusten teko ja työkalujen vaihdot",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Särmäyskoneiden asetusten teko ja työkalujen vaihdot",
+              "Särmäysohjelmien luominen ja optimointi",
+              "Monimuotoisten ja mittatarkkojen ohutlevykappaleiden särmäys",
+              "Tuotteiden laadunvalvonta ja mittatarkkuuden varmistaminen",
+              "Tuotannon sujuvuuden kehittäminen yhteistyössä muun tiimin kanssa",
+              "Positiivinen ja oppimishaluinen asenne",
+              "Soveltuva pohjakoulutus tai aikaisempi työkokemus"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Särmäyskoneiden asetusten teko ja työkalujen vaihdot",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "Monipuolinen työnkuva",
+              "Ympärille osaavat tiimikaverit",
+              "Laadukkaat työvarusteet",
+              "Etuja työntekijöillemme",
+              "Tuemme kaikissa työelämän ja elämän kiemuroissa"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Reiluus on meille sääntö, ei poikkeus. Arvostamme aidosti työntekijöitämme ja maksamme TESin mukaista tai sitä parempaa palkkaa, joka tulee aina ajallaan. Toimitamme laadukkaat työvarusteet, tarjoamme",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "http://worker.likeit.fi/apply/131913158",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://worker.likeit.fi/apply/131913158",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/ee932058-bad8-4667-a7c1-ddcc26d8c9ba/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/industry-manufacturing-and-production/8.png"
+      }
+    ]
   }
 ]
