@@ -947344,6 +947344,221 @@
         "contradictions": [],
         "display_mode": "ideal",
         "image_url": "https://findjobsinfinland.fi/images/jobs/industry-manufacturing-and-production/5.png"
+      },
+      {
+        "id": "576771ec",
+        "job_id": "group-leader-rovaniemi-576771ec",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Group Leader",
+        "company": "Turvallisuus- ja kemikaalivirasto",
+        "job_category": "environment-and-sustainability",
+        "jobLocation": [
+          "Rovaniemi"
+        ],
+        "jobRegions": [
+          "Lapland"
+        ],
+        "workplace_address": "Rovaniemi, Lappi",
+        "employer_portal_link": "https://valtiolle.fi/fi/tyopaikat/ryhmapaallikko-27663/",
+        "jobapply_link": "https://rekry.valtiolle.fi/portal/candidate/application/27663?portalId=rekryfi",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/305c5efb-d524-4b3a-9871-66359e33226c/en",
+        "job_employer_email": "etunimi.sukunimi@tukes.fi",
+        "job_employer_name": "Kirsi Levä",
+        "job_employer_phone_no": "0295052162",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/environment-and-sustainability/group-leader-rovaniemi-576771ec",
+        "date_posted": "2026-12-31",
+        "date_expires": "2027-01-27",
+        "application_deadline": "2027-01-27T15:00:00+02:00",
+        "scraped_at": "2027-01-01 14:53:47",
+        "open_positions": 1,
+        "salary_range": "6 837 - 7518 euroa/kk",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Public service relationship",
+        "duration_of_temporary": "",
+        "working_hours": "Daytime work",
+        "application_instructions": "Contact Kirsi Levä, johtaja, via phone at 029 505 2162, available Monday 8-9 or 16-17",
+        "language_requirements": [
+          "Finnish",
+          "English"
+        ],
+        "meta_description": "Turvallisuus- ja kemikaalivirasto is hiring a Group Leader in Rovaniemi. Explore the job responsibilities, benefits, and apply today. View the full listing for requirements and details.",
+        "description": "The Finnish Environment and Safety Authority (Turvallisuus- ja kemikaalivirasto) is seeking a Group Leader for a permanent full-time position in Rovaniemi, Lappi. The role involves leading a team of 10–12 specialists in mining, mineral rights, and regulatory oversight, with responsibilities including managing licenses, monitoring, and development tasks related to mining and mineral resources. The Group Leader will oversee the implementation of systems for the accountability of mineral importers, ensuring compliance with EU regulations and managing cross-departmental and international cooperation. The role requires influencing the operations and development of mining regulatory activities, as well as participating in national and international collaboration. The Group Leader will also manage a multi-site mining team, ensuring effective team leadership, fostering a positive work environment, and promoting teamwork. The position involves some travel and requires a strong understanding of Finnish law and EU regulations related to mineral resources.",
+        "what_we_expect": [
+          "Experience in mining, mineral rights, and regulatory oversight.",
+          "Leadership in cross-departmental and international cooperation.",
+          "Management of a team of 10–12 specialists.",
+          "Knowledge of Finnish law and EU regulations related to mineral resources."
+        ],
+        "mandatory_qualifications": [
+          "Experience in mining, mineral rights, and regulatory oversight.",
+          "Leadership in cross-departmental and international cooperation.",
+          "Management of a team of 10–12 specialists.",
+          "Knowledge of Finnish law and EU regulations related to mineral resources."
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Lead a team of 10–12 specialists in mining, mineral rights, and regulatory oversight.",
+          "Manage licenses, monitoring, and development tasks related to mining and mineral resources.",
+          "Oversee the implementation of systems for the accountability of mineral importers.",
+          "Ensure compliance with EU regulations and manage cross-departmental and international cooperation.",
+          "Influence the operations and development of mining regulatory activities."
+        ],
+        "what_we_offer": [
+          "Permanent full-time position.",
+          "Opportunity to influence mining regulatory activities.",
+          "Collaboration with national and international stakeholders.",
+          "Leadership role in a multi-site team.",
+          "Positive work environment and teamwork focus."
+        ],
+        "search_keywords": "group leader, mining, mineral resources, regulatory oversight, environmental engineering, cross-departmental cooperation, EU regulations, Finnish law",
+        "field_evidence": {
+          "title": {
+            "value": "Ryhmäpäällikkö",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Ryhmäpäällikkö",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/ryhmapaallikko-27663/",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Turvallisuus- ja kemikaalivirasto",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Turvallisuus- ja kemikaalivirasto",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/ryhmapaallikko-27663/",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Rovaniemi"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured jobLocation: ['Rovaniemi']",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/ryhmapaallikko-27663/",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Rovaniemi, Lappi",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Rovaniemi, Lappi",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/ryhmapaallikko-27663/",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "6 837 - 7518 euroa/kk",
+            "source": "employer_portal",
+            "supporting_text": "JSON-LD baseSalary: Aloituspalkkasi on aiemmasta kokemuksestasi ja taustastasi riippuen noin 6 837 - 7518 euroa/kk. EUR",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/ryhmapaallikko-27663/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "employer_portal",
+            "supporting_text": "Tule osaksi mukavaa ja asiantuntevaa työyhteisöämme Tukesiin! Etsimme ryhmäpäällikköä Rovaniemelle. Vastaat kaivosviranomaisen tehtävistä ja niiden kehittämisestä sekä toimit asiantuntijoiden esihenki",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/ryhmapaallikko-27663/",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-27T15:00:00+02:00",
+            "source": "employer_portal",
+            "supporting_text": "Hakuaika päättyy 27.1.2027 klo 15:00",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/ryhmapaallikko-27663/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/305c5efb-d524-4b3a-9871-66359e33226c/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/305c5efb-d524-4b3a-9871-66359e33226c/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Public service relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Public service relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/305c5efb-d524-4b3a-9871-66359e33226c/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "Daytime work",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/ryhmapaallikko-27663/",
+            "verification_status": "unverified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish",
+              "English"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish', 'Swedish', 'English']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/305c5efb-d524-4b3a-9871-66359e33226c/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Experience in mining, mineral rights, and regulatory oversight",
+              "Leadership in cross-departmental and international cooperation",
+              "Management of a team of 10–12 specialists",
+              "Knowledge of Finnish law and EU regulations related to mineral resources"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/ryhmapaallikko-27663/",
+            "verification_status": "unverified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Experience in mining, mineral rights, and regulatory oversight",
+              "Leadership in cross-departmental and international cooperation",
+              "Management of a team of 10–12 specialists",
+              "Knowledge of Finnish law and EU regulations related to mineral resources"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/ryhmapaallikko-27663/",
+            "verification_status": "unverified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://rekry.valtiolle.fi/portal/candidate/application/27663?portalId=rekryfi",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://rekry.valtiolle.fi/portal/candidate/application/27663?portalId=rekryfi",
+            "source_url": "https://valtiolle.fi/fi/tyopaikat/ryhmapaallikko-27663/",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/environment-and-sustainability/4.png"
       }
     ]
   },
