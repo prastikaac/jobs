@@ -592151,6 +592151,231 @@
   },
 
   {
+    "scrape_timestamp": "2026-12-28 13:09:42",
+    "jobs": [
+      {
+        "id": "6204e5c7",
+        "job_id": "excavator-operator-forssa-6204e5c7",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Excavator Operator",
+        "company": "Wulff Works Etelä Oy",
+        "job_category": "transportation-and-logistics",
+        "jobLocation": [
+          "Forssa"
+        ],
+        "jobRegions": [
+          "Kanta-Häme"
+        ],
+        "workplace_address": "Forssa, Kanta-Häme",
+        "employer_portal_link": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+        "jobapply_link": "https://wulffworks.likeit.fi/jsp/duuni/Application.jsp?id=0®ister=1&advertId=59474392",
+        "jobLink": "https://www.jobly.fi/tyopaikka/kaivinkoneenkuljettaja-forssa-2797301",
+        "job_employer_email": "jussi.vattuaho@wulff.fi",
+        "job_employer_name": "Jussi Vattuaho",
+        "job_employer_phone_no": "041 732 5382",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/transportation-and-logistics/excavator-operator-forssa-6204e5c7",
+        "date_posted": "2026-12-28",
+        "date_expires": "2027-01-03",
+        "application_deadline": "2027-01-03T23:59:00+02:00",
+        "scraped_at": "2026-12-28 13:09:42",
+        "open_positions": 3,
+        "salary_range": "18,00-21,00€/h",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Lähetä hakemuksesi ja CV meille.",
+        "language_requirements": [],
+        "meta_description": "Get started in a new job as a Excavator Operator at Wulff Works Etelä Oy in Forssa. Check the requirements and apply today. Explore the full role overview and application link.",
+        "description": "Wulff Works Etelä Oy is seeking a experienced excavator operator for a data center construction site in Forssa. The role involves operating an excavator equipped with 3D machine control technology for various earthmoving tasks on the construction site as required. The position offers an interesting and responsible job with the opportunity to work with modern 3D machine control systems. The operator will be part of a professional work environment with diverse earthwork tasks. The role is temporary and full-time, with an hourly wage of 18,00–21,00€.",
+        "what_we_expect": [
+          "At least 3 years of experience in excavator operator roles.",
+          "Experience with 3D machine control systems.",
+          "Ability to work independently and responsibly.",
+          "Attention to detail and a meticulous work ethic.",
+          "Good work motivation and willingness to commit to the job."
+        ],
+        "mandatory_qualifications": [
+          "Vähintään 3 vuoden kokemusta vastaavista kaivinkoneenkuljettajan tehtävistä",
+          "Kokemusta 3D-koneohjauksesta",
+          "Kykyä työskennellä itsenäisesti ja vastuullisesti",
+          "Huolellista ja tarkkaa työotetta",
+          "Hyvää työmotivaatiota ja halua sitoutua työhön",
+          "Joustavuutta työaikojen suhteen sekä valmiutta työskennellä tarvittaessa pidempiä työpäiviä",
+          "Työturvallisuuden ja työmaan toimintatapojen noudattamista"
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Operating an excavator equipped with 3D machine control technology for earthmoving tasks on the construction site as required."
+        ],
+        "what_we_offer": [
+          "An interesting and responsible job at a data center construction site.",
+          "Opportunity to work with modern 3D machine control systems.",
+          "Long-term work opportunity for qualified personnel.",
+          "A professional work environment with diverse earthwork tasks."
+        ],
+        "search_keywords": "excavator operator, 3D machine control, construction site, data center, earthmoving",
+        "field_evidence": {
+          "title": {
+            "value": "Kaivinkoneenkuljettaja – Forssa",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Kaivinkoneenkuljettaja – Forssa",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Wulff Works Etelä Oy",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Wulff Works Etelä Oy",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "jobLocation": {
+            "value": [
+              "Forssa"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured jobLocation: ['Forssa']",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Forssa, Kanta-Häme",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Forssa, Kanta-Häme",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "18,00-21,00€/h",
+            "source": "employer_portal",
+            "supporting_text": "Palkkaus 18,00-21,00€/h.",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 3,
+            "source": "board_written_description",
+            "supporting_text": "Paikkoja haussa: 3",
+            "source_url": "https://www.jobly.fi/tyopaikka/kaivinkoneenkuljettaja-forssa-2797301",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-03T23:59:00+02:00",
+            "source": "employer_portal",
+            "supporting_text": "Haku päättyy: 03.01.2027 23:59",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "employer_portal",
+            "supporting_text": "employmentType: FULL_TIME, TEMPORARY",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "employer_portal",
+            "supporting_text": "employmentType: FULL_TIME, TEMPORARY",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Vähintään 3 vuoden kokemusta vastaavista kaivinkoneenkuljettajan tehtävistä",
+              "Kokemusta 3D-koneohjauksesta",
+              "Kykyä työskennellä itsenäisesti ja vastuullisesti",
+              "Huolellista ja tarkkaa työotetta",
+              "Hyvää työmotivaatiota ja halua sitoutua työhön",
+              "Joustavuutta työaikojen suhteen sekä valmiutta työskennellä tarvittaessa pidempiä työpäiviä",
+              "Työturvallisuuden ja työmaan toimintatapojen noudattamista"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Vähintään 3 vuoden kokemusta vastaavista kaivinkoneenkuljettajan tehtävistä",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Vähintään 3 vuoden kokemusta vastaavista kaivinkoneenkuljettajan tehtävistä",
+              "Kokemusta 3D-koneohjauksesta",
+              "Kykyä työskennellä itsenäisesti ja vastuullisesti",
+              "Huolellista ja tarkkaa työotetta",
+              "Hyvää työmotivaatiota ja halua sitoutua työhön",
+              "Joustavuutta työaikojen suhteen sekä valmiutta työskennellä tarvittaessa pidempiä työpäiviä",
+              "Työturvallisuuden ja työmaan toimintatapojen noudattamista"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Vähintään 3 vuoden kokemusta vastaavista kaivinkoneenkuljettajan tehtävistä",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [
+              "Mielenkiintoisen ja vastuullisen työtehtävän datakeskustyömaalla",
+              "Mahdollisuuden työskennellä nykyaikaisella 3D-koneohjauksella",
+              "Pitkäkestoisen työmahdollisuuden osaavalle tekijälle",
+              "Ammattitaitoisen työympäristön ja monipuoliset maanrakennustehtävät"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Tarjoamme",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "https://wulffworks.likeit.fi/jsp/duuni/Application.jsp?id=0®ister=1&advertId=59474392",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://wulffworks.likeit.fi/jsp/duuni/Application.jsp?id=0®ister=1&advertId=59474392",
+            "source_url": "https://wulffworks.fi/avoimet-tyopaikat/59474392/",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/transportation-and-logistics/22.png"
+      }
+    ]
+  },
+
+  {
     "scrape_timestamp": "2026-12-28 13:09:43",
     "jobs": [
       {
