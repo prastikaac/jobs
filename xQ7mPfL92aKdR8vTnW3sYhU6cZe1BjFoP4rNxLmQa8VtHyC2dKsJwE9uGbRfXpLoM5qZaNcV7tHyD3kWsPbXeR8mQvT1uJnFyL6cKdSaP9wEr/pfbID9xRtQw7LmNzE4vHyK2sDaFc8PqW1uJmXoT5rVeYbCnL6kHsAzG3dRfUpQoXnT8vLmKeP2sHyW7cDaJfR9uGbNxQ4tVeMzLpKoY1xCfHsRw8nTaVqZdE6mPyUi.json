@@ -995090,5 +995090,1514 @@
         "image_url": "https://findjobsinfinland.fi/images/jobs/industry-manufacturing-and-production/8.png"
       }
     ]
+  },
+
+  {
+    "scrape_timestamp": "2027-01-02 11:50:49",
+    "jobs": [
+      {
+        "id": "589f0b36",
+        "job_id": "carpenters-and-joiners-helsinki-589f0b36",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Carpenters and Joiners",
+        "company": "InStaff Henkilöstöpalvelut Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://infrafour.likeit.fi/apply/5567089",
+        "jobapply_link": "http://infrafour.likeit.fi/apply/5567089",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/430b4374-3fcc-4814-a88f-b170cac033d4/en",
+        "job_employer_email": "info@instaff.fi",
+        "job_employer_name": "Arina Tirronen",
+        "job_employer_phone_no": "0407019306",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/carpenters-and-joiners-helsinki-589f0b36",
+        "date_posted": "2027-01-02",
+        "date_expires": "2027-01-31",
+        "application_deadline": "2027-01-31",
+        "scraped_at": "2027-01-02 11:50:49",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Part-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "6 - 12 months",
+        "working_hours": "",
+        "application_instructions": "Leave an open application if you haven't found a suitable job on our site.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Carpenters and Joiners at InStaff Henkilöstöpalvelut Oy in Helsinki. Check the requirements and apply today. Explore the full role overview and application link.",
+        "description": "InStaff Oy offers temporary staffing solutions for construction, manufacturing, logistics, property services, and office work. The company ensures the well-being, development opportunities, and continuous work opportunities for its professionals. InStaff values professionalism and aims to provide satisfaction to both clients and employees by highlighting companies, professionals, and tasks. The role involves working in the construction industry, performing carpentry and joinery tasks as part of a temporary agency position.",
+        "what_we_expect": [
+          "Ability to work part-time.",
+          "Commitment to temporary agency work.",
+          "Proficiency in Finnish."
+        ],
+        "mandatory_qualifications": [
+          "Finnish language proficiency."
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Working in the construction industry.",
+          "Performing carpentry and joinery tasks.",
+          "Contributing to temporary agency work.",
+          "Following safety and quality standards."
+        ],
+        "what_we_offer": [
+          "Temporary agency work opportunities.",
+          "Professional development support.",
+          "Workplace safety and well-being measures."
+        ],
+        "search_keywords": "carpenter joiner construction temporary agency",
+        "field_evidence": {
+          "title": {
+            "value": "Avoin hakemus-InStaff Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Avoin hakemus-InStaff Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/430b4374-3fcc-4814-a88f-b170cac033d4/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "InStaff Henkilöstöpalvelut Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: InStaff Henkilöstöpalvelut Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/430b4374-3fcc-4814-a88f-b170cac033d4/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Helsinki']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/430b4374-3fcc-4814-a88f-b170cac033d4/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "InStaff tarjoaa henkilöstövuokrausta yrityksille rakentamisen, teollisuuden, logistiikan, kiinteistöpalveluiden ja toimistotyön tarpeisiin. Yrityksessä toimivista ammattilaisista huolehditaan työterve",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/430b4374-3fcc-4814-a88f-b170cac033d4/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-31",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-31",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/430b4374-3fcc-4814-a88f-b170cac033d4/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Part-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Part-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/430b4374-3fcc-4814-a88f-b170cac033d4/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/430b4374-3fcc-4814-a88f-b170cac033d4/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/430b4374-3fcc-4814-a88f-b170cac033d4/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "6 - 12 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 6 - 12 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/430b4374-3fcc-4814-a88f-b170cac033d4/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/430b4374-3fcc-4814-a88f-b170cac033d4/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "mandatory_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "http://infrafour.likeit.fi/apply/5567089",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://infrafour.likeit.fi/apply/5567089",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/430b4374-3fcc-4814-a88f-b170cac033d4/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/17.png"
+      },
+      {
+        "id": "53fb7f58",
+        "job_id": "welder-seinäjoki-53fb7f58",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Welder",
+        "company": "Lokki Henkilöstöpalvelut Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Seinäjoki"
+        ],
+        "jobRegions": [
+          "South Ostrobothnia"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://lokki.likeit.fi/apply/28535060",
+        "jobapply_link": "http://lokki.likeit.fi/apply/28535060",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+        "job_employer_email": "riku.puska@lokki.fi",
+        "job_employer_name": "Riku Puska",
+        "job_employer_phone_no": "+358447695525",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/welder-seinäjoki-53fb7f58",
+        "date_posted": "2027-01-02",
+        "date_expires": "2027-01-25",
+        "application_deadline": "2027-01-25",
+        "scraped_at": "2027-01-02 11:50:49",
+        "open_positions": 1,
+        "salary_range": "€12–13 gross per hour",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Lähetä hakemuksesi pikimmiten, sillä käsittelemme hakemuksia koko hakuajan",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Apply now for a Welder role at Lokki Henkilöstöpalvelut Oy. Join the team and build your career in Seinäjoki. Review the full job details and submit your application today.",
+        "description": "Lokki Henkilöstöpalvelut Oy is seeking a motivated welder for a full-time permanent position in Seinäjoki. The role involves working with metal, including tasks such as metal cutting, packaging shipments, finishing work, and driving a truck. The position starts in early 2027. We value prior experience in the metal industry, especially in finishing work, and consider welding experience as a strong advantage. The ideal candidate will be detail-oriented, diligent, and physically fit, with a willingness to learn and a positive attitude. Comprehensive training and opportunities to develop skills in other roles are provided. The work environment is friendly and professional, with the chance to work in a stable and growing company.",
+        "what_we_expect": [
+          "Prior experience in the metal industry.",
+          "Good attitude, willingness to learn, and attention to detail.",
+          "Fluent Finnish language skills.",
+          "Good physical condition.",
+          "Welding skills."
+        ],
+        "mandatory_qualifications": [
+          "Aikaisempaa kokemusta metallialalta",
+          "Hyvää fyysistä kuntoa",
+          "Hitsaustaitoa",
+          "Sujuvaa suomen kielen taitoa"
+        ],
+        "preferred_qualifications": [
+          "Hyvää asennetta, halua oppia uutta sekä huolellisuutta työskentelyssä"
+        ],
+        "job_responsibilities": [
+          "Working with metal, including metal cutting, packaging shipments, finishing work, and driving a truck."
+        ],
+        "what_we_offer": [
+          "Full-time permanent position with a starting hourly wage of €12–13.",
+          "Comprehensive training and opportunities to develop skills in other roles.",
+          "Friendly and professional work environment.",
+          "Opportunity to work in a stable and growing company."
+        ],
+        "search_keywords": "welder metal industry Seinäjoki Finland full-time permanent",
+        "field_evidence": {
+          "title": {
+            "value": "Metallityöntekijä Seinäjoelle",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Metallityöntekijä Seinäjoelle",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Lokki Henkilöstöpalvelut Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Lokki henkilöstöpalvelut Oy – Oma henkilöstökonsultti palveluksessasi!",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Seinäjoki"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Seinäjoki']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "€12–13 gross per hour",
+            "source": "board_written_description",
+            "supporting_text": "aloituspalkka 12€/h-13€/h, kokemuksesta ja osaamisesta riippuen",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-25",
+            "source": "board_structured_data",
+            "supporting_text": "Lähetä hakemuksesi pikimmiten, sillä käsittelemme hakemuksia koko hakuajan",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "* Yhdessä vuorossa tehtävää kokopäiväistä työtä, aloituspalkka 12€/h-13€/h, kokemuksesta ja osaamisesta riippuen",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Aikaisempaa kokemusta metallialalta",
+              "Hyvää fyysistä kuntoa",
+              "Hitsaustaitoa",
+              "Sujuvaa suomen kielen taitoa",
+              "Hyvää asennetta, halua oppia uutta sekä huolellisuutta työskentelyssä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Arvostamme aikaisempaa kokemusta metallialalta, erityisesti viimeistelystä.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Aikaisempaa kokemusta metallialalta",
+              "Hyvää fyysistä kuntoa",
+              "Hitsaustaitoa",
+              "Sujuvaa suomen kielen taitoa"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Arvostamme aikaisempaa kokemusta metallialalta, erityisesti viimeistelystä.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Hyvää asennetta, halua oppia uutta sekä huolellisuutta työskentelyssä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Hyvää asennetta, halua oppia uutta sekä huolellisuutta työskentelyssä",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Yhdessä vuorossa tehtävää kokopäiväistä työtä",
+              "Kattavan perehdytyksen ja mahdollisuuden kehittää osaamistasi muihin tehtäviin",
+              "Mukavan ja ammattitaitoisen työyhteisön",
+              "Mahdollisuuden työskennellä vakaassa ja kasvavassa yrityksessä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Tarjoamme:",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "http://lokki.likeit.fi/apply/28535060",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://lokki.likeit.fi/apply/28535060",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/9efc5b91-f2f3-4c6f-9b00-ec0b8f1f4a60/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/27.png"
+      },
+      {
+        "id": "0bc648c5",
+        "job_id": "electrical-installer-espoo-0bc648c5",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Electrical Installer",
+        "company": "InStaff Henkilöstöpalvelut Oy",
+        "job_category": "installation-and-maintenance",
+        "jobLocation": [
+          "Espoo",
+          "Helsinki",
+          "Kerava",
+          "Tuusula",
+          "Vantaa"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://infrafour.likeit.fi/apply/5381457",
+        "jobapply_link": "http://infrafour.likeit.fi/apply/5381457",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+        "job_employer_email": "info@instaff.fi",
+        "job_employer_name": "Arina Tirronen",
+        "job_employer_phone_no": "0443251577",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/installation-and-maintenance/electrical-installer-espoo-0bc648c5",
+        "date_posted": "2027-01-02",
+        "date_expires": "2027-01-18",
+        "application_deadline": "2027-01-18",
+        "scraped_at": "2027-01-02 11:50:49",
+        "open_positions": 4,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Lähetä hakemuksesi ja CV:si meille",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Electrical Installer at InStaff Henkilöstöpalvelut Oy. Great opportunity in Espoo — apply now to review the key duties, expectations, and full job details.",
+        "description": "InStaff Oy is seeking experienced and skilled electrical installers for various projects across the Uudelmaa area. The role involves performing diverse electrical installation tasks in different work sites, with a focus on independent work, attention to detail, and strong problem-solving skills. We are looking for individuals with a customer-focused attitude, initiative, and a genuine desire to develop their professional skills. The work environment offers long-term and varied opportunities within the electrical field, supported by a professional team and comprehensive support from InStaff Oy in all matters related to the employment relationship.",
+        "what_we_expect": [
+          "Electrical installation training and/or prior experience in electrical installation tasks.",
+          "Valid electrical safety certificate.",
+          "Relevant electrical qualifications for the tasks.",
+          "Ability to work independently and as part of a team.",
+          "Good problem-solving and troubleshooting skills."
+        ],
+        "mandatory_qualifications": [
+          "Hyvää sähköalan ammattiosaamista",
+          "Vianetsintä- ja ongelmanratkaisutaitoja",
+          "Itsenäistä ja oma-aloitteista työotetta",
+          "Hyviä yhteistyö- ja vuorovaikutustaitoja",
+          "Asiakaslähtöistä asennetta",
+          "Tehtävään soveltuvia sähköalan pätevyyksiä",
+          "Voimassa olevaa työturvallisuuskorttia"
+        ],
+        "preferred_qualifications": [
+          "B-ajokortti",
+          "Oman auton käyttömahdollisuutta katsotaan eduksi"
+        ],
+        "job_responsibilities": [
+          "You will perform diverse electrical installation tasks in various work sites across the Uudelmaa area.",
+          "You will work primarily independently, ensuring that your tasks are completed thoroughly and responsibly from start to finish.",
+          "You will maintain a clean and detailed work record.",
+          "You will collaborate effectively with colleagues and customers.",
+          "You will solve technical problems and troubleshoot electrical systems efficiently."
+        ],
+        "what_we_offer": [
+          "Long-term and varied employment opportunities in the electrical field.",
+          "Opportunity to develop your professional skills.",
+          "Diverse electrical installation tasks.",
+          "Support from a professional team of skilled professionals.",
+          "Comprehensive support from InStaff Oy in all matters related to the employment relationship."
+        ],
+        "search_keywords": "electrical installer, electrical installation, electrical technician, electrical work, electrical safety, electrical repair",
+        "field_evidence": {
+          "title": {
+            "value": "Sähköasentajia Uudellemaalle",
+            "source": "board_structured_data",
+            "supporting_text": "Sähköasentajia Uudellemaalle",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "InStaff Henkilöstöpalvelut Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: InStaff Henkilöstöpalvelut Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Espoo",
+              "Helsinki",
+              "Kerava",
+              "Tuusula",
+              "Vantaa"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Espoo', 'Helsinki', 'Kerava', 'Tuusula', 'Vantaa']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 4,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 4",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-18",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-18",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Hyvää sähköalan ammattiosaamista",
+              "Vianetsintä- ja ongelmanratkaisutaitoja",
+              "Itsenäistä ja oma-aloitteista työotetta",
+              "Hyviä yhteistyö- ja vuorovaikutustaitoja",
+              "Asiakaslähtöistä asennetta",
+              "Tehtävään soveltuvia sähköalan pätevyyksiä",
+              "Voimassa olevaa työturvallisuuskorttia",
+              "B-ajokortti",
+              "Oman auton käyttömahdollisuutta katsotaan eduksi"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Toivomme sinulta asiakaslähtöistä asennetta, oma-aloitteisuutta sekä aitoa halua kehittää omaa ammattitaitoasi.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Hyvää sähköalan ammattiosaamista",
+              "Vianetsintä- ja ongelmanratkaisutaitoja",
+              "Itsenäistä ja oma-aloitteista työotetta",
+              "Hyviä yhteistyö- ja vuorovaikutustaitoja",
+              "Asiakaslähtöistä asennetta",
+              "Tehtävään soveltuvia sähköalan pätevyyksiä",
+              "Voimassa olevaa työturvallisuuskorttia"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Toivomme sinulta asiakaslähtöistä asennetta, oma-aloitteisuutta sekä aitoa halua kehittää omaa ammattitaitoasi.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "B-ajokortti",
+              "Oman auton käyttömahdollisuutta katsotaan eduksi"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* B-ajokortti plussaa",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Pitkäaikaisen ja monipuolisen työmahdollisuuden",
+              "Mahdollisuuden kehittää omaa ammattitaitoasi",
+              "Vaihtelevia sähköalan työtehtäviä",
+              "Ammattitaitoisen työyhteisön tuen",
+              "Instaff Oy:n tuen kaikissa työsuhteeseen liittyvissä asioissa"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Pitkäaikaisen ja monipuolisen työmahdollisuuden",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "http://infrafour.likeit.fi/apply/5381457",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://infrafour.likeit.fi/apply/5381457",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/1c4145d2-3b76-4298-9a2d-7fff0b6be0ac/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/installation-and-maintenance/7.png"
+      },
+      {
+        "id": "e4d9cbc1",
+        "job_id": "aircraft-assembler-tuusula-e4d9cbc1",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Aircraft Assembler",
+        "company": "InStaff Henkilöstöpalvelut Oy",
+        "job_category": "industry-manufacturing-and-production",
+        "jobLocation": [
+          "Tuusula"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "http://infrafour.likeit.fi/apply/5456482",
+        "jobapply_link": "http://infrafour.likeit.fi/apply/5456482",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+        "job_employer_email": "info@instaff.fi",
+        "job_employer_name": "Ville Herold",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/industry-manufacturing-and-production/aircraft-assembler-tuusula-e4d9cbc1",
+        "date_posted": "2027-01-02",
+        "date_expires": "2027-01-14",
+        "application_deadline": "2027-01-14",
+        "scraped_at": "2027-01-02 11:50:49",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Temporary",
+        "employment_relationship": "Temporary agency work",
+        "duration_of_temporary": "3 - 6 months",
+        "working_hours": "",
+        "application_instructions": "Lähetä hakemuksesi ja kerro lyhyesti aiemmasta kokemuksestasi sekä siitä, miksi olisit sopiva henkilö tehtävään",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "InStaff Henkilöstöpalvelut Oy is hiring a Aircraft Assembler in Tuusula. Explore the job responsibilities, benefits, and apply today. View the full listing for requirements and details.",
+        "description": "InStaff Henkilöstöpalvelut Oy is seeking a motivated aircraft assembler for a long-term temporary position in Tuusula. The company specializes in manufacturing high-quality, durable, and competitive cable ties for various construction purposes. The role involves working with a modern sawing machine to produce a variety of metal products. The assembler will operate the machine, check programs, and ensure the quality of the finished products. A strong attention to detail is essential, as the finished pieces must meet strict quality standards. While prior experience in sawing is not required, the candidate must demonstrate a genuine interest in the metal industry, a willingness to learn, and a proactive attitude. The work is carried out in regular shifts in Tuusula, allowing the candidate to become part of a skilled and supportive team.",
+        "what_we_expect": [
+          "Interest in the metal industry and sawing work.",
+          "Willingness to learn new tasks and develop skills.",
+          "Attention to detail.",
+          "Proactive attitude and readiness for independent work.",
+          "Welding skills."
+        ],
+        "mandatory_qualifications": [
+          "Kiinnostusta metallialaa ja särmäystyötä kohtaan",
+          "Tarkkaa ja huolellista työotetta",
+          "Oma-aloitteista asennetta ja valmiutta itsenäiseen työskentelyyn",
+          "Voimassa olevaa B-ajokorttia"
+        ],
+        "preferred_qualifications": [
+          "Hitsausosaaminen",
+          "Aikaisempi kokemus särmäyksestä tai muista metallialan tehtävistä"
+        ],
+        "job_responsibilities": [
+          "The assembler will operate a modern sawing machine.",
+          "The role involves checking programs and ensuring the quality of finished products.",
+          "The candidate will produce a variety of metal products.",
+          "The assembler will ensure that finished pieces meet strict quality standards.",
+          "The work is carried out in regular shifts in Tuusula."
+        ],
+        "what_we_offer": [
+          "Long-term employment opportunity in a stable and growing company.",
+          "Comprehensive training for the job tasks.",
+          "Opportunity to develop skills with modern production technology.",
+          "Varied work producing high-quality metal products.",
+          "Regular single-shift work in Tuusula."
+        ],
+        "search_keywords": "aircraft assembler, metal industry, sawing, manufacturing, Tuusula",
+        "field_evidence": {
+          "title": {
+            "value": "Särmääjä Tuusulaan",
+            "source": "board_structured_data",
+            "supporting_text": "Särmääjä Tuusulaan",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "InStaff Henkilöstöpalvelut Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured company: InStaff Henkilöstöpalvelut Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Tuusula"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Särmääjä Tuusulaan",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-14",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-14",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Temporary agency work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Temporary agency work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "3 - 6 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 3 - 6 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Kiinnostusta metallialaa ja särmäystyötä kohtaan",
+              "Tarkkaa ja huolellista työotetta",
+              "Oma-aloitteista asennetta ja valmiutta itsenäiseen työskentelyyn",
+              "Voimassa olevaa B-ajokorttia",
+              "Hitsausosaaminen",
+              "Aikaisempi kokemus särmäyksestä tai muista metallialan tehtävistä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Kiinnostusta metallialaa ja särmäystyötä kohtaan",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Kiinnostusta metallialaa ja särmäystyötä kohtaan",
+              "Tarkkaa ja huolellista työotetta",
+              "Oma-aloitteista asennetta ja valmiutta itsenäiseen työskentelyyn",
+              "Voimassa olevaa B-ajokorttia"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Kiinnostusta metallialaa ja särmäystyötä kohtaan",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [
+              "Hitsausosaaminen",
+              "Aikaisempi kokemus särmäyksestä tai muista metallialan tehtävistä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "* Hitsausosaaminen katsotaan eduksi",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "benefits": {
+            "value": [
+              "Kattavan perehdytyksen työtehtäviin",
+              "Mahdollisuuden kehittää osaamistasi modernin tuotantoteknologian parissa",
+              "Monipuolisen työn laadukkaiden metallituotteiden valmistuksen parissa",
+              "Säännöllisen yksivuorotyön Tuusulassa",
+              "Osaavan tiimin tuen ja turvallisen työympäristön",
+              "Pitkäaikaisen työmahdollisuuden vakaassa ja kehittyvässä yrityksessä"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Tarjoamme sinulle",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          },
+          "application_link": {
+            "value": "http://infrafour.likeit.fi/apply/5456482",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://infrafour.likeit.fi/apply/5456482",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/3621bd61-6769-4716-95d8-c7aa41f38c8a/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/industry-manufacturing-and-production/8.png"
+      },
+      {
+        "id": "c76e46e7",
+        "job_id": "roofer-turku-c76e46e7",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Roofer",
+        "company": "WE Rekry Oy",
+        "job_category": "construction",
+        "jobLocation": [
+          "Turku"
+        ],
+        "jobRegions": [
+          "Southwest Finland"
+        ],
+        "workplace_address": "Pitkämäenkatu 11 A, 3. krs, 20250 Turku",
+        "employer_portal_link": "http://werekry.likeit.fi/apply/6296878",
+        "jobapply_link": "http://werekry.likeit.fi/apply/6296878",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+        "job_employer_email": "mira.holmaranta@werekry.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "028801200",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/construction/roofer-turku-c76e46e7",
+        "date_posted": "2027-01-02",
+        "date_expires": "2027-01-19",
+        "application_deadline": "2027-01-19",
+        "scraped_at": "2027-01-02 11:50:49",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "",
+        "working_hours": "",
+        "application_instructions": "Hakemus järjestelmän linkistä tai sähköpostilla hakemukset@werekry.fi",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Start your next job as a Roofer at WE Rekry Oy. Great opportunity in Turku — apply now to review the key duties, expectations, and full job details.",
+        "description": "WE Rekry Oy is seeking a construction professional with expertise in roofing and related building tasks in the Turku area. The role involves working on various construction sites, renovation projects, and specialized assignments. Candidates with skills in roofing, tiling, glazing, and other construction-related trades are encouraged to apply. The position is tailored to the candidate's experience and interests, offering opportunities to work on diverse projects across the region. The work environment is dynamic and requires a strong commitment to quality and safety standards.",
+        "what_we_expect": [
+          "Proven experience in construction trades.",
+          "Ability to adapt to different project requirements.",
+          "Strong work ethic and attention to detail."
+        ],
+        "mandatory_qualifications": [
+          "Rakennusalan ammattilainen"
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Working on construction sites and renovation projects.",
+          "Handling roofing, tiling, and glazing tasks.",
+          "Collaborating with other tradespeople on specialized assignments.",
+          "Maintaining high standards of quality and safety on-site."
+        ],
+        "what_we_offer": [
+          "Permanent full-time employment.",
+          "Opportunities to work on diverse construction projects."
+        ],
+        "search_keywords": "roofer, construction worker, tiler, glazer, builder",
+        "field_evidence": {
+          "title": {
+            "value": "AVOIN HAKEMUS RAKENNUSALA, Turun seutu",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: AVOIN HAKEMUS RAKENNUSALA, Turun seutu",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "WE Rekry Oy",
+            "source": "board_structured_data",
+            "supporting_text": "WE Rekry Oy",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Turku"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "20250 Turku",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Pitkämäenkatu 11 A, 3. krs, 20250 Turku",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "unverified"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Asiakkaamme Turun alueella etsivät jatkuvasti tekijöitä muun muassa rakennustyömaille, remonttien pariin sekä erikoisprojekteihin. Tarvetta on mm. kirvesmiehille, maalarille, betonityöntekijöille, LVI",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-19",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-19",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured workTime: Full-time",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Permanent",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "working_hours": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "Rakennusalan ammattilainen"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Oletko rakennusalan ammattilainen ja etsit uusia haasteita urallesi? Laita meille avoin hakemus!",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "Rakennusalan ammattilainen"
+            ],
+            "source": "board_written_description",
+            "supporting_text": "Oletko rakennusalan ammattilainen ja etsit uusia haasteita urallesi? Laita meille avoin hakemus!",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "verified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "http://werekry.likeit.fi/apply/6296878",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: http://werekry.likeit.fi/apply/6296878",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/cbf845e3-49da-400e-bb9f-8740f666e7d9/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/construction/4.png"
+      }
+    ]
+  },
+
+  {
+    "scrape_timestamp": "2027-01-02 11:50:50",
+    "jobs": [
+      {
+        "id": "22f718e6",
+        "job_id": "accounting-assistant-helsinki-22f718e6",
+        "processed": true,
+        "primary_authority": "job_board",
+        "title": "Accounting Assistant",
+        "company": "Tilitoimisto Pohjola Oy",
+        "job_category": "accounting-and-finance",
+        "jobLocation": [
+          "Helsinki"
+        ],
+        "jobRegions": [
+          "Uusimaa"
+        ],
+        "workplace_address": "",
+        "employer_portal_link": "",
+        "jobapply_link": "mailto:info@tilitoimistopohjola.fi?subject=Application%20for%20the%20Job%20-%20Accounting%20Assistant&body=Dear%20Hiring%20Manager%2C%0A%0AI%20hope%20this%20message%20finds%20you%20well.%0A%0AI%20am%20writing%20to%20express%20my%20interest%20in%20the%20Accounting%20Assistant.%20I%20am%20motivated%2C%20reliable%2C%20and%20eager%20to%20contribute%20my%20skills%20and%20experience%20to%20your%20team.%0A%0AI%20have%20experience%20in%20relevant%20tasks%20and%20a%20strong%20ability%20to%20adapt%20quickly%20to%20new%20environments.%20I%20take%20pride%20in%20being%20hardworking%2C%20detail-oriented%2C%20and%20maintaining%20a%20positive%20attitude%20at%20work.%20I%20am%20confident%20that%20I%20can%20add%20value%20to%20your%20organization.%0A%0APlease%20find%20my%20CV%20%26%20Cover%20Letter%20attached%20for%20your%20review.%20I%20would%20welcome%20the%20opportunity%20to%20discuss%20how%20my%20skills%20and%20experience%20align%20with%20your%20needs.%0A%0AThank%20you%20for%20your%20time%20and%20consideration.%20I%20look%20forward%20to%20hearing%20from%20you.%0A%0AKind%20regards%2C%0AYOUR_NAME",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+        "job_employer_email": "info@tilitoimistopohjola.fi",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/accounting-and-finance/accounting-assistant-helsinki-22f718e6",
+        "date_posted": "2027-01-02",
+        "date_expires": "2027-01-17",
+        "application_deadline": "2027-01-17",
+        "scraped_at": "2027-01-02 11:50:50",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Part-time",
+        "continuityOfWork": "Temporary, Seasonal work",
+        "employment_relationship": "Employment relationship",
+        "duration_of_temporary": "3 - 6 months",
+        "working_hours": "Daytime work",
+        "application_instructions": "Send your application and CV by email to the provided email addresses.",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Discover a new job opportunity as a Accounting Assistant at Tilitoimisto Pohjola Oy in Helsinki. Apply now and take the next step in your career. Read the full details and requirements.",
+        "description": "Tilitoimisto Pohjola Oy is a growing accounting firm that provides comprehensive financial and payroll services to a wide range of business clients across Finland. Our office is located in Pirkkala, Helsinki. We are seeking a motivated and positive-minded individual to handle monthly bookkeeping, payroll calculations, financial statements, and tax reporting for our business clients. We value strong team and customer service skills, as well as a meticulous and accurate work ethic. You will have the opportunity to serve our clients effectively while also developing your own expertise. We offer a varied and engaging job in a modern accounting office, with a comfortable team environment. You will receive expert support for your work and access to up-to-date tools and pleasant workspaces. Tilitoimisto Pohjola uses several accounting software programs. We expect at least several years of experience in financial tasks such as reskontra, bookkeeping, or payroll calculation, along with familiarity with accounting software.",
+        "what_we_expect": [
+          "A motivated and positive-minded individual.",
+          "Strong team and customer service skills.",
+          "A meticulous and accurate work ethic."
+        ],
+        "mandatory_qualifications": [
+          "At least several years' experience in accounting tasks such as reskontra, bookkeeping, or payroll calculation.",
+          "Familiarity with accounting software."
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Handle monthly bookkeeping for business clients.",
+          "Perform payroll calculations.",
+          "Prepare financial statements and tax reports.",
+          "Provide accurate and meticulous financial services."
+        ],
+        "what_we_offer": [
+          "A varied and engaging job in a modern accounting office.",
+          "Expert support for your work.",
+          "Access to up-to-date tools and pleasant workspaces."
+        ],
+        "search_keywords": "accounting assistant bookkeeper payroll clerk financial services",
+        "field_evidence": {
+          "title": {
+            "value": "Taloushallinnon tekijä",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured title: Taloushallinnon tekijä",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Tilitoimisto Pohjola Oy",
+            "source": "board_structured_data",
+            "supporting_text": "Tilitoimisto Pohjola Oy on kasvava tilitoimisto, joka tarjoaa monipuoliset taloushallinnon ja palkanlaskennan palvelut laajalle asiakaskunnalle ympäri Suomea. Toimipaikkamme sijaitsee Helsingin Pirkko",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Helsinki"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured jobLocation: ['Helsinki']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-01-17",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured application_deadline: 2027-01-17",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Part-time",
+            "source": "board_structured_data",
+            "supporting_text": "Työ on alkuun osa-aikainen ja myöhemmin mahdollisuus kokoaikatyöhön.",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Temporary, Seasonal work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured continuityOfWork: Temporary, Seasonal work",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Employment relationship",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured employment_relationship: Employment relationship",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "3 - 6 months",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured duration_of_temporary: 3 - 6 months",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "Daytime work",
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured working_hours: 10-15",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured language_requirements: ['Finnish']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "at least several years' experience in accounting tasks such as reskontra, bookkeeping, or payroll calculation",
+              "familiarity with accounting software"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured skills_and_qualifications: ['accounting entries', 'follow the statutory obligations', 'bookkeeping regulations', 'prepare tax returns forms']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "reconciled_higher_priority"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "at least several years' experience in accounting tasks such as reskontra, bookkeeping, or payroll calculation",
+              "familiarity with accounting software"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "unverified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "mailto:info@tilitoimistopohjola.fi?subject=Application for the Job - Taloushallinnon tekijä",
+            "source": "board_structured_data",
+            "supporting_text": "Application destination URL: mailto:info@tilitoimistopohjola.fi?subject=Application for the Job - Taloushallinnon tekijä",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/0329795c-afbd-4ea8-b161-22d8e934f4eb/en",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/accounting-and-finance/28.png"
+      },
+      {
+        "id": "ba5d99b6",
+        "job_id": "podiatrist-massage-therapist-aesthetician-ylöjärvi-ba5d99b6",
+        "processed": true,
+        "primary_authority": "employer_portal",
+        "title": "Podiatrist, Massage Therapist, Aesthetician",
+        "company": "Tmi Katriina Nevalainen",
+        "job_category": "wellness-and-beauty-care",
+        "jobLocation": [
+          "Ylöjärvi"
+        ],
+        "jobRegions": [
+          "Pirkanmaa"
+        ],
+        "workplace_address": "Mastontie 6, 33470, Ylöjärvi, Pirkanmaa",
+        "employer_portal_link": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+        "jobapply_link": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+        "jobLink": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7fb2642e-1103-4d53-ba25-74a75182ffbc/en",
+        "job_employer_email": "katriina2015@outlook.com",
+        "job_employer_name": "",
+        "job_employer_phone_no": "",
+        "jobUrl": "https://findjobsinfinland.fi/jobs/wellness-and-beauty-care/podiatrist-massage-therapist-aesthetician-ylöjärvi-ba5d99b6",
+        "date_posted": "2027-01-02",
+        "date_expires": "2027-03-29",
+        "application_deadline": "2027-03-29",
+        "scraped_at": "2027-01-02 11:50:50",
+        "open_positions": 1,
+        "salary_range": "",
+        "workTime": "Full-time",
+        "continuityOfWork": "Permanent",
+        "employment_relationship": "Entrepreneurship",
+        "duration_of_temporary": "Toistaiseksi voimassa",
+        "working_hours": "Kokoaikatyö",
+        "application_instructions": "Laitathan esittelyn itsestäsi sähköpostiin!",
+        "language_requirements": [
+          "Finnish"
+        ],
+        "meta_description": "Get started in a new job as a Podiatrist, Massage Therapist, Aesthetician at Tmi Katriina Nevalainen in Ylöjärvi. Check the requirements and apply today. Explore the full role overview and application link.",
+        "description": "We are seeking a cheerful and independent customer service professional for a massage chair. You can also rent out an empty room, which includes a treatment bed. The business has been operating for 15 years, so there is already an established customer base. Please send your self-prepared presentation to the email address!",
+        "what_we_expect": [
+          "Independent and cheerful customer service attitude.",
+          "Experience in providing foot and aesthetic treatments."
+        ],
+        "mandatory_qualifications": [
+          "Ability to give massages.",
+          "Skills in performing facial treatments.",
+          "Knowledge of foot care and chiropody.",
+          "Ability to promote foot health."
+        ],
+        "preferred_qualifications": [],
+        "job_responsibilities": [
+          "Provide foot care services including massages and facial treatments.",
+          "Address foot-related issues and promote foot health.",
+          "Offer aesthetic treatments in a rented treatment room.",
+          "Deliver customer service in a professional and independent manner."
+        ],
+        "what_we_offer": [],
+        "search_keywords": "podiatrist massage therapist aesthetician foot care customer service",
+        "field_evidence": {
+          "title": {
+            "value": "Jalkahoitaja, hieroja, kosmetologi",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured title: Jalkahoitaja, hieroja, kosmetologi",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "verified"
+          },
+          "company": {
+            "value": "Tmi Katriina Nevalainen",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured company: Tmi Katriina Nevalainen",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "verified"
+          },
+          "jobLocation": {
+            "value": [
+              "Ylöjärvi"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Paikkakunta: Tmi Katriina Nevalainen, Ylöjärvi, Ylöjärvi",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "verified"
+          },
+          "workplace_address": {
+            "value": "Mastontie 6, 33470, Ylöjärvi, Pirkanmaa",
+            "source": "employer_portal",
+            "supporting_text": "Employer portal structured workplace_address: Mastontie 6, 33470, Ylöjärvi, Pirkanmaa",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "verified"
+          },
+          "salary_range": {
+            "value": "",
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "open_positions": {
+            "value": 1,
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured open_positions: 1",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7fb2642e-1103-4d53-ba25-74a75182ffbc/en",
+            "verification_status": "verified"
+          },
+          "application_deadline": {
+            "value": "2027-03-29",
+            "source": "employer_portal",
+            "supporting_text": "Hakuaika päättyy 29.3.2027",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "verified"
+          },
+          "workTime": {
+            "value": "Full-time",
+            "source": "employer_portal",
+            "supporting_text": "Työaika: Kokoaikatyö",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "verified"
+          },
+          "continuityOfWork": {
+            "value": "Permanent",
+            "source": "employer_portal",
+            "supporting_text": "Palvelussuhde: Yrittäjäpaikka",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "verified"
+          },
+          "employment_relationship": {
+            "value": "Entrepreneurship",
+            "source": "employer_portal",
+            "supporting_text": "Palvelussuhde: Yrittäjäpaikka",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "verified"
+          },
+          "duration_of_temporary": {
+            "value": "Toistaiseksi voimassa",
+            "source": "employer_portal",
+            "supporting_text": "Työsuhteen kesto: Toistaiseksi voimassa",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "verified"
+          },
+          "working_hours": {
+            "value": "Kokoaikatyö",
+            "source": "employer_portal",
+            "supporting_text": "Työaika: Kokoaikatyö",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "verified"
+          },
+          "language_requirements": {
+            "value": [
+              "Finnish"
+            ],
+            "source": "employer_portal",
+            "supporting_text": "Työkieli: suomi",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "verified"
+          },
+          "skills_and_qualifications": {
+            "value": [
+              "give massages",
+              "perform facial treatment",
+              "foot problems",
+              "chiropody",
+              "promote foot health"
+            ],
+            "source": "board_structured_data",
+            "supporting_text": "Job board structured skills_and_qualifications: ['give massages', 'perform facial treatment', 'foot problems', 'chiropody', 'promote foot health']",
+            "source_url": "https://tyomarkkinatori.fi/en/personal-customers/vacancies/7fb2642e-1103-4d53-ba25-74a75182ffbc/en",
+            "verification_status": "verified"
+          },
+          "mandatory_qualifications": {
+            "value": [
+              "give massages",
+              "perform facial treatment",
+              "foot problems",
+              "chiropody",
+              "promote foot health"
+            ],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "unverified"
+          },
+          "preferred_qualifications": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "benefits": {
+            "value": [],
+            "source": "none",
+            "supporting_text": "",
+            "source_url": "",
+            "verification_status": "missing"
+          },
+          "application_link": {
+            "value": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "source": "employer_portal",
+            "supporting_text": "Application destination URL: https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "source_url": "https://palkataan.fi/tyopaikka/1168374-jalkahoitaja-hieroja-kosmetologi",
+            "verification_status": "verified"
+          }
+        },
+        "contradictions": [],
+        "display_mode": "ideal",
+        "image_url": "https://findjobsinfinland.fi/images/jobs/wellness-and-beauty-care/5.png"
+      }
+    ]
   }
 ]
